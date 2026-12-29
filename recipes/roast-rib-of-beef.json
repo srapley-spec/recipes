@@ -141,6 +141,9 @@
         "One joint at a time, fat side down first.",
         "Give each broad side 60 to 90 seconds.",
         "Then brown the narrow sides and the cut ends. Leave no outside surface unseared."
+      ],
+      "sears": [
+        "whole-beef"
       ]
     },
     {
@@ -159,7 +162,7 @@
     {
       "id": "roast-rare",
       "text": "Roast the rare joint, uncovered.",
-      "kind": "fixed",
+      "kind": "probe",
       "minutes": 84,
       "after": [
         "load"
@@ -171,7 +174,9 @@
       },
       "probes": [
         {
-          "place": "centre of the rare joint"
+          "place": "centre of the rare joint",
+          "target": 38,
+          "food": "whole-beef"
         }
       ],
       "detail": [
@@ -180,13 +185,13 @@
         "In 2026 it came out at 48.1°C and rose to 58.9°C. That was more cooked than intended.",
         "If it stops rising before 50°C, put it back in the oven."
       ],
-      "endText": "Check the rare joint’s probe. Take it out of the small oven at 38°C.",
+      "endText": "Take the rare joint out of the small oven. Its probe has reached 38°C.",
       "status": "planned"
     },
     {
       "id": "roast-medium-well",
       "text": "Roast the medium-well joint, uncovered.",
-      "kind": "fixed",
+      "kind": "probe",
       "minutes": 116,
       "after": [
         "load"
@@ -198,14 +203,16 @@
       },
       "probes": [
         {
-          "place": "centre of the medium-well joint"
+          "place": "centre of the medium-well joint",
+          "target": 62,
+          "food": "whole-beef"
         }
       ],
       "detail": [
         "The time is only a guide, from one 1.52kg joint. Go by the probe.",
         "In 2026 it came out at about 62°C and rose to 64.6°C as it rested."
       ],
-      "endText": "Check the medium-well joint’s probe. In 2026 it came out of the small oven at about 62°C."
+      "endText": "Take the medium-well joint out of the small oven. Its probe has reached 62°C."
     },
     {
       "id": "rest-rare",
@@ -257,10 +264,6 @@
     }
   ],
   "gaps": [
-    {
-      "about": "roast-rare",
-      "text": "The probe targets are not set yet. They wait for the safe minimum for whole joints of beef to be confirmed."
-    },
     {
       "about": "roast-rare",
       "text": "38°C has not been tried yet. It is worked out from the 2026 oven temperature and probe readings, and could be out by 2 or 3°C."

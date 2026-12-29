@@ -1,0 +1,44 @@
+{
+  "v": 1,
+  "foods": {
+    "poultry": {
+      "label": "Poultry and game birds",
+      "minimum": 70,
+      "source": "GOV.UK, Cooking your food: 70°C for 2 minutes in the middle, not just reaching 70°C. https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food"
+    },
+    "pork": {
+      "label": "Pork",
+      "minimum": 70,
+      "source": "GOV.UK, Cooking your food: 70°C for 2 minutes in the middle, not just reaching 70°C. https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food"
+    },
+    "rolled-joint": {
+      "label": "Rolled or stuffed joints of any meat",
+      "minimum": 70,
+      "source": "GOV.UK, Cooking your food: 70°C for 2 minutes in the middle, not just reaching 70°C. https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food"
+    },
+    "mince": {
+      "label": "Mince, sausages and burgers",
+      "minimum": 70,
+      "source": "GOV.UK, Cooking your food: 70°C for 2 minutes in the middle, not just reaching 70°C. https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food"
+    },
+    "offal": {
+      "label": "Offal, such as liver and kidney",
+      "minimum": 70,
+      "source": "GOV.UK, Cooking your food: 70°C for 2 minutes in the middle, not just reaching 70°C. https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food"
+    },
+    "whole-beef": {
+      "label": "Whole cuts of beef: not rolled, stuffed or minced",
+      "sear": true,
+      "source": "GOV.UK, Cooking your food: whole cuts, other than poultry or pork, have bacteria only on the outside and can be served pink. https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food"
+    },
+    "whole-lamb": {
+      "label": "Whole cuts of lamb: not rolled, stuffed or minced",
+      "sear": true,
+      "source": "GOV.UK, Cooking your food: whole cuts, other than poultry or pork, have bacteria only on the outside and can be served pink. https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food"
+    }
+  },
+  "hotHolding": {
+    "minimum": 63,
+    "source": "GOV.UK, Food hygiene for businesses, Cooking food safely: keep hot food at or above 63°C. https://www.gov.uk/food-hygiene-businesses/cooking"
+  }
+}

@@ -10,18 +10,12 @@
     "captured": "2026-12-28",
     "note": "Rewritten in our own words. The original is not stored."
   },
-  "serves": 6,
+  "serves": 10,
   "time": {
     "prepare": "under 30 minutes",
     "cook": "none",
     "chill": "not stated in the source"
   },
-  "typeOfMeal": [
-    "Celebration"
-  ],
-  "timeOfYear": [
-    "Christmas"
-  ],
   "diet": [
     "vegetarian"
   ],
@@ -30,39 +24,41 @@
     "almonds",
     "eggs",
     "milk",
-    "alcohol if sherry is used"
+    "alcohol if sherry is used",
+    "alcohol if Calvados is used"
   ],
   "equipment": [
-    "20cm round glass trifle dish, about 6cm deep"
+    "2.5 litre trifle dish"
   ],
   "parts": [],
   "ingredients": [
     {
       "id": "trifle-sponges",
       "group": "Base",
-      "item": "trifle sponges",
-      "quantity": 8
+      "item": "madeleine sponges, or Madeira cake cut into madeleine-sized pieces, gluten-free if needed",
+      "quantity": 24,
+      "note": "If using Madeira cake, buy about the same total weight as the madeleines"
     },
     {
       "id": "strawberry-jam",
       "group": "Base",
       "item": "strawberry jam",
-      "quantity": 175,
+      "quantity": 350,
       "unit": "g"
     },
     {
       "id": "pears-in-light-syrup",
       "group": "Base",
       "item": "pears in light syrup",
-      "quantity": 411,
+      "quantity": 822,
       "pack": "411g tin",
       "unit": "g"
     },
     {
       "id": "sherry",
       "group": "Base",
-      "item": "sherry",
-      "quantity": 100,
+      "item": "sherry or Calvados",
+      "quantity": 200,
       "unit": "ml",
       "optional": true,
       "when": {
@@ -72,43 +68,45 @@
     {
       "id": "ratafia-or-almond-biscuits",
       "group": "Base",
-      "item": "ratafia or almond biscuits, broken",
-      "quantity": 8
+      "item": "amaretti, ratafia or other almond biscuits, crumbled",
+      "quantity": 16
     },
     {
       "id": "double-cream",
       "group": "Custard cream and top",
       "item": "double cream",
-      "quantity": 300,
+      "quantity": 600,
       "unit": "ml",
-      "note": "used in two halves of 150ml"
+      "note": "used in two halves of 300ml"
     },
     {
       "id": "ready-made-custard",
       "group": "Custard cream and top",
       "item": "ready-made custard",
-      "quantity": 400,
+      "quantity": 800,
       "pack": "400g tin",
       "unit": "g"
     },
     {
       "id": "vanilla-extract",
       "group": "Custard cream and top",
-      "item": "vanilla extract",
+      "item": "vanilla extract or essence",
       "quantity": 1,
-      "unit": "tsp"
+      "unit": "tsp",
+      "optional": true,
+      "note": "not needed with shop-bought custard"
     },
     {
       "id": "cherries-or-strawberries",
       "group": "Custard cream and top",
       "item": "cherries or strawberries",
-      "quantity": 6
+      "quantity": 12
     },
     {
       "id": "flaked-almonds",
       "group": "Custard cream and top",
       "item": "flaked almonds, toasted",
-      "quantity": 25,
+      "quantity": 50,
       "unit": "g"
     }
   ],
@@ -128,7 +126,7 @@
     {
       "id": "build-1",
       "stage": "build",
-      "text": "Split each sponge, spread with jam and sandwich it back together.",
+      "text": "If using Madeira cake, cut it into 24 madeleine-sized pieces. Split each sponge or piece of cake, spread with jam and sandwich it back together.",
       "kind": "action",
       "anchor": {
         "to": "day-before"
@@ -138,7 +136,7 @@
     {
       "id": "build-2",
       "stage": "build",
-      "text": "Drain the pears and keep the syrup. Mix 75ml of syrup with sherry to make 175ml. Without sherry, use 175ml of syrup.",
+      "text": "Drain the pears and keep the syrup. Mix 150ml of syrup with sherry or Calvados to make 350ml. Without either, use 350ml of syrup.",
       "kind": "action"
     },
     {
@@ -150,13 +148,13 @@
     {
       "id": "build-4",
       "stage": "build",
-      "text": "Chop the pears and scatter them over. Add the broken biscuits and press gently.",
+      "text": "Scatter the crumbled almond biscuits over the pressed sponge and press gently. Chop the pears and scatter them on top.",
       "kind": "action"
     },
     {
       "id": "build-5",
       "stage": "build",
-      "text": "Whip 150ml of the cream to soft peaks. Stir in the custard and vanilla, spread over and level. Chill.",
+      "text": "Whip 300ml of the cream to soft peaks. Stir in the custard, and the vanilla if using, spread over the pears and level. Chill. This can be overnight.",
       "kind": "action"
     },
     {
@@ -169,7 +167,7 @@
     {
       "id": "finish-1",
       "stage": "finish",
-      "text": "Whip the remaining 150ml of cream to soft peaks. Spoon six dollops on top and put a cherry or strawberry on each.",
+      "text": "Whip the remaining 300ml of cream to soft peaks. Spoon twelve dollops on top and put a cherry or strawberry on each.",
       "kind": "action",
       "anchor": {
         "to": "serve",
@@ -190,26 +188,32 @@
     },
     {
       "about": "allergens",
-      "text": "The sponges, biscuits and custard are bought. Check each packet for allergens."
+      "text": "The madeleines or Madeira cake, the biscuits and the custard are bought. Check each packet for allergens. To make it gluten-free, buy gluten-free versions of all of them. Many amaretti are made without gluten and work as the almond biscuits, but some Italian ones contain it, so check the packet."
     }
   ],
   "choices": [
     {
       "id": "sherry",
-      "label": "Sherry",
+      "label": "Sherry or Calvados",
       "split": false,
       "options": [
         {
           "id": "with-sherry",
-          "label": "With sherry",
-          "detail": "75ml pear syrup plus sherry to make 175ml"
+          "label": "With sherry or Calvados",
+          "detail": "150ml pear syrup plus sherry or Calvados to make 350ml"
         },
         {
           "id": "no-sherry",
-          "label": "Without sherry",
-          "detail": "175ml pear syrup"
+          "label": "Without sherry or Calvados",
+          "detail": "350ml pear syrup"
         }
       ]
     }
+  ],
+  "typeOfMeal": [
+    "Celebration"
+  ],
+  "timeOfYear": [
+    "Christmas"
   ]
 }

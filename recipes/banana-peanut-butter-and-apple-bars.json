@@ -2,7 +2,7 @@
   "id": "banana-peanut-butter-and-apple-bars",
   "name": "Banana, peanut butter and apple bars",
   "v": 1,
-  "summary": "Soft baked bars made with ripe banana, peanut butter, egg and grated apple, spiced with cinnamon. Makes 12 bars. Can also be a baby's birthday cake: make one and a half times the recipe and bake it in three round tins.",
+  "summary": "Soft baked bars made with ripe banana, peanut butter, egg and grated apple, spiced with cinnamon. Makes 12 bars. Can also be a baby's birthday cake: make one and a half times the recipe, divide the mixture evenly between three lined round tins and level the tops before baking.",
   "serves": 12,
   "time": {
     "bake": "18 to 20 minutes"
@@ -109,8 +109,7 @@
       "text": "Tip the mixture into the lined dish and level the top.",
       "kind": "action",
       "detail": [
-        "To make individual loaves instead, divide the mixture between lined mini loaf tins and level the tops.",
-        "To make a birthday cake instead, divide one and a half times the mixture evenly between three lined round tins and level the tops."
+        "To make individual loaves instead, divide the mixture between lined mini loaf tins and level the tops."
       ]
     },
     {

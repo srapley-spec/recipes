@@ -160,7 +160,7 @@
       "id": "roast-rare",
       "text": "Roast the rare joint, uncovered.",
       "kind": "fixed",
-      "minutes": 105,
+      "minutes": 84,
       "after": [
         "load"
       ],
@@ -175,10 +175,13 @@
         }
       ],
       "detail": [
-        "The time is only a guide, from one 1.52kg joint. Go by the probe.",
-        "In 2026 it came out at 48.1°C and rose to 58.9°C as it rested. That was more cooked than intended."
+        "Take it out at 38°C in the centre. It should keep rising to about 52°C, which is rare, as it rests.",
+        "The time is only a guide, worked out from the 2026 readings for a 1.52kg joint. Go by the probe.",
+        "In 2026 it came out at 48.1°C and rose to 58.9°C. That was more cooked than intended.",
+        "If it stops rising before 50°C, put it back in the oven."
       ],
-      "endText": "Check the rare joint’s probe. In 2026 it came out of the small oven at 48.1°C."
+      "endText": "Check the rare joint’s probe. Take it out of the small oven at 38°C.",
+      "status": "planned"
     },
     {
       "id": "roast-medium-well",
@@ -211,15 +214,16 @@
       "after": [
         "roast-rare"
       ],
-      "minutes": 11,
+      "minutes": 45,
       "probes": [
         {
           "place": "centre of the rare joint"
         }
       ],
       "detail": [
-        "It rests while the other joint finishes, which took 11 minutes more in 2026."
-      ]
+        "It should be at its hottest after about 45 minutes. The other joint finishes roasting meanwhile."
+      ],
+      "status": "planned"
     },
     {
       "id": "rest-medium-well",
@@ -232,6 +236,11 @@
         {
           "place": "centre of the medium-well joint"
         }
+      ],
+      "minutes": 13,
+      "status": "planned",
+      "detail": [
+        "13 minutes lets both joints go into the oven together."
       ]
     },
     {
@@ -254,7 +263,7 @@
     },
     {
       "about": "roast-rare",
-      "text": "The temperature to take the rare joint out at to get it as intended is not known. 48.1°C was too late."
+      "text": "38°C has not been tried yet. It is worked out from the 2026 oven temperature and probe readings, and could be out by 2 or 3°C."
     },
     {
       "about": "rest-medium-well",

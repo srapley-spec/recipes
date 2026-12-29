@@ -1,0 +1,105 @@
+{
+  "v": 1,
+  "id": "steamed-green-beans",
+  "name": "Steamed green beans",
+  "summary": "Steamed two ways: crunchy after 5 minutes, soft after 12.",
+  "source": {
+    "title": "Christmas dinner 2026, as cooked at home",
+    "captured": "2026-12-28",
+    "note": "Our own record of the meal."
+  },
+  "serves": 9,
+  "typeOfMeal": [
+    "Weeknight supper",
+    "Sunday roast"
+  ],
+  "timeOfYear": [
+    "Any time"
+  ],
+  "diet": [
+    "vegetarian",
+    "vegan",
+    "gluten-free"
+  ],
+  "contains": [],
+  "equipment": [
+    "small-steamer"
+  ],
+  "choices": [
+    {
+      "id": "doneness",
+      "label": "How cooked",
+      "split": true,
+      "kind": "vegetable-doneness",
+      "options": [
+        {
+          "id": "crunchy",
+          "label": "Crunchy"
+        },
+        {
+          "id": "soft",
+          "label": "Soft"
+        }
+      ]
+    }
+  ],
+  "ingredients": [
+    {
+      "id": "green-beans",
+      "item": "green beans",
+      "quantity": 400,
+      "unit": "g",
+      "status": "planned"
+    }
+  ],
+  "steps": [
+    {
+      "id": "cut",
+      "text": "Take the ends off the beans and cut them to length.",
+      "kind": "action",
+      "uses": [
+        "green-beans"
+      ]
+    },
+    {
+      "id": "steam-crunchy",
+      "text": "Steam the crunchy green beans.",
+      "kind": "fixed",
+      "minutes": 5,
+      "after": [
+        "cut"
+      ],
+      "when": {
+        "doneness": "crunchy"
+      },
+      "equipment": "small-steamer",
+      "status": "planned",
+      "endText": "Take the crunchy green beans out of the small steamer."
+    },
+    {
+      "id": "steam-soft",
+      "text": "Steam the soft green beans.",
+      "kind": "fixed",
+      "minutes": 12,
+      "after": [
+        "cut"
+      ],
+      "when": {
+        "doneness": "soft"
+      },
+      "equipment": "small-steamer",
+      "status": "planned",
+      "endText": "Take the soft green beans out of the small steamer."
+    }
+  ],
+  "gaps": [
+    {
+      "about": "time",
+      "text": "The steaming times are the agreed schedule for Christmas 2026. When each portion really came out was not recorded."
+    },
+    {
+      "about": "time",
+      "text": "How long the hands-on steps take was not recorded. A plan allows 5 minutes for each."
+    }
+  ]
+}

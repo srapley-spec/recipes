@@ -1,0 +1,105 @@
+{
+  "v": 1,
+  "id": "steamed-carrots",
+  "name": "Steamed carrots",
+  "summary": "Steamed two ways: crunchy after 10 minutes, soft after 17.",
+  "source": {
+    "title": "Christmas dinner 2026, as cooked at home",
+    "captured": "2026-12-28",
+    "note": "Our own record of the meal."
+  },
+  "serves": 9,
+  "typeOfMeal": [
+    "Weeknight supper",
+    "Sunday roast"
+  ],
+  "timeOfYear": [
+    "Any time"
+  ],
+  "diet": [
+    "vegetarian",
+    "vegan",
+    "gluten-free"
+  ],
+  "contains": [],
+  "equipment": [
+    "large-steamer"
+  ],
+  "choices": [
+    {
+      "id": "doneness",
+      "label": "How cooked",
+      "split": true,
+      "kind": "vegetable-doneness",
+      "options": [
+        {
+          "id": "crunchy",
+          "label": "Crunchy"
+        },
+        {
+          "id": "soft",
+          "label": "Soft"
+        }
+      ]
+    }
+  ],
+  "ingredients": [
+    {
+      "id": "carrots",
+      "item": "carrots",
+      "quantity": 800,
+      "unit": "g",
+      "status": "planned"
+    }
+  ],
+  "steps": [
+    {
+      "id": "cut",
+      "text": "Peel the carrots and slice them into rounds.",
+      "kind": "action",
+      "uses": [
+        "carrots"
+      ]
+    },
+    {
+      "id": "steam-crunchy",
+      "text": "Steam the crunchy carrots.",
+      "kind": "fixed",
+      "minutes": 10,
+      "after": [
+        "cut"
+      ],
+      "when": {
+        "doneness": "crunchy"
+      },
+      "equipment": "large-steamer",
+      "status": "planned",
+      "endText": "Take the crunchy carrots out of the large steamer."
+    },
+    {
+      "id": "steam-soft",
+      "text": "Steam the soft carrots.",
+      "kind": "fixed",
+      "minutes": 17,
+      "after": [
+        "cut"
+      ],
+      "when": {
+        "doneness": "soft"
+      },
+      "equipment": "large-steamer",
+      "status": "planned",
+      "endText": "Take the soft carrots out of the large steamer."
+    }
+  ],
+  "gaps": [
+    {
+      "about": "time",
+      "text": "The steaming times are the agreed schedule for Christmas 2026. When each portion really came out was not recorded. They were confirmed as going on at 15:20."
+    },
+    {
+      "about": "time",
+      "text": "How long the hands-on steps take was not recorded. A plan allows 5 minutes for each."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "v": 1,
+  "id": "beef-and-cockerel-gravy",
+  "name": "Beef and cockerel gravy",
+  "summary": "The juices from both roasts, boiled down with stock pots.",
+  "source": {
+    "title": "Christmas dinner 2026, as cooked at home",
+    "captured": "2026-12-28",
+    "note": "Our own record of the meal."
+  },
+  "serves": 9,
+  "typeOfMeal": [
+    "Sunday roast"
+  ],
+  "timeOfYear": [
+    "Christmas"
+  ],
+  "equipment": [
+    "hob",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "id": "cockerel-juices",
+      "item": "roasting juices from the cockerel",
+      "amount": "all of them",
+      "note": "They already carry wine, garlic, onion, carrot, herbs, butter and giblets."
+    },
+    {
+      "id": "beef-juices",
+      "item": "roasting juices from both beef joints",
+      "amount": "all of them"
+    },
+    {
+      "id": "stock-pots",
+      "item": "concentrated stock pots",
+      "status": "not-recorded"
+    }
+  ],
+  "steps": [
+    {
+      "id": "collect",
+      "text": "Pour the juices from both roasting tins into one saucepan.",
+      "kind": "action",
+      "uses": [
+        "cockerel-juices",
+        "beef-juices"
+      ]
+    },
+    {
+      "id": "reduce",
+      "text": "Add the stock pots, bring to the boil, stir until they dissolve, and boil down until it tastes right and is as thick as you want.",
+      "kind": "action",
+      "equipment": "hob",
+      "uses": [
+        "stock-pots"
+      ],
+      "status": "not-recorded"
+    }
+  ],
+  "gaps": [
+    {
+      "about": "stock-pots",
+      "text": "How many stock pots, and which flavour, were not recorded."
+    },
+    {
+      "about": "reduce",
+      "text": "How long it boiled was not recorded. A plan allows 5 minutes."
+    },
+    {
+      "about": "allergens",
+      "text": "What the stock pots contained was not recorded. Check the packet for allergens."
+    },
+    {
+      "about": "time",
+      "text": "How long the hands-on steps take was not recorded. A plan allows 5 minutes for each."
+    }
+  ]
+}

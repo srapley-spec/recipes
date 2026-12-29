@@ -1,0 +1,83 @@
+{
+  "v": 1,
+  "id": "stuffing",
+  "name": "Stuffing",
+  "summary": "Packet stuffing, cooked in its own dish and not inside the bird.",
+  "source": {
+    "title": "Christmas dinner 2026, as cooked at home",
+    "captured": "2026-12-28",
+    "note": "Our own record of the meal."
+  },
+  "serves": 9,
+  "typeOfMeal": [
+    "Celebration",
+    "Sunday roast"
+  ],
+  "timeOfYear": [
+    "Christmas"
+  ],
+  "equipment": [
+    "ovenproof dish"
+  ],
+  "ingredients": [
+    {
+      "id": "stuffing-mix",
+      "item": "packet stuffing",
+      "status": "not-recorded"
+    },
+    {
+      "id": "water",
+      "item": "water",
+      "amount": "as the packet says"
+    }
+  ],
+  "steps": [
+    {
+      "id": "mix",
+      "text": "Make up the stuffing as the packet says and let it take up the water.",
+      "kind": "action",
+      "uses": [
+        "stuffing-mix",
+        "water"
+      ]
+    },
+    {
+      "id": "fill",
+      "text": "Spoon it into an ovenproof dish.",
+      "kind": "action"
+    },
+    {
+      "id": "cook",
+      "text": "Cook the stuffing in the oven.",
+      "kind": "fixed",
+      "minutes": 25,
+      "endText": "Check the stuffing and take it out of the oven if it is done.",
+      "detail": [
+        "In 2026 a 25-minute timer was set.",
+        "Use the temperature on the packet."
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "about": "stuffing-mix",
+      "text": "The kind of stuffing and how much was made were not recorded."
+    },
+    {
+      "about": "cook",
+      "text": "The oven temperature, and which oven, were not recorded."
+    },
+    {
+      "about": "ingredients",
+      "text": "Apple, onion and butter were talked about, but whether they went in was not confirmed."
+    },
+    {
+      "about": "allergens",
+      "text": "What the stuffing contained was not recorded. Check the packet for allergens."
+    },
+    {
+      "about": "time",
+      "text": "How long the hands-on steps take was not recorded. A plan allows 5 minutes for each."
+    }
+  ]
+}

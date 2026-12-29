@@ -1,0 +1,276 @@
+{
+  "v": 1,
+  "id": "roast-rib-of-beef",
+  "name": "Roast rib of beef, two ways",
+  "summary": "One boneless rib cut into two joints, seared, then roasted low together: one taken out rare, one medium-well.",
+  "source": {
+    "title": "Christmas dinner 2026, as cooked at home",
+    "captured": "2026-12-28",
+    "note": "Our own record of the meal."
+  },
+  "serves": 9,
+  "typeOfMeal": [
+    "Celebration",
+    "Sunday roast"
+  ],
+  "timeOfYear": [
+    "Christmas"
+  ],
+  "contains": [],
+  "equipment": [
+    "small-oven",
+    "roasting tin",
+    "large frying pan",
+    "two temperature probes",
+    "foil"
+  ],
+  "ingredients": [
+    {
+      "id": "beef",
+      "item": "solid boneless rib of beef",
+      "quantity": 3.044,
+      "unit": "kg",
+      "scales": false
+    },
+    {
+      "id": "beef-fat",
+      "item": "extra raw beef fat from the butcher",
+      "amount": "enough to cover both joints",
+      "scales": false
+    },
+    {
+      "id": "olive-oil",
+      "item": "olive oil",
+      "quantity": 2,
+      "unit": "tsp",
+      "note": "About 1 tsp for each joint, plus a little for the tin.",
+      "scales": false
+    },
+    {
+      "id": "salt",
+      "item": "sea salt",
+      "amount": "to season generously",
+      "scales": false
+    },
+    {
+      "id": "pepper",
+      "item": "black pepper, freshly ground",
+      "amount": "to season generously",
+      "scales": false
+    },
+    {
+      "id": "onions",
+      "item": "brown onions, quartered",
+      "quantity": 3,
+      "group": "Roasting tin",
+      "scales": false
+    },
+    {
+      "id": "carrots",
+      "item": "carrots, roughly chopped",
+      "quantity": 2,
+      "group": "Roasting tin",
+      "scales": false
+    },
+    {
+      "id": "garlic",
+      "item": "garlic cloves, lightly crushed",
+      "quantity": 4,
+      "group": "Roasting tin",
+      "note": "About 4.",
+      "scales": false
+    },
+    {
+      "id": "thyme",
+      "item": "thyme",
+      "group": "Roasting tin",
+      "status": "not-recorded",
+      "scales": false
+    },
+    {
+      "id": "herbes-de-provence",
+      "item": "herbes de Provence",
+      "group": "Roasting tin",
+      "amount": "a small pinch",
+      "scales": false
+    }
+  ],
+  "steps": [
+    {
+      "id": "prepare-beef",
+      "text": "Cut the beef into two equal joints, dry them, oil them and season them.",
+      "kind": "action",
+      "detail": [
+        "Take the beef out of the fridge.",
+        "Cut across it to make two joints of about 1.52kg, each as thick as the original.",
+        "Pat dry with kitchen paper.",
+        "Rub each with about 1 tsp of olive oil.",
+        "Season generously, including the cut ends."
+      ],
+      "uses": [
+        "beef",
+        "olive-oil",
+        "salt",
+        "pepper"
+      ]
+    },
+    {
+      "id": "prepare-tin",
+      "text": "Fill the roasting tin with the vegetables and herbs.",
+      "kind": "action",
+      "detail": [
+        "Spread out the carrots, onions and garlic.",
+        "Add the thyme and herbes de Provence and a little olive oil.",
+        "Add no water, stock or wine."
+      ],
+      "uses": [
+        "onions",
+        "carrots",
+        "garlic",
+        "thyme",
+        "herbes-de-provence",
+        "olive-oil"
+      ]
+    },
+    {
+      "id": "sear",
+      "text": "Sear both joints all over in a very hot frying pan.",
+      "kind": "action",
+      "equipment": "hob",
+      "detail": [
+        "One joint at a time, fat side down first.",
+        "Give each broad side 60 to 90 seconds.",
+        "Then brown the narrow sides and the cut ends. Leave no outside surface unseared."
+      ]
+    },
+    {
+      "id": "load",
+      "text": "Put both joints on the vegetables, cover them with the flattened fat and place the probes.",
+      "kind": "action",
+      "detail": [
+        "Fat side up, with a gap between them.",
+        "Flatten the extra fat and lay it over the joints.",
+        "Put one probe in the centre of each joint."
+      ],
+      "uses": [
+        "beef-fat"
+      ]
+    },
+    {
+      "id": "roast-rare",
+      "text": "Roast the rare joint, uncovered.",
+      "kind": "fixed",
+      "minutes": 105,
+      "after": [
+        "load"
+      ],
+      "equipment": "small-oven",
+      "setting": {
+        "mode": "fan",
+        "temperature": 130
+      },
+      "probes": [
+        {
+          "place": "centre of the rare joint"
+        }
+      ],
+      "detail": [
+        "The time is only a guide, from one 1.52kg joint. Go by the probe.",
+        "In 2026 it came out at 48.1°C and rose to 58.9°C as it rested. That was more cooked than intended."
+      ],
+      "endText": "Check the rare joint’s probe. In 2026 it came out of the small oven at 48.1°C."
+    },
+    {
+      "id": "roast-medium-well",
+      "text": "Roast the medium-well joint, uncovered.",
+      "kind": "fixed",
+      "minutes": 116,
+      "after": [
+        "load"
+      ],
+      "equipment": "small-oven",
+      "setting": {
+        "mode": "fan",
+        "temperature": 130
+      },
+      "probes": [
+        {
+          "place": "centre of the medium-well joint"
+        }
+      ],
+      "detail": [
+        "The time is only a guide, from one 1.52kg joint. Go by the probe.",
+        "In 2026 it came out at about 62°C and rose to 64.6°C as it rested."
+      ],
+      "endText": "Check the medium-well joint’s probe. In 2026 it came out of the small oven at about 62°C."
+    },
+    {
+      "id": "rest-rare",
+      "text": "Rest the rare joint under loose foil, with its probe left in.",
+      "kind": "hold",
+      "after": [
+        "roast-rare"
+      ],
+      "minutes": 11,
+      "probes": [
+        {
+          "place": "centre of the rare joint"
+        }
+      ],
+      "detail": [
+        "It rests while the other joint finishes, which took 11 minutes more in 2026."
+      ]
+    },
+    {
+      "id": "rest-medium-well",
+      "text": "Rest the medium-well joint under loose foil, with its probe left in.",
+      "kind": "hold",
+      "after": [
+        "roast-medium-well"
+      ],
+      "probes": [
+        {
+          "place": "centre of the medium-well joint"
+        }
+      ]
+    },
+    {
+      "id": "carve",
+      "text": "Carve both joints. Keep the roasting juices for gravy.",
+      "kind": "action",
+      "after": [
+        "rest-rare",
+        "rest-medium-well"
+      ],
+      "anchor": {
+        "to": "serve"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "about": "roast-rare",
+      "text": "The probe targets are not set yet. They wait for the safe minimum for whole joints of beef to be confirmed."
+    },
+    {
+      "about": "roast-rare",
+      "text": "The temperature to take the rare joint out at to get it as intended is not known. 48.1°C was too late."
+    },
+    {
+      "about": "rest-medium-well",
+      "text": "The shortest rest the joints need was not recorded."
+    },
+    {
+      "about": "roast-rare",
+      "text": "Whether the small oven was hot before the beef went in was not recorded."
+    },
+    {
+      "about": "thyme",
+      "text": "How much thyme was used was not recorded."
+    },
+    {
+      "about": "time",
+      "text": "How long the hands-on steps take was not recorded. A plan allows 5 minutes for each."
+    }
+  ]
+}

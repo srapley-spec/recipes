@@ -1,0 +1,67 @@
+{
+  "v": 1,
+  "id": "steamed-vegetables",
+  "name": "Steamed vegetables",
+  "summary": "Carrots, green beans, cabbage and broccoli, each with its own timing and each done crunchy and soft.",
+  "source": {
+    "title": "Christmas dinner 2026, as cooked at home",
+    "captured": "2026-12-28",
+    "note": "Our own record of the meal."
+  },
+  "serves": 9,
+  "typeOfMeal": [
+    "Weeknight supper",
+    "Sunday roast"
+  ],
+  "timeOfYear": [
+    "Any time"
+  ],
+  "equipment": [
+    "large-steamer",
+    "small-steamer"
+  ],
+  "parts": [
+    {
+      "recipe": "steamed-carrots"
+    },
+    {
+      "recipe": "steamed-green-beans"
+    },
+    {
+      "recipe": "steamed-sweetheart-cabbage"
+    },
+    {
+      "recipe": "steamed-broccoli"
+    }
+  ],
+  "ingredients": [],
+  "steps": [
+    {
+      "id": "serve",
+      "text": "Season the vegetables and take them to the table, crunchy and soft kept apart.",
+      "kind": "action",
+      "after": [
+        "steamed-carrots/steam-crunchy",
+        "steamed-carrots/steam-soft",
+        "steamed-green-beans/steam-crunchy",
+        "steamed-green-beans/steam-soft",
+        "steamed-sweetheart-cabbage/steam-crunchy",
+        "steamed-sweetheart-cabbage/steam-soft",
+        "steamed-broccoli/steam-crunchy",
+        "steamed-broccoli/steam-soft"
+      ],
+      "anchor": {
+        "to": "serve"
+      },
+      "detail": [
+        "Set aside portions for young children before seasoning, and check they are soft enough."
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "about": "time",
+      "text": "How long both pans took to come to a steady boil was not recorded. Have them boiling before the first vegetable goes on."
+    }
+  ]
+}

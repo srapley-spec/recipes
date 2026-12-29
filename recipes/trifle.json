@@ -1,0 +1,215 @@
+{
+  "v": 1,
+  "id": "trifle",
+  "name": "Trifle",
+  "summary": "Jam sponges soaked in pear syrup and sherry, pears, almond biscuits, custard cream and whipped cream. No cooking. Built ahead and finished just before serving.",
+  "source": {
+    "title": "Mary Berry's easy trifle",
+    "publisher": "BBC Food",
+    "url": "https://www.bbc.co.uk/food/recipes/mary_berrys_trifle_83764",
+    "captured": "2026-12-28",
+    "note": "Rewritten in our own words. The original is not stored."
+  },
+  "serves": 6,
+  "time": {
+    "prepare": "under 30 minutes",
+    "cook": "none",
+    "chill": "not stated in the source"
+  },
+  "typeOfMeal": [
+    "Celebration"
+  ],
+  "timeOfYear": [
+    "Christmas"
+  ],
+  "diet": [
+    "vegetarian"
+  ],
+  "contains": [
+    "gluten",
+    "almonds",
+    "milk",
+    "alcohol if sherry is used",
+    "eggs (in most trifle sponges and almond biscuits)"
+  ],
+  "equipment": [
+    "20cm round glass trifle dish, about 6cm deep"
+  ],
+  "parts": [],
+  "ingredients": [
+    {
+      "id": "trifle-sponges",
+      "group": "Base",
+      "item": "trifle sponges",
+      "quantity": 8
+    },
+    {
+      "id": "strawberry-jam",
+      "group": "Base",
+      "item": "strawberry jam",
+      "quantity": 175,
+      "unit": "g"
+    },
+    {
+      "id": "pears-in-light-syrup",
+      "group": "Base",
+      "item": "pears in light syrup",
+      "quantity": 411,
+      "pack": "411g tin",
+      "unit": "g"
+    },
+    {
+      "id": "sherry",
+      "group": "Base",
+      "item": "sherry",
+      "quantity": 100,
+      "unit": "ml",
+      "optional": true,
+      "when": {
+        "sherry": "with-sherry"
+      }
+    },
+    {
+      "id": "ratafia-or-almond-biscuits",
+      "group": "Base",
+      "item": "ratafia or almond biscuits, broken",
+      "quantity": 8
+    },
+    {
+      "id": "double-cream",
+      "group": "Custard cream and top",
+      "item": "double cream",
+      "quantity": 300,
+      "unit": "ml",
+      "note": "used in two halves of 150ml"
+    },
+    {
+      "id": "ready-made-custard",
+      "group": "Custard cream and top",
+      "item": "ready-made custard",
+      "quantity": 400,
+      "pack": "400g tin",
+      "unit": "g"
+    },
+    {
+      "id": "vanilla-extract",
+      "group": "Custard cream and top",
+      "item": "vanilla extract",
+      "quantity": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "cherries-or-strawberries",
+      "group": "Custard cream and top",
+      "item": "cherries or strawberries",
+      "quantity": 6
+    },
+    {
+      "id": "flaked-almonds",
+      "group": "Custard cream and top",
+      "item": "flaked almonds, toasted",
+      "quantity": 25,
+      "unit": "g"
+    }
+  ],
+  "stages": [
+    {
+      "id": "build",
+      "label": "Build the trifle",
+      "when": "make ahead"
+    },
+    {
+      "id": "finish",
+      "label": "Finish",
+      "when": "just before serving"
+    }
+  ],
+  "steps": [
+    {
+      "id": "build-1",
+      "stage": "build",
+      "text": "Split each sponge, spread with jam and sandwich it back together.",
+      "kind": "action",
+      "anchor": {
+        "to": "day-before"
+      },
+      "status": "not-recorded"
+    },
+    {
+      "id": "build-2",
+      "stage": "build",
+      "text": "Drain the pears and keep the syrup. Mix 75ml of syrup with sherry to make 175ml. Without sherry, use 175ml of syrup.",
+      "kind": "action"
+    },
+    {
+      "id": "build-3",
+      "stage": "build",
+      "text": "Dip the sponge sandwiches in the liquid and line the dish with them, cutting to fit. Pour over what is left and press down firmly.",
+      "kind": "action"
+    },
+    {
+      "id": "build-4",
+      "stage": "build",
+      "text": "Chop the pears and scatter them over. Add the broken biscuits and press gently.",
+      "kind": "action"
+    },
+    {
+      "id": "build-5",
+      "stage": "build",
+      "text": "Whip 150ml of the cream to soft peaks. Stir in the custard and vanilla, spread over and level. Chill.",
+      "kind": "action"
+    },
+    {
+      "id": "chill",
+      "stage": "build",
+      "text": "Chill until serving.",
+      "kind": "hold",
+      "status": "not-recorded"
+    },
+    {
+      "id": "finish-1",
+      "stage": "finish",
+      "text": "Whip the remaining 150ml of cream to soft peaks. Spoon six dollops on top and put a cherry or strawberry on each.",
+      "kind": "action",
+      "anchor": {
+        "to": "serve",
+        "offsetMinutes": 5
+      }
+    },
+    {
+      "id": "finish-2",
+      "stage": "finish",
+      "text": "Scatter over the toasted almonds. Serve chilled.",
+      "kind": "action"
+    }
+  ],
+  "gaps": [
+    {
+      "about": "chill",
+      "text": "The source does not say how long to chill it."
+    },
+    {
+      "about": "allergens",
+      "text": "The sponges, biscuits and custard are bought. Check each packet for allergens."
+    }
+  ],
+  "choices": [
+    {
+      "id": "sherry",
+      "label": "Sherry",
+      "split": false,
+      "options": [
+        {
+          "id": "with-sherry",
+          "label": "With sherry",
+          "detail": "75ml pear syrup plus sherry to make 175ml"
+        },
+        {
+          "id": "no-sherry",
+          "label": "Without sherry",
+          "detail": "175ml pear syrup"
+        }
+      ]
+    }
+  ]
+}

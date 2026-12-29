@@ -1,0 +1,108 @@
+{
+  "v": 1,
+  "id": "mashed-potatoes",
+  "name": "Mashed potatoes",
+  "summary": "Plain mash with butter and milk added by eye.",
+  "source": {
+    "title": "Christmas dinner 2026, as cooked at home",
+    "captured": "2026-12-28",
+    "note": "Our own record of the meal."
+  },
+  "serves": 9,
+  "typeOfMeal": [
+    "Weeknight supper",
+    "Sunday roast"
+  ],
+  "timeOfYear": [
+    "Any time"
+  ],
+  "diet": [
+    "vegetarian",
+    "gluten-free"
+  ],
+  "contains": [
+    "milk"
+  ],
+  "equipment": [
+    "hob",
+    "large saucepan",
+    "potato masher"
+  ],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "item": "potatoes for mashing",
+      "quantity": 1.2,
+      "unit": "kg",
+      "status": "planned"
+    },
+    {
+      "id": "butter",
+      "item": "butter",
+      "amount": "to taste"
+    },
+    {
+      "id": "milk",
+      "item": "milk",
+      "amount": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "id": "cut",
+      "text": "Prepare the potatoes and chop them into even pieces.",
+      "kind": "action",
+      "uses": [
+        "potatoes"
+      ]
+    },
+    {
+      "id": "put-on",
+      "text": "Cover the potatoes with water and put them on to boil.",
+      "kind": "action",
+      "equipment": "hob",
+      "detail": [
+        "In 2026 they were boiling from about 15:15, for a meal at 15:50.",
+        "The same pan can make the steam for a steamer basket above it."
+      ]
+    },
+    {
+      "id": "boil",
+      "text": "Boil until completely tender when tested with a fork.",
+      "kind": "fixed",
+      "minutes": 30,
+      "detail": [
+        "The 30 minutes is an upper estimate. Start testing earlier."
+      ],
+      "equipment": "hob",
+      "status": "not-recorded",
+      "endText": "Drain the mash potatoes if a fork goes through easily."
+    },
+    {
+      "id": "mash",
+      "text": "Drain well, let the steam dry off, then mash with butter and milk until smooth and creamy.",
+      "kind": "action",
+      "uses": [
+        "butter",
+        "milk"
+      ],
+      "anchor": {
+        "to": "serve"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "about": "boil",
+      "text": "How long they boiled was not recorded. The 30 minutes is an estimate: from boiling at about 15:15 until just before serving at 15:50, the longest it can have been."
+    },
+    {
+      "about": "butter",
+      "text": "The butter and milk were added by eye and deliberately not measured."
+    },
+    {
+      "about": "time",
+      "text": "How long the hands-on steps take was not recorded. A plan allows 5 minutes for each."
+    }
+  ]
+}

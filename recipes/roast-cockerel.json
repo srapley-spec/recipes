@@ -1,0 +1,264 @@
+{
+  "v": 1,
+  "id": "roast-cockerel",
+  "name": "Roast cockerel",
+  "summary": "A large cockerel with herb butter under the skin, roasted over vegetables, water and white wine that become the gravy.",
+  "source": {
+    "title": "Christmas dinner 2026, as cooked at home",
+    "captured": "2026-12-28",
+    "note": "Our own record of the meal."
+  },
+  "serves": 9,
+  "typeOfMeal": [
+    "Celebration",
+    "Sunday roast"
+  ],
+  "timeOfYear": [
+    "Christmas"
+  ],
+  "contains": [
+    "alcohol (white wine)",
+    "sulphites (white wine)"
+  ],
+  "equipment": [
+    "main-oven",
+    "large roasting tin with a raised rack",
+    "two temperature probes",
+    "foil"
+  ],
+  "parts": [
+    {
+      "recipe": "garlic-lemon-herb-butter",
+      "note": "Goes under the skin of the breasts."
+    }
+  ],
+  "ingredients": [
+    {
+      "id": "cockerel",
+      "item": "whole cockerel, with giblets",
+      "quantity": 5.36,
+      "unit": "kg",
+      "scales": false
+    },
+    {
+      "id": "lemon",
+      "item": "lemon, cut into pieces",
+      "quantity": 0.5,
+      "group": "Cavity",
+      "scales": false
+    },
+    {
+      "id": "cavity-garlic",
+      "item": "garlic cloves, lightly crushed",
+      "quantity": 2,
+      "group": "Cavity",
+      "scales": false
+    },
+    {
+      "id": "olive-oil",
+      "item": "olive oil",
+      "quantity": 2,
+      "unit": "tbsp",
+      "group": "Outside",
+      "scales": false
+    },
+    {
+      "id": "greek-herbs",
+      "item": "Greek herb blend",
+      "quantity": 1.5,
+      "unit": "tsp",
+      "group": "Outside",
+      "scales": false
+    },
+    {
+      "id": "salt",
+      "item": "sea salt",
+      "group": "Outside",
+      "amount": "to season",
+      "scales": false
+    },
+    {
+      "id": "pepper",
+      "item": "black pepper, freshly ground",
+      "group": "Outside",
+      "amount": "to season",
+      "scales": false
+    },
+    {
+      "id": "onions",
+      "item": "brown onions, quartered",
+      "quantity": 2,
+      "group": "Roasting tin",
+      "scales": false
+    },
+    {
+      "id": "carrots",
+      "item": "carrots, roughly chopped",
+      "quantity": 2,
+      "group": "Roasting tin",
+      "scales": false
+    },
+    {
+      "id": "tin-garlic",
+      "item": "garlic cloves, lightly crushed",
+      "quantity": 2,
+      "group": "Roasting tin",
+      "scales": false
+    },
+    {
+      "id": "water",
+      "item": "water",
+      "quantity": 200,
+      "unit": "ml",
+      "group": "Roasting tin",
+      "scales": false
+    },
+    {
+      "id": "wine",
+      "item": "dry white wine",
+      "quantity": 150,
+      "unit": "ml",
+      "group": "Roasting tin",
+      "note": "A Sauvignon Blanc was used.",
+      "scales": false
+    }
+  ],
+  "steps": [
+    {
+      "id": "prepare-bird",
+      "text": "Butter and season the cockerel.",
+      "kind": "action",
+      "after": [
+        "garlic-lemon-herb-butter/mix"
+      ],
+      "detail": [
+        "Take out the giblets. Keep the neck, heart and gizzard for the tin. The liver is not used.",
+        "Pat the skin dry with kitchen paper.",
+        "Loosen the skin over both breasts with your fingers.",
+        "Share the herb butter between the breasts, push it under the skin and smooth it out from the outside.",
+        "Put the lemon and garlic loosely in the cavity.",
+        "Rub the outside with olive oil, then season all over with the herbs, salt and pepper."
+      ],
+      "uses": [
+        "cockerel",
+        "lemon",
+        "cavity-garlic",
+        "olive-oil",
+        "greek-herbs",
+        "salt",
+        "pepper"
+      ]
+    },
+    {
+      "id": "prepare-tin",
+      "text": "Fill the roasting tin, put the cockerel on its rack and place the probes.",
+      "kind": "action",
+      "detail": [
+        "Put the onions, carrots, garlic, neck, heart and gizzard in the tin.",
+        "Add the water and wine.",
+        "Set the rack above the vegetables and lay the cockerel on it, breast side up.",
+        "Put one probe in the thickest part of the breast.",
+        "Put the other in the thickest part of the inner thigh, clear of the bone."
+      ],
+      "uses": [
+        "onions",
+        "carrots",
+        "tin-garlic",
+        "water",
+        "wine"
+      ]
+    },
+    {
+      "id": "heat-oven",
+      "text": "Heat the main oven to 160°C fan.",
+      "kind": "action",
+      "after": [],
+      "equipment": "main-oven",
+      "setting": {
+        "mode": "fan",
+        "temperature": 160
+      },
+      "status": "not-recorded"
+    },
+    {
+      "id": "roast",
+      "text": "Roast uncovered, watching both probes.",
+      "kind": "fixed",
+      "minutes": 118,
+      "after": [
+        "prepare-tin",
+        "heat-oven"
+      ],
+      "equipment": "main-oven",
+      "setting": {
+        "mode": "fan",
+        "temperature": 160,
+        "note": "Turn up to 200°C fan towards the end to brown the skin."
+      },
+      "detail": [
+        "The time is only a guide, from one 5.36kg bird. The probes decide when it is done.",
+        "Turn the oven up to 200°C fan towards the end to brown the skin. In 2026 that was the last 2 minutes.",
+        "Before it comes out, check that both breast and thigh have reached a safe temperature. In 2026 we used 70°C for 2 minutes, or 75°C for 30 seconds.",
+        "In 2026 it came out with the breast at about 74°C and the thigh at about 84°C."
+      ],
+      "probes": [
+        {
+          "place": "thickest part of the breast"
+        },
+        {
+          "place": "thickest part of the inner thigh, clear of the bone"
+        }
+      ],
+      "endText": "Check both cockerel probes. Take it out of the main oven only if breast and thigh have reached a safe temperature. If not, keep roasting."
+    },
+    {
+      "id": "rest",
+      "text": "Rest the cockerel whole, loosely covered with foil, with the probes left in.",
+      "kind": "hold",
+      "detail": [
+        "In 2026 it rested from 13:01 until it was carved for 15:50. From 13:06 to 14:09 of that it was back in the main oven, set to 80°C and later 60°C, until the oven was needed.",
+        "By 15:21 the breast had fallen to 66.8°C and the thigh to 62.8°C.",
+        "If it is kept hot for a long time, keep the meat itself at 63°C or above."
+      ],
+      "probes": [
+        {
+          "place": "thickest part of the breast"
+        },
+        {
+          "place": "thickest part of the inner thigh, clear of the bone"
+        }
+      ],
+      "endText": "Carve the cockerel."
+    },
+    {
+      "id": "carve",
+      "text": "Carve the cockerel. Keep the roasting juices for gravy.",
+      "kind": "action",
+      "anchor": {
+        "to": "serve"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "about": "roast",
+      "text": "The probe targets are not set yet. They wait for the safe minimum for poultry to be confirmed."
+    },
+    {
+      "about": "heat-oven",
+      "text": "How long the oven took to heat was not recorded."
+    },
+    {
+      "about": "rest",
+      "text": "The shortest rest it needs was not recorded. In 2026 it had well over two hours."
+    },
+    {
+      "about": "rest",
+      "text": "When the oven was turned down from 80°C to 60°C was not recorded."
+    },
+    {
+      "about": "time",
+      "text": "How long the hands-on steps take was not recorded. A plan allows 5 minutes for each."
+    }
+  ]
+}

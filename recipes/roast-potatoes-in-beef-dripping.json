@@ -1,0 +1,133 @@
+{
+  "v": 1,
+  "id": "roast-potatoes-in-beef-dripping",
+  "name": "Roast potatoes in beef dripping",
+  "summary": "Skins on, parboiled, roughed up and roasted in hot beef dripping.",
+  "source": {
+    "title": "Christmas dinner 2026, as cooked at home",
+    "captured": "2026-12-28",
+    "note": "Our own record of the meal."
+  },
+  "serves": 9,
+  "typeOfMeal": [
+    "Sunday roast"
+  ],
+  "timeOfYear": [
+    "Any time"
+  ],
+  "contains": [],
+  "equipment": [
+    "hob",
+    "main-oven",
+    "large saucepan",
+    "roasting tray"
+  ],
+  "ingredients": [
+    {
+      "id": "potatoes",
+      "item": "potatoes, cut into roasting pieces",
+      "quantity": 35,
+      "note": "35 pieces after cutting, not 35 potatoes."
+    },
+    {
+      "id": "beef-dripping",
+      "item": "beef dripping",
+      "quantity": 180,
+      "unit": "g",
+      "note": "About 180g."
+    }
+  ],
+  "steps": [
+    {
+      "id": "cut",
+      "text": "Scrub the potatoes and cut them into pieces of about the same size.",
+      "kind": "action",
+      "detail": [
+        "Leave the skins on.",
+        "Cut out eyes and damaged parts."
+      ],
+      "uses": [
+        "potatoes"
+      ]
+    },
+    {
+      "id": "boil",
+      "text": "Cover the potatoes with boiling water in a large pan and bring back to a rolling boil.",
+      "kind": "action",
+      "equipment": "hob"
+    },
+    {
+      "id": "parboil",
+      "text": "Parboil until the outsides begin to soften.",
+      "kind": "fixed",
+      "minutes": 10,
+      "equipment": "hob",
+      "detail": [
+        "About 10 minutes.",
+        "Parsnips can share the pan for the last 5 minutes."
+      ],
+      "endText": "Drain the potatoes well."
+    },
+    {
+      "id": "rough-up",
+      "text": "Drain well, let the steam dry off, then shake gently to rough up the edges.",
+      "kind": "action"
+    },
+    {
+      "id": "heat-fat",
+      "text": "Heat the main oven to 220°C fan with the dripping in the roasting tray until it shimmers.",
+      "kind": "fixed",
+      "minutes": 16,
+      "after": [],
+      "equipment": "main-oven",
+      "setting": {
+        "mode": "fan",
+        "temperature": 220
+      },
+      "uses": [
+        "beef-dripping"
+      ],
+      "detail": [
+        "In 2026 the oven was turned up at 14:13 and the potatoes went in at about 14:29."
+      ],
+      "endText": "The dripping is hot. Turn the potatoes in it and turn the main oven down to 200°C fan."
+    },
+    {
+      "id": "roast",
+      "text": "Turn the potatoes in the hot dripping, spread them in one layer and roast until deep golden and crisp.",
+      "kind": "fixed",
+      "minutes": {
+        "min": 50,
+        "max": 60
+      },
+      "after": [
+        "rough-up",
+        "heat-fat"
+      ],
+      "equipment": "main-oven",
+      "setting": {
+        "mode": "fan",
+        "temperature": 200
+      },
+      "status": "planned",
+      "detail": [
+        "Turn them after about 15 minutes."
+      ],
+      "endText": "Take the roast potatoes out of the main oven if they are golden and crisp."
+    }
+  ],
+  "gaps": [
+    {
+      "about": "potatoes",
+      "text": "The variety and total weight of the potatoes were not recorded."
+    },
+    {
+      "about": "roast",
+      "text": "How long they really roasted was not recorded. 50 to 60 minutes was the plan."
+    },
+    {
+      "about": "time",
+      "text": "How long the hands-on steps take was not recorded. A plan allows 5 minutes for each."
+    }
+  ]
+}

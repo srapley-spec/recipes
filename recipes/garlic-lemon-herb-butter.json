@@ -1,0 +1,105 @@
+{
+  "v": 1,
+  "id": "garlic-lemon-herb-butter",
+  "name": "Garlic, lemon and herb butter",
+  "summary": "Soft butter with garlic, lemon zest and herbs, to go under the skin of a roasting bird.",
+  "source": {
+    "title": "Christmas dinner 2026, as cooked at home",
+    "captured": "2026-12-28",
+    "note": "Our own record of the meal."
+  },
+  "serves": 9,
+  "typeOfMeal": [
+    "Celebration",
+    "Sunday roast"
+  ],
+  "timeOfYear": [
+    "Any time"
+  ],
+  "contains": [
+    "milk"
+  ],
+  "ingredients": [
+    {
+      "id": "butter",
+      "item": "unsalted butter, softened",
+      "quantity": 100,
+      "unit": "g",
+      "scales": false
+    },
+    {
+      "id": "garlic",
+      "item": "garlic cloves, finely crushed",
+      "quantity": 4,
+      "scales": false
+    },
+    {
+      "id": "lemon",
+      "item": "lemon, zest only",
+      "quantity": 0.5,
+      "scales": false
+    },
+    {
+      "id": "greek-herbs",
+      "item": "Greek herb blend",
+      "quantity": 1.5,
+      "unit": "tsp",
+      "scales": false
+    },
+    {
+      "id": "salt",
+      "item": "sea salt",
+      "quantity": 0.5,
+      "unit": "tsp",
+      "scales": false
+    },
+    {
+      "id": "pepper",
+      "item": "black pepper, freshly ground",
+      "amount": "to taste",
+      "scales": false
+    }
+  ],
+  "steps": [
+    {
+      "id": "soften",
+      "text": "Leave the butter to soften without melting.",
+      "kind": "action",
+      "uses": [
+        "butter"
+      ],
+      "status": "not-recorded"
+    },
+    {
+      "id": "mix",
+      "text": "Mash the garlic, lemon zest, herbs, salt and pepper into the butter with a fork.",
+      "kind": "action",
+      "detail": [
+        "Crush the garlic finely.",
+        "Grate only the yellow of the lemon. The white pith is bitter."
+      ],
+      "uses": [
+        "butter",
+        "garlic",
+        "lemon",
+        "greek-herbs",
+        "salt",
+        "pepper"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "about": "soften",
+      "text": "How long the butter took to soften was not recorded."
+    },
+    {
+      "about": "ingredients",
+      "text": "The quantities are for one bird of 5.36kg."
+    },
+    {
+      "about": "time",
+      "text": "How long the hands-on steps take was not recorded. A plan allows 5 minutes for each."
+    }
+  ]
+}

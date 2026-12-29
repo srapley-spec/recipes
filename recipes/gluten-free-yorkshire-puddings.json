@@ -1,0 +1,234 @@
+{
+  "v": 1,
+  "id": "gluten-free-yorkshire-puddings",
+  "name": "Gluten-free Yorkshire puddings",
+  "summary": "Made with cornflour, baked in batches in the morning and crisped up again just before serving.",
+  "source": {
+    "title": "Christmas dinner 2026, as cooked at home",
+    "captured": "2026-12-28",
+    "note": "Our own record of the meal."
+  },
+  "serves": 24,
+  "typeOfMeal": [
+    "Sunday roast"
+  ],
+  "timeOfYear": [
+    "Any time"
+  ],
+  "diet": [
+    "gluten-free"
+  ],
+  "contains": [
+    "eggs",
+    "milk"
+  ],
+  "time": {
+    "bake": "15 to 20 minutes a batch",
+    "makes": "24 large puddings"
+  },
+  "equipment": [
+    "small-oven",
+    "six-hole Yorkshire pudding tin",
+    "stand mixer with a balloon whisk",
+    "wire cooling racks"
+  ],
+  "ingredients": [
+    {
+      "id": "cornflour",
+      "item": "cornflour",
+      "quantity": 400,
+      "unit": "g",
+      "note": "100g for each batch of six."
+    },
+    {
+      "id": "eggs",
+      "item": "large eggs",
+      "quantity": 12,
+      "note": "3 for each batch."
+    },
+    {
+      "id": "milk",
+      "item": "milk",
+      "quantity": 600,
+      "unit": "ml",
+      "note": "150ml for each batch."
+    },
+    {
+      "id": "salt",
+      "item": "salt",
+      "amount": "1 pinch for each batch"
+    },
+    {
+      "id": "beef-dripping",
+      "item": "beef dripping",
+      "quantity": 24,
+      "unit": "tsp",
+      "note": "About 1 tsp for each pudding."
+    }
+  ],
+  "stages": [
+    {
+      "id": "bake-ahead",
+      "label": "Bake ahead",
+      "when": "the morning"
+    },
+    {
+      "id": "reheat",
+      "label": "Reheat",
+      "when": "just before serving"
+    }
+  ],
+  "steps": [
+    {
+      "id": "batter",
+      "text": "Whisk the batter until smooth.",
+      "kind": "action",
+      "stage": "bake-ahead",
+      "anchor": {
+        "to": "morning"
+      },
+      "detail": [
+        "Start the cornflour and eggs slowly, then whisk at medium speed until smooth.",
+        "Pour in the milk gradually, still whisking.",
+        "Add the salt and whisk until there are no lumps.",
+        "Pour into a jug."
+      ],
+      "uses": [
+        "cornflour",
+        "eggs",
+        "milk",
+        "salt"
+      ]
+    },
+    {
+      "id": "rest-batter",
+      "text": "Cover the batter and rest it in the fridge.",
+      "kind": "hold",
+      "stage": "bake-ahead",
+      "status": "not-recorded"
+    },
+    {
+      "id": "heat-oven",
+      "text": "Heat the small oven to 200°C fan.",
+      "kind": "action",
+      "stage": "bake-ahead",
+      "equipment": "small-oven",
+      "setting": {
+        "mode": "fan",
+        "temperature": 200
+      },
+      "status": "not-recorded"
+    },
+    {
+      "id": "heat-tin-first",
+      "text": "Put the tin in to heat with about 1 tsp of dripping in each hole.",
+      "kind": "fixed",
+      "minutes": 5,
+      "stage": "bake-ahead",
+      "equipment": "small-oven",
+      "setting": {
+        "mode": "fan",
+        "temperature": 200
+      },
+      "uses": [
+        "beef-dripping"
+      ],
+      "detail": [
+        "The first batch needs about 10 minutes of heating in all. This is the first half."
+      ],
+      "endText": "Leave the tin in the small oven for 5 more minutes."
+    },
+    {
+      "id": "heat-tin",
+      "text": "Heat the tin and dripping until the fat is extremely hot.",
+      "kind": "fixed",
+      "minutes": 5,
+      "stage": "bake-ahead",
+      "equipment": "small-oven",
+      "setting": {
+        "mode": "fan",
+        "temperature": 200
+      },
+      "uses": [
+        "beef-dripping"
+      ],
+      "detail": [
+        "Top up the dripping between batches if needed.",
+        "Whisk the rested batter gently before you fill the tin."
+      ],
+      "endText": "Take the hot tin out of the small oven, half fill each hole quickly and put it straight back.",
+      "repeat": {
+        "times": 4,
+        "with": [
+          "bake"
+        ],
+        "label": "Batch"
+      }
+    },
+    {
+      "id": "bake",
+      "text": "Bake six puddings. Keep the door shut for the first 15 minutes.",
+      "kind": "fixed",
+      "minutes": {
+        "min": 15,
+        "max": 20
+      },
+      "stage": "bake-ahead",
+      "equipment": "small-oven",
+      "setting": {
+        "mode": "fan",
+        "temperature": 200
+      },
+      "detail": [
+        "They are done when well risen, golden and firm."
+      ],
+      "endText": "Take the puddings out of the small oven when they are golden and firm, and put them on a rack."
+    },
+    {
+      "id": "cool",
+      "text": "Cool the puddings one by one on wire racks, then put them in the fridge promptly.",
+      "kind": "action",
+      "stage": "bake-ahead"
+    },
+    {
+      "id": "reheat",
+      "text": "Reheat the puddings on dry trays, in one layer, with no more fat.",
+      "kind": "fixed",
+      "minutes": {
+        "min": 4,
+        "max": 5
+      },
+      "stage": "reheat",
+      "setting": {
+        "mode": "fan",
+        "temperature": 200
+      },
+      "anchor": {
+        "to": "serve"
+      },
+      "status": "planned",
+      "detail": [
+        "Check they are crisp and hot all the way through."
+      ],
+      "endText": "Take the puddings out of the oven if they are crisp and hot all the way through."
+    }
+  ],
+  "gaps": [
+    {
+      "about": "rest-batter",
+      "text": "How long the batter rested was not recorded."
+    },
+    {
+      "about": "reheat",
+      "text": "How long reheating really took, and in which oven, was not recorded. It worked well."
+    },
+    {
+      "about": "heat-oven",
+      "text": "How long the oven took to heat was not recorded."
+    },
+    {
+      "about": "time",
+      "text": "How long the hands-on steps take was not recorded. A plan allows 5 minutes for each."
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "v": 1,
+  "id": "steamed-broccoli",
+  "name": "Steamed broccoli",
+  "summary": "Steamed two ways: crunchy after 5 minutes, soft after 10.",
+  "source": {
+    "title": "Christmas dinner 2026, as cooked at home",
+    "captured": "2026-12-28",
+    "note": "Our own record of the meal."
+  },
+  "serves": 9,
+  "typeOfMeal": [
+    "Weeknight supper",
+    "Sunday roast"
+  ],
+  "timeOfYear": [
+    "Any time"
+  ],
+  "diet": [
+    "vegetarian",
+    "vegan",
+    "gluten-free"
+  ],
+  "contains": [],
+  "equipment": [
+    "small-steamer"
+  ],
+  "choices": [
+    {
+      "id": "doneness",
+      "label": "How cooked",
+      "split": true,
+      "kind": "vegetable-doneness",
+      "options": [
+        {
+          "id": "crunchy",
+          "label": "Crunchy"
+        },
+        {
+          "id": "soft",
+          "label": "Soft"
+        }
+      ]
+    }
+  ],
+  "ingredients": [
+    {
+      "id": "broccoli",
+      "item": "broccoli",
+      "quantity": 2,
+      "status": "planned",
+      "note": "Large heads."
+    }
+  ],
+  "steps": [
+    {
+      "id": "cut",
+      "text": "Cut the broccoli into florets of about the same size.",
+      "kind": "action",
+      "uses": [
+        "broccoli"
+      ]
+    },
+    {
+      "id": "steam-crunchy",
+      "text": "Steam the crunchy broccoli.",
+      "kind": "fixed",
+      "minutes": 5,
+      "after": [
+        "cut"
+      ],
+      "when": {
+        "doneness": "crunchy"
+      },
+      "equipment": "small-steamer",
+      "status": "planned",
+      "endText": "Take the crunchy broccoli out of the small steamer."
+    },
+    {
+      "id": "steam-soft",
+      "text": "Steam the soft broccoli.",
+      "kind": "fixed",
+      "minutes": 10,
+      "after": [
+        "cut"
+      ],
+      "when": {
+        "doneness": "soft"
+      },
+      "equipment": "small-steamer",
+      "status": "planned",
+      "endText": "Take the soft broccoli out of the small steamer."
+    }
+  ],
+  "gaps": [
+    {
+      "about": "time",
+      "text": "The steaming times are the agreed schedule for Christmas 2026. When each portion really came out was not recorded."
+    },
+    {
+      "about": "time",
+      "text": "How long the hands-on steps take was not recorded. A plan allows 5 minutes for each."
+    }
+  ]
+}

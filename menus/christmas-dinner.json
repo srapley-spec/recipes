@@ -1,0 +1,43 @@
+{
+  "v": 1,
+  "id": "christmas-dinner",
+  "name": "Christmas dinner",
+  "summary": "A starter, two roasts with everything that goes with them, and several puddings. What the starter and the other puddings were is not recorded yet.",
+  "typeOfMeal": [
+    "Celebration"
+  ],
+  "timeOfYear": [
+    "Christmas"
+  ],
+  "courses": [
+    {
+      "id": "starter",
+      "name": "Starter",
+      "dishes": []
+    },
+    {
+      "id": "main",
+      "name": "Main",
+      "dishes": [
+        "roast-cockerel",
+        "roast-rib-of-beef",
+        "gluten-free-yorkshire-puddings",
+        "roast-potatoes-in-beef-dripping",
+        "roast-parsnips-and-onions-in-goose-fat",
+        "mashed-potatoes",
+        "steamed-vegetables",
+        "buttered-petit-pois-with-mint",
+        "pigs-in-blankets",
+        "stuffing",
+        "beef-and-cockerel-gravy"
+      ]
+    },
+    {
+      "id": "puddings",
+      "name": "Puddings",
+      "dishes": [
+        "trifle"
+      ]
+    }
+  ]
+}

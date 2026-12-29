@@ -1,0 +1,140 @@
+{
+  "v": 1,
+  "id": "roast-parsnips-and-onions-in-goose-fat",
+  "name": "Roast parsnips and onions in goose fat",
+  "summary": "Parboiled parsnips and thick onion quarters, roasted until caramelised. No honey or sugar.",
+  "source": {
+    "title": "Christmas dinner 2026, as cooked at home",
+    "captured": "2026-12-28",
+    "note": "Our own record of the meal."
+  },
+  "serves": 9,
+  "typeOfMeal": [
+    "Sunday roast"
+  ],
+  "timeOfYear": [
+    "Winter",
+    "Christmas"
+  ],
+  "contains": [],
+  "equipment": [
+    "hob",
+    "main-oven",
+    "roasting tray"
+  ],
+  "ingredients": [
+    {
+      "id": "parsnips",
+      "item": "parsnips",
+      "quantity": 1,
+      "unit": "kg",
+      "status": "planned"
+    },
+    {
+      "id": "red-onion",
+      "item": "red onion",
+      "quantity": 1
+    },
+    {
+      "id": "white-onions",
+      "item": "white onions",
+      "quantity": 2,
+      "status": "planned"
+    },
+    {
+      "id": "goose-fat",
+      "item": "goose fat",
+      "quantity": 80,
+      "unit": "g",
+      "note": "About 80g."
+    }
+  ],
+  "steps": [
+    {
+      "id": "cut",
+      "text": "Peel the parsnips and onions and cut them up.",
+      "kind": "action",
+      "detail": [
+        "Halve or quarter the parsnips lengthways, depending on size. Cut out any woody centres.",
+        "Cut the onions into thick quarters through the root, so the layers hold together."
+      ],
+      "uses": [
+        "parsnips",
+        "red-onion",
+        "white-onions"
+      ]
+    },
+    {
+      "id": "parboil",
+      "text": "Parboil the parsnips.",
+      "kind": "fixed",
+      "minutes": 5,
+      "equipment": "hob",
+      "detail": [
+        "About 5 minutes. In 2026 they went into the roast potatoes’ pan for its last 5 minutes.",
+        "The onions are not boiled."
+      ],
+      "endText": "Drain the parsnips."
+    },
+    {
+      "id": "dry",
+      "text": "Drain the parsnips and let the steam dry off.",
+      "kind": "action"
+    },
+    {
+      "id": "into-oven",
+      "text": "Turn the parsnips and onions in hot goose fat, spread them out and put them in the oven.",
+      "kind": "action",
+      "equipment": "main-oven",
+      "setting": {
+        "mode": "fan",
+        "temperature": 200
+      },
+      "uses": [
+        "goose-fat"
+      ],
+      "detail": [
+        "Heat the goose fat in its own roasting tray first.",
+        "In 2026 they went in at about 14:47, for a meal at 15:50."
+      ]
+    },
+    {
+      "id": "roast",
+      "text": "Roast until tender and caramelised, turning them part way through.",
+      "kind": "fixed",
+      "minutes": 58,
+      "equipment": "main-oven",
+      "setting": {
+        "mode": "fan",
+        "temperature": 200
+      },
+      "status": "not-recorded",
+      "detail": [
+        "The 58 minutes is an upper estimate. Start checking earlier."
+      ],
+      "endText": "Take the parsnips and onions out of the main oven if they are tender and caramelised."
+    },
+    {
+      "id": "serve",
+      "text": "Take the parsnips and onions to the table.",
+      "kind": "action",
+      "anchor": {
+        "to": "serve"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "about": "roast",
+      "text": "When they came out was not recorded, so the roasting time is not known. The 58 minutes is an estimate: from going in at about 14:47 until just before serving at 15:50, the longest it can have been."
+    },
+    {
+      "about": "into-oven",
+      "text": "Which oven they went in, and how long the goose fat took to heat, were not recorded. The main oven is assumed because it was at 200°C with the potatoes."
+    },
+    {
+      "about": "time",
+      "text": "How long the hands-on steps take was not recorded. A plan allows 5 minutes for each."
+    }
+  ]
+}

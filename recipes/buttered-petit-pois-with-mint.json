@@ -1,0 +1,96 @@
+{
+  "v": 1,
+  "id": "buttered-petit-pois-with-mint",
+  "name": "Buttered petit pois with fresh mint",
+  "summary": "Frozen petit pois with butter and freshly sliced mint.",
+  "source": {
+    "title": "Christmas dinner 2026, as cooked at home",
+    "captured": "2026-12-28",
+    "note": "Our own record of the meal."
+  },
+  "serves": 9,
+  "typeOfMeal": [
+    "Weeknight supper"
+  ],
+  "timeOfYear": [
+    "Any time"
+  ],
+  "diet": [
+    "vegetarian",
+    "gluten-free"
+  ],
+  "contains": [
+    "milk"
+  ],
+  "equipment": [
+    "hob"
+  ],
+  "ingredients": [
+    {
+      "id": "petit-pois",
+      "item": "frozen petit pois",
+      "status": "not-recorded"
+    },
+    {
+      "id": "butter",
+      "item": "butter",
+      "quantity": 20,
+      "unit": "g",
+      "note": "About 20g."
+    },
+    {
+      "id": "mint",
+      "item": "fresh mint leaves",
+      "amount": "a small handful"
+    }
+  ],
+  "steps": [
+    {
+      "id": "pick-mint",
+      "text": "Pick the mint leaves, wash them and dry them. Leave them whole for now.",
+      "kind": "action",
+      "uses": [
+        "mint"
+      ]
+    },
+    {
+      "id": "cook",
+      "text": "Cook the petit pois from frozen, following the packet.",
+      "kind": "action",
+      "equipment": "hob",
+      "uses": [
+        "petit-pois"
+      ],
+      "status": "not-recorded"
+    },
+    {
+      "id": "finish",
+      "text": "Drain well, then toss with the butter and freshly sliced mint until the butter has melted.",
+      "kind": "action",
+      "detail": [
+        "Stack the mint leaves and slice them finely with a sharp knife just before they go in."
+      ],
+      "uses": [
+        "butter",
+        "mint"
+      ],
+      "anchor": {
+        "to": "serve"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "about": "petit-pois",
+      "text": "How many petit pois were cooked was not recorded."
+    },
+    {
+      "about": "cook",
+      "text": "The packet’s cooking time was not recorded. A plan allows 5 minutes."
+    },
+    {
+      "about": "time",
+      "text": "How long the hands-on steps take was not recorded. A plan allows 5 minutes for each."
+    }
+  ]
+}

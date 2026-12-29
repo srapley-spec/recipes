@@ -1,0 +1,66 @@
+{
+  "v": 1,
+  "id": "pigs-in-blankets",
+  "name": "Pigs in blankets",
+  "summary": "Bought ready made and cooked in the air fryer, which keeps the ovens free.",
+  "source": {
+    "title": "Christmas dinner 2026, as cooked at home",
+    "captured": "2026-12-28",
+    "note": "Our own record of the meal."
+  },
+  "serves": 9,
+  "typeOfMeal": [
+    "Celebration"
+  ],
+  "timeOfYear": [
+    "Christmas"
+  ],
+  "equipment": [
+    "air-fryer"
+  ],
+  "ingredients": [
+    {
+      "id": "pigs-in-blankets",
+      "item": "ready-made pigs in blankets",
+      "status": "not-recorded"
+    }
+  ],
+  "steps": [
+    {
+      "id": "cook",
+      "text": "Cook in the air fryer with space between them and no extra fat, turning them half way.",
+      "kind": "fixed",
+      "minutes": {
+        "min": 15,
+        "max": 20
+      },
+      "equipment": "air-fryer",
+      "setting": {
+        "temperature": 180
+      },
+      "status": "planned",
+      "uses": [
+        "pigs-in-blankets"
+      ],
+      "detail": [
+        "Check the sausages are thoroughly cooked all the way through before serving.",
+        "The packet gave 180°C for 25 minutes in an oven."
+      ],
+      "endText": "Check the pigs in blankets are cooked all the way through, then take them out of the air fryer."
+    }
+  ],
+  "gaps": [
+    {
+      "about": "pigs-in-blankets",
+      "text": "How many were cooked was not recorded."
+    },
+    {
+      "about": "cook",
+      "text": "How long they really took in the air fryer was not recorded. 15 to 20 minutes was the plan."
+    },
+    {
+      "about": "allergens",
+      "text": "What the pigs in blankets contained was not recorded. Check the packet for allergens."
+    }
+  ]
+}

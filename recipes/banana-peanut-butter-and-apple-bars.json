@@ -1,0 +1,157 @@
+{
+  "id": "banana-peanut-butter-and-apple-bars",
+  "name": "Banana, peanut butter and apple bars",
+  "v": 1,
+  "summary": "Soft baked bars made with ripe banana, peanut butter, egg and grated apple, spiced with cinnamon. Makes 12 bars.",
+  "serves": 12,
+  "time": {
+    "bake": "18 to 20 minutes"
+  },
+  "contains": [
+    "peanuts",
+    "peanut butter",
+    "eggs"
+  ],
+  "equipment": [
+    "main-oven",
+    "baking-dish",
+    "mixing-bowl",
+    "grater"
+  ],
+  "ingredients": [
+    {
+      "id": "bananas",
+      "item": "medium bananas",
+      "quantity": 2,
+      "note": "Mashed. Very ripe ones work best."
+    },
+    {
+      "id": "peanut-butter",
+      "item": "peanut butter",
+      "quantity": 250,
+      "unit": "g",
+      "note": "The source also gives this as 1 cup."
+    },
+    {
+      "id": "eggs",
+      "item": "medium eggs",
+      "quantity": 2
+    },
+    {
+      "id": "apple",
+      "item": "small apple",
+      "quantity": 2,
+      "note": "Grated."
+    },
+    {
+      "id": "baking-powder",
+      "item": "baking powder",
+      "quantity": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "cinnamon",
+      "item": "ground cinnamon",
+      "quantity": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": "heat-oven",
+      "text": "Set the main oven to 180°C to heat up.",
+      "kind": "action",
+      "equipment": "main-oven",
+      "setting": {
+        "temperature": 180
+      }
+    },
+    {
+      "id": "line-dish",
+      "text": "Line a baking dish with baking parchment.",
+      "detail": [
+        "Use a dish with raised sides, about 25 cm square."
+      ],
+      "kind": "action"
+    },
+    {
+      "id": "mash-bananas",
+      "text": "Mash the bananas in a large bowl.",
+      "kind": "action",
+      "uses": [
+        "bananas"
+      ]
+    },
+    {
+      "id": "grate-apple",
+      "text": "Grate the apple finely.",
+      "kind": "action",
+      "uses": [
+        "apple"
+      ]
+    },
+    {
+      "id": "mix",
+      "text": "Add everything else to the bananas and stir to an even mixture.",
+      "kind": "action",
+      "uses": [
+        "bananas",
+        "peanut-butter",
+        "eggs",
+        "apple",
+        "baking-powder",
+        "cinnamon"
+      ]
+    },
+    {
+      "id": "fill-dish",
+      "text": "Tip the mixture into the lined dish and level the top.",
+      "kind": "action"
+    },
+    {
+      "id": "bake",
+      "text": "Bake in the main oven until the top is golden brown.",
+      "kind": "fixed",
+      "minutes": {
+        "min": 18,
+        "max": 20
+      },
+      "endText": "Check the top is golden brown, then take the dish out of the main oven.",
+      "equipment": "main-oven",
+      "setting": {
+        "temperature": 180
+      }
+    },
+    {
+      "id": "cool",
+      "text": "Leave to go completely cold in the dish.",
+      "kind": "hold",
+      "endText": "Check the bake is completely cold, then move it to a board to cut."
+    },
+    {
+      "id": "slice",
+      "text": "Cut into 12 bars and serve.",
+      "kind": "action"
+    }
+  ],
+  "gaps": [
+    {
+      "about": "cool",
+      "text": "The source does not say how long the bake takes to cool.",
+      "ask": "How long did it take to cool completely?"
+    }
+  ],
+  "source": {
+    "title": "Banana, peanut butter and apple bars",
+    "captured": "2026-12-29"
+  },
+  "checkedFree": [
+    "gluten"
+  ],
+  "typeOfMeal": [
+    "Baby meals"
+  ],
+  "timeOfYear": [
+    "Any time"
+  ]
+}

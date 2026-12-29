@@ -182,9 +182,9 @@
     },
     {
       "id": "roast",
-      "text": "Roast uncovered until breast and thigh have both reached 70°C.",
+      "text": "Roast uncovered until breast and thigh have both stayed at 70°C or above for 2 minutes.",
       "kind": "probe",
-      "minutes": 107,
+      "minutes": 109,
       "after": [
         "prepare-tin",
         "heat-oven"
@@ -195,7 +195,10 @@
         "temperature": 160
       },
       "detail": [
-        "The time is only a guide. In 2026 a 5.36kg bird took about 107 minutes for the breast to reach 70°C, and the thigh was ahead of it."
+        "When both probes get to 70°C, turn the main oven up to 200°C fan. It browns the skin during the 2 minutes.",
+        "Reaching 70°C is not enough by itself. It must stay there for 2 minutes to be safe. If either probe drops below 70°C, the 2 minutes start again.",
+        "The time is only a guide. In 2026 a 5.36kg bird took about 107 minutes for the breast to reach 70°C, and the thigh was ahead of it.",
+        "In 2026 it came out with the breast at about 74°C and the thigh at about 84°C."
       ],
       "probes": [
         {
@@ -209,33 +212,8 @@
           "food": "poultry"
         }
       ],
-      "endText": "Turn the main oven up to 200°C fan and leave the cockerel in for at least 2 more minutes.",
+      "endText": "Take the cockerel out of the main oven only if both probes have stayed at 70°C or above for 2 minutes.",
       "allProbes": true
-    },
-    {
-      "id": "brown",
-      "text": "Brown the skin at 200°C fan, and check breast and thigh both stay at 70°C or above for 2 minutes.",
-      "kind": "fixed",
-      "minutes": 2,
-      "equipment": "main-oven",
-      "setting": {
-        "mode": "fan",
-        "temperature": 200
-      },
-      "detail": [
-        "Reaching 70°C is not enough by itself. It must stay there for 2 minutes to be safe.",
-        "If either probe drops below 70°C, start the 2 minutes again.",
-        "In 2026 it came out with the breast at about 74°C and the thigh at about 84°C."
-      ],
-      "probes": [
-        {
-          "place": "thickest part of the breast"
-        },
-        {
-          "place": "thickest part of the inner thigh, clear of the bone"
-        }
-      ],
-      "endText": "Take the cockerel out of the main oven only if both probes have stayed at 70°C or above for 2 minutes."
     },
     {
       "id": "rest",

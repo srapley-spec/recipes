@@ -4,26 +4,31 @@
     "poultry": {
       "label": "Poultry and game birds",
       "minimum": 70,
+      "holdMinutes": 2,
       "source": "GOV.UK, Cooking your food: 70°C for 2 minutes in the middle, not just reaching 70°C. https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food"
     },
     "pork": {
       "label": "Pork",
       "minimum": 70,
+      "holdMinutes": 2,
       "source": "GOV.UK, Cooking your food: 70°C for 2 minutes in the middle, not just reaching 70°C. https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food"
     },
     "rolled-joint": {
       "label": "Rolled or stuffed joints of any meat",
       "minimum": 70,
+      "holdMinutes": 2,
       "source": "GOV.UK, Cooking your food: 70°C for 2 minutes in the middle, not just reaching 70°C. https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food"
     },
     "mince": {
       "label": "Mince, sausages and burgers",
       "minimum": 70,
+      "holdMinutes": 2,
       "source": "GOV.UK, Cooking your food: 70°C for 2 minutes in the middle, not just reaching 70°C. https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food"
     },
     "offal": {
       "label": "Offal, such as liver and kidney",
       "minimum": 70,
+      "holdMinutes": 2,
       "source": "GOV.UK, Cooking your food: 70°C for 2 minutes in the middle, not just reaching 70°C. https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food"
     },
     "whole-beef": {

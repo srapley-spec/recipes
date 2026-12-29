@@ -1,0 +1,930 @@
+{
+  "v": 1,
+  "id": "christmas-dinner-2026",
+  "name": "Christmas dinner 2026",
+  "menu": "christmas-dinner",
+  "date": "2026-12-25",
+  "away": false,
+  "headCount": 9,
+  "choices": {
+    "steamed-carrots": {
+      "doneness": {
+        "crunchy": 4,
+        "soft": 5
+      }
+    },
+    "steamed-green-beans": {
+      "doneness": {
+        "crunchy": 4,
+        "soft": 5
+      }
+    },
+    "steamed-sweetheart-cabbage": {
+      "doneness": {
+        "crunchy": 4,
+        "soft": 5
+      }
+    },
+    "steamed-broccoli": {
+      "doneness": {
+        "crunchy": 4,
+        "soft": 5
+      }
+    }
+  },
+  "courses": [
+    {
+      "id": "starter",
+      "name": "Starter",
+      "plannedServeAt": "2026-12-25T12:00:00+00:00",
+      "servedAt": "2026-12-25T12:00:00+00:00"
+    },
+    {
+      "id": "main",
+      "name": "Main",
+      "plannedServeAt": "2026-12-25T15:50:00+00:00",
+      "servedAt": "2026-12-25T15:50:00+00:00"
+    }
+  ],
+  "pins": {
+    "beef-and-cockerel-gravy": "83176ce70817c3664bb5bf8dd224a05dbf4c491d",
+    "buttered-petit-pois-with-mint": "83176ce70817c3664bb5bf8dd224a05dbf4c491d",
+    "garlic-lemon-herb-butter": "83176ce70817c3664bb5bf8dd224a05dbf4c491d",
+    "gluten-free-yorkshire-puddings": "83176ce70817c3664bb5bf8dd224a05dbf4c491d",
+    "mashed-potatoes": "83176ce70817c3664bb5bf8dd224a05dbf4c491d",
+    "pigs-in-blankets": "83176ce70817c3664bb5bf8dd224a05dbf4c491d",
+    "roast-cockerel": "83176ce70817c3664bb5bf8dd224a05dbf4c491d",
+    "roast-parsnips-and-onions-in-goose-fat": "83176ce70817c3664bb5bf8dd224a05dbf4c491d",
+    "roast-potatoes-in-beef-dripping": "83176ce70817c3664bb5bf8dd224a05dbf4c491d",
+    "roast-rib-of-beef": "83176ce70817c3664bb5bf8dd224a05dbf4c491d",
+    "steamed-broccoli": "83176ce70817c3664bb5bf8dd224a05dbf4c491d",
+    "steamed-carrots": "83176ce70817c3664bb5bf8dd224a05dbf4c491d",
+    "steamed-green-beans": "83176ce70817c3664bb5bf8dd224a05dbf4c491d",
+    "steamed-sweetheart-cabbage": "83176ce70817c3664bb5bf8dd224a05dbf4c491d",
+    "steamed-vegetables": "83176ce70817c3664bb5bf8dd224a05dbf4c491d",
+    "stuffing": "83176ce70817c3664bb5bf8dd224a05dbf4c491d",
+    "trifle": "83176ce70817c3664bb5bf8dd224a05dbf4c491d"
+  },
+  "steps": [
+    {
+      "id": "roast-cockerel/garlic-lemon-herb-butter/soften",
+      "text": "Leave the butter to soften without melting.",
+      "status": "done"
+    },
+    {
+      "id": "roast-cockerel/garlic-lemon-herb-butter/mix",
+      "text": "Mash the garlic, lemon zest, herbs, salt and pepper into the butter with a fork.",
+      "status": "done"
+    },
+    {
+      "id": "roast-cockerel/prepare-bird",
+      "text": "Butter and season the cockerel.",
+      "status": "done"
+    },
+    {
+      "id": "roast-cockerel/prepare-tin",
+      "text": "Fill the roasting tin, put the cockerel on its rack and place the probes.",
+      "status": "done"
+    },
+    {
+      "id": "roast-cockerel/heat-oven",
+      "text": "Heat the main oven to 160°C fan.",
+      "status": "done"
+    },
+    {
+      "id": "roast-cockerel/roast",
+      "text": "Roast uncovered, watching both probes.",
+      "status": "done",
+      "actual": {
+        "start": "2026-12-25T11:03:00+00:00",
+        "end": "2026-12-25T13:01:00+00:00"
+      }
+    },
+    {
+      "id": "roast-cockerel/rest",
+      "text": "Rest the cockerel whole, loosely covered with foil, with the probes left in.",
+      "status": "done",
+      "actual": {
+        "start": "2026-12-25T13:01:00+00:00"
+      }
+    },
+    {
+      "id": "roast-cockerel/carve",
+      "text": "Carve the cockerel. Keep the roasting juices for gravy.",
+      "status": "done"
+    },
+    {
+      "id": "roast-rib-of-beef/prepare-beef",
+      "text": "Cut the beef into two equal joints, dry them, oil them and season them.",
+      "status": "done",
+      "actual": {
+        "start": "2026-12-25T12:05:00+00:00"
+      }
+    },
+    {
+      "id": "roast-rib-of-beef/prepare-tin",
+      "text": "Fill the roasting tin with the vegetables and herbs.",
+      "status": "done"
+    },
+    {
+      "id": "roast-rib-of-beef/sear",
+      "text": "Sear both joints all over in a very hot frying pan.",
+      "status": "done"
+    },
+    {
+      "id": "roast-rib-of-beef/load",
+      "text": "Put both joints on the vegetables, cover them with the flattened fat and place the probes.",
+      "status": "done"
+    },
+    {
+      "id": "roast-rib-of-beef/roast-rare",
+      "text": "Roast the rare joint, uncovered.",
+      "status": "done",
+      "actual": {
+        "start": "2026-12-25T13:03:00+00:00",
+        "end": "2026-12-25T14:48:00+00:00"
+      }
+    },
+    {
+      "id": "roast-rib-of-beef/roast-medium-well",
+      "text": "Roast the medium-well joint, uncovered.",
+      "status": "done",
+      "actual": {
+        "start": "2026-12-25T13:03:00+00:00",
+        "end": "2026-12-25T14:59:00+00:00"
+      }
+    },
+    {
+      "id": "roast-rib-of-beef/rest-rare",
+      "text": "Rest the rare joint under loose foil, with its probe left in.",
+      "status": "done",
+      "actual": {
+        "start": "2026-12-25T14:48:00+00:00"
+      }
+    },
+    {
+      "id": "roast-rib-of-beef/rest-medium-well",
+      "text": "Rest the medium-well joint under loose foil, with its probe left in.",
+      "status": "done",
+      "actual": {
+        "start": "2026-12-25T14:59:00+00:00"
+      }
+    },
+    {
+      "id": "roast-rib-of-beef/carve",
+      "text": "Carve both joints. Keep the roasting juices for gravy.",
+      "status": "done"
+    },
+    {
+      "id": "gluten-free-yorkshire-puddings/batter",
+      "text": "Whisk the batter until smooth.",
+      "status": "done"
+    },
+    {
+      "id": "gluten-free-yorkshire-puddings/rest-batter",
+      "text": "Cover the batter and rest it in the fridge.",
+      "status": "done"
+    },
+    {
+      "id": "gluten-free-yorkshire-puddings/heat-oven",
+      "text": "Heat the small oven to 200°C fan.",
+      "status": "done"
+    },
+    {
+      "id": "gluten-free-yorkshire-puddings/heat-tin-first",
+      "text": "Put the tin in to heat with about 1 tsp of dripping in each hole.",
+      "status": "done"
+    },
+    {
+      "id": "gluten-free-yorkshire-puddings/heat-tin.1",
+      "text": "Heat the tin and dripping until the fat is extremely hot.",
+      "status": "done"
+    },
+    {
+      "id": "gluten-free-yorkshire-puddings/bake.1",
+      "text": "Bake six puddings. Keep the door shut for the first 15 minutes.",
+      "status": "done",
+      "actual": {
+        "start": "2026-12-25T10:32:00+00:00"
+      }
+    },
+    {
+      "id": "gluten-free-yorkshire-puddings/heat-tin.2",
+      "text": "Heat the tin and dripping until the fat is extremely hot.",
+      "status": "done"
+    },
+    {
+      "id": "gluten-free-yorkshire-puddings/bake.2",
+      "text": "Bake six puddings. Keep the door shut for the first 15 minutes.",
+      "status": "done",
+      "actual": {
+        "start": "2026-12-25T10:55:00+00:00",
+        "end": "2026-12-25T11:15:00+00:00"
+      }
+    },
+    {
+      "id": "gluten-free-yorkshire-puddings/heat-tin.3",
+      "text": "Heat the tin and dripping until the fat is extremely hot.",
+      "status": "done"
+    },
+    {
+      "id": "gluten-free-yorkshire-puddings/bake.3",
+      "text": "Bake six puddings. Keep the door shut for the first 15 minutes.",
+      "status": "done"
+    },
+    {
+      "id": "gluten-free-yorkshire-puddings/heat-tin.4",
+      "text": "Heat the tin and dripping until the fat is extremely hot.",
+      "status": "done"
+    },
+    {
+      "id": "gluten-free-yorkshire-puddings/bake.4",
+      "text": "Bake six puddings. Keep the door shut for the first 15 minutes.",
+      "status": "done",
+      "actual": {
+        "start": "2026-12-25T11:44:00+00:00"
+      }
+    },
+    {
+      "id": "gluten-free-yorkshire-puddings/cool",
+      "text": "Cool the puddings one by one on wire racks, then put them in the fridge promptly.",
+      "status": "done"
+    },
+    {
+      "id": "gluten-free-yorkshire-puddings/reheat",
+      "text": "Reheat the puddings on dry trays, in one layer, with no more fat.",
+      "status": "done"
+    },
+    {
+      "id": "roast-potatoes-in-beef-dripping/cut",
+      "text": "Scrub the potatoes and cut them into pieces of about the same size.",
+      "status": "done"
+    },
+    {
+      "id": "roast-potatoes-in-beef-dripping/boil",
+      "text": "Cover the potatoes with boiling water in a large pan and bring back to a rolling boil.",
+      "status": "done",
+      "actual": {
+        "start": "2026-12-25T13:55:00+00:00"
+      }
+    },
+    {
+      "id": "roast-potatoes-in-beef-dripping/parboil",
+      "text": "Parboil until the outsides begin to soften.",
+      "status": "done"
+    },
+    {
+      "id": "roast-potatoes-in-beef-dripping/rough-up",
+      "text": "Drain well, let the steam dry off, then shake gently to rough up the edges.",
+      "status": "done"
+    },
+    {
+      "id": "roast-potatoes-in-beef-dripping/heat-fat",
+      "text": "Heat the main oven to 220°C fan with the dripping in the roasting tray until it shimmers.",
+      "status": "done",
+      "actual": {
+        "start": "2026-12-25T14:13:00+00:00",
+        "end": "2026-12-25T14:29:00+00:00"
+      }
+    },
+    {
+      "id": "roast-potatoes-in-beef-dripping/roast",
+      "text": "Turn the potatoes in the hot dripping, spread them in one layer and roast until deep golden and crisp.",
+      "status": "done",
+      "actual": {
+        "start": "2026-12-25T14:29:00+00:00"
+      }
+    },
+    {
+      "id": "roast-parsnips-and-onions-in-goose-fat/cut",
+      "text": "Peel the parsnips and onions and cut them up.",
+      "status": "done"
+    },
+    {
+      "id": "roast-parsnips-and-onions-in-goose-fat/parboil",
+      "text": "Parboil the parsnips.",
+      "status": "done",
+      "actual": {
+        "start": "2026-12-25T14:10:00+00:00"
+      }
+    },
+    {
+      "id": "roast-parsnips-and-onions-in-goose-fat/dry",
+      "text": "Drain the parsnips and let the steam dry off.",
+      "status": "done"
+    },
+    {
+      "id": "roast-parsnips-and-onions-in-goose-fat/into-oven",
+      "text": "Turn the parsnips and onions in hot goose fat, spread them out and put them in the oven.",
+      "status": "done"
+    },
+    {
+      "id": "roast-parsnips-and-onions-in-goose-fat/roast",
+      "text": "Roast until tender and caramelised, turning them part way through.",
+      "status": "done",
+      "actual": {
+        "start": "2026-12-25T14:47:00+00:00"
+      }
+    },
+    {
+      "id": "roast-parsnips-and-onions-in-goose-fat/serve",
+      "text": "Take the parsnips and onions to the table.",
+      "status": "done"
+    },
+    {
+      "id": "mashed-potatoes/cut",
+      "text": "Prepare the potatoes and chop them into even pieces.",
+      "status": "done"
+    },
+    {
+      "id": "mashed-potatoes/put-on",
+      "text": "Cover the potatoes with water and put them on to boil.",
+      "status": "done"
+    },
+    {
+      "id": "mashed-potatoes/boil",
+      "text": "Boil until completely tender when tested with a fork.",
+      "status": "done",
+      "actual": {
+        "start": "2026-12-25T15:15:00+00:00"
+      }
+    },
+    {
+      "id": "mashed-potatoes/mash",
+      "text": "Drain well, let the steam dry off, then mash with butter and milk until smooth and creamy.",
+      "status": "done"
+    },
+    {
+      "id": "steamed-vegetables/steamed-carrots/cut",
+      "text": "Peel the carrots and slice them into rounds.",
+      "status": "done"
+    },
+    {
+      "id": "steamed-vegetables/steamed-carrots/steam-crunchy",
+      "text": "Steam the crunchy carrots.",
+      "status": "done",
+      "planned": {
+        "start": "2026-12-25T15:20:00+00:00",
+        "end": "2026-12-25T15:30:00+00:00"
+      },
+      "actual": {
+        "start": "2026-12-25T15:20:00+00:00"
+      }
+    },
+    {
+      "id": "steamed-vegetables/steamed-carrots/steam-soft",
+      "text": "Steam the soft carrots.",
+      "status": "done",
+      "planned": {
+        "start": "2026-12-25T15:20:00+00:00",
+        "end": "2026-12-25T15:37:00+00:00"
+      },
+      "actual": {
+        "start": "2026-12-25T15:20:00+00:00"
+      }
+    },
+    {
+      "id": "steamed-vegetables/steamed-green-beans/cut",
+      "text": "Take the ends off the beans and cut them to length.",
+      "status": "done"
+    },
+    {
+      "id": "steamed-vegetables/steamed-green-beans/steam-crunchy",
+      "text": "Steam the crunchy green beans.",
+      "status": "not-confirmed",
+      "planned": {
+        "start": "2026-12-25T15:25:00+00:00",
+        "end": "2026-12-25T15:30:00+00:00"
+      }
+    },
+    {
+      "id": "steamed-vegetables/steamed-green-beans/steam-soft",
+      "text": "Steam the soft green beans.",
+      "status": "not-confirmed",
+      "planned": {
+        "start": "2026-12-25T15:25:00+00:00",
+        "end": "2026-12-25T15:37:00+00:00"
+      }
+    },
+    {
+      "id": "steamed-vegetables/steamed-sweetheart-cabbage/cut",
+      "text": "Take off damaged outer leaves, quarter the cabbage lengthways, cut out the core and slice into strips.",
+      "status": "done"
+    },
+    {
+      "id": "steamed-vegetables/steamed-sweetheart-cabbage/steam-crunchy",
+      "text": "Steam the crunchy sweetheart cabbage.",
+      "status": "not-confirmed",
+      "planned": {
+        "start": "2026-12-25T15:27:00+00:00",
+        "end": "2026-12-25T15:32:00+00:00"
+      }
+    },
+    {
+      "id": "steamed-vegetables/steamed-sweetheart-cabbage/steam-soft",
+      "text": "Steam the soft sweetheart cabbage.",
+      "status": "not-confirmed",
+      "planned": {
+        "start": "2026-12-25T15:27:00+00:00",
+        "end": "2026-12-25T15:37:00+00:00"
+      }
+    },
+    {
+      "id": "steamed-vegetables/steamed-broccoli/cut",
+      "text": "Cut the broccoli into florets of about the same size.",
+      "status": "done"
+    },
+    {
+      "id": "steamed-vegetables/steamed-broccoli/steam-crunchy",
+      "text": "Steam the crunchy broccoli.",
+      "status": "not-confirmed",
+      "planned": {
+        "start": "2026-12-25T15:27:00+00:00",
+        "end": "2026-12-25T15:32:00+00:00"
+      }
+    },
+    {
+      "id": "steamed-vegetables/steamed-broccoli/steam-soft",
+      "text": "Steam the soft broccoli.",
+      "status": "not-confirmed",
+      "planned": {
+        "start": "2026-12-25T15:27:00+00:00",
+        "end": "2026-12-25T15:37:00+00:00"
+      }
+    },
+    {
+      "id": "steamed-vegetables/serve",
+      "text": "Season the vegetables and take them to the table, crunchy and soft kept apart.",
+      "status": "done"
+    },
+    {
+      "id": "buttered-petit-pois-with-mint/pick-mint",
+      "text": "Pick the mint leaves, wash them and dry them. Leave them whole for now.",
+      "status": "done"
+    },
+    {
+      "id": "buttered-petit-pois-with-mint/cook",
+      "text": "Cook the petit pois from frozen, following the packet.",
+      "status": "done"
+    },
+    {
+      "id": "buttered-petit-pois-with-mint/finish",
+      "text": "Drain well, then toss with the butter and freshly sliced mint until the butter has melted.",
+      "status": "done"
+    },
+    {
+      "id": "pigs-in-blankets/cook",
+      "text": "Cook in the air fryer with space between them and no extra fat, turning them half way.",
+      "status": "done"
+    },
+    {
+      "id": "stuffing/mix",
+      "text": "Make up the stuffing as the packet says and let it take up the water.",
+      "status": "done"
+    },
+    {
+      "id": "stuffing/fill",
+      "text": "Spoon it into an ovenproof dish.",
+      "status": "done"
+    },
+    {
+      "id": "stuffing/cook",
+      "text": "Cook the stuffing in the oven.",
+      "status": "done",
+      "actual": {
+        "start": "2026-12-25T15:00:00+00:00"
+      }
+    },
+    {
+      "id": "beef-and-cockerel-gravy/collect",
+      "text": "Pour the juices from both roasting tins into one saucepan.",
+      "status": "done"
+    },
+    {
+      "id": "beef-and-cockerel-gravy/reduce",
+      "text": "Add the stock pots, bring to the boil, stir until they dissolve, and boil down until it tastes right and is as thick as you want.",
+      "status": "done"
+    },
+    {
+      "id": "extra/oven-up-to-brown",
+      "text": "Turned the main oven up to 200°C fan to brown the cockerel.",
+      "status": "done",
+      "actual": {
+        "start": "2026-12-25T12:59:00+00:00"
+      }
+    },
+    {
+      "id": "extra/cockerel-in-warming-oven",
+      "text": "Kept the cockerel in the main oven, set to 80°C and later 60°C, until the oven was needed.",
+      "status": "done",
+      "actual": {
+        "start": "2026-12-25T13:06:00+00:00",
+        "end": "2026-12-25T14:09:00+00:00"
+      }
+    },
+    {
+      "id": "trifle/build-1",
+      "text": "Split each sponge, spread with jam and sandwich it back together.",
+      "status": "not-confirmed"
+    },
+    {
+      "id": "trifle/build-2",
+      "text": "Drain the pears and keep the syrup. Mix 75ml of syrup with sherry to make 175ml. Without sherry, use 175ml of syrup.",
+      "status": "not-confirmed"
+    },
+    {
+      "id": "trifle/build-3",
+      "text": "Dip the sponge sandwiches in the liquid and line the dish with them, cutting to fit. Pour over what is left and press down firmly.",
+      "status": "not-confirmed"
+    },
+    {
+      "id": "trifle/build-4",
+      "text": "Chop the pears and scatter them over. Add the broken biscuits and press gently.",
+      "status": "not-confirmed"
+    },
+    {
+      "id": "trifle/build-5",
+      "text": "Whip 150ml of the cream to soft peaks. Stir in the custard and vanilla, spread over and level. Chill.",
+      "status": "not-confirmed"
+    },
+    {
+      "id": "trifle/chill",
+      "text": "Chill until serving.",
+      "status": "not-confirmed"
+    },
+    {
+      "id": "trifle/finish-1",
+      "text": "Whip the remaining 150ml of cream to soft peaks. Spoon six dollops on top and put a cherry or strawberry on each.",
+      "status": "not-confirmed"
+    },
+    {
+      "id": "trifle/finish-2",
+      "text": "Scatter over the toasted almonds. Serve chilled.",
+      "status": "not-confirmed"
+    }
+  ],
+  "probes": [
+    {
+      "number": 1,
+      "step": "roast-cockerel/roast",
+      "place": "thickest part of the breast",
+      "readings": [
+        {
+          "at": "2026-12-25T11:03:00+00:00",
+          "value": 9
+        },
+        {
+          "at": "2026-12-25T11:44:00+00:00",
+          "value": 31.7
+        },
+        {
+          "at": "2026-12-25T11:57:00+00:00",
+          "value": 41.5
+        },
+        {
+          "at": "2026-12-25T12:04:00+00:00",
+          "value": 45.9
+        },
+        {
+          "at": "2026-12-25T12:16:00+00:00",
+          "value": 54.2
+        },
+        {
+          "at": "2026-12-25T12:47:00+00:00",
+          "value": 68.8
+        },
+        {
+          "at": "2026-12-25T12:59:00+00:00",
+          "value": 73.4
+        },
+        {
+          "at": "2026-12-25T13:01:00+00:00",
+          "value": 74
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "step": "roast-cockerel/roast",
+      "place": "thickest part of the inner thigh, clear of the bone",
+      "readings": [
+        {
+          "at": "2026-12-25T11:03:00+00:00",
+          "value": 8.7
+        },
+        {
+          "at": "2026-12-25T11:44:00+00:00",
+          "value": 28.1
+        },
+        {
+          "at": "2026-12-25T11:57:00+00:00",
+          "value": 42.6
+        },
+        {
+          "at": "2026-12-25T12:04:00+00:00",
+          "value": 48.7
+        },
+        {
+          "at": "2026-12-25T12:16:00+00:00",
+          "value": 59.2
+        },
+        {
+          "at": "2026-12-25T12:47:00+00:00",
+          "value": 77.6
+        },
+        {
+          "at": "2026-12-25T12:59:00+00:00",
+          "value": 83.9
+        },
+        {
+          "at": "2026-12-25T13:01:00+00:00",
+          "value": 84
+        }
+      ]
+    },
+    {
+      "number": 1,
+      "step": "roast-cockerel/rest",
+      "place": "thickest part of the breast",
+      "readings": [
+        {
+          "at": "2026-12-25T13:04:00+00:00",
+          "value": 75.2
+        },
+        {
+          "at": "2026-12-25T13:17:00+00:00",
+          "value": 76.6
+        },
+        {
+          "at": "2026-12-25T13:31:00+00:00",
+          "value": 76.9
+        },
+        {
+          "at": "2026-12-25T13:51:00+00:00",
+          "value": 76.8
+        },
+        {
+          "at": "2026-12-25T14:07:00+00:00",
+          "value": 75.8
+        },
+        {
+          "at": "2026-12-25T14:37:00+00:00",
+          "value": 71.9
+        },
+        {
+          "at": "2026-12-25T15:10:00+00:00",
+          "value": 67.9
+        },
+        {
+          "at": "2026-12-25T15:21:00+00:00",
+          "value": 66.8
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "step": "roast-cockerel/rest",
+      "place": "thickest part of the inner thigh, clear of the bone",
+      "readings": [
+        {
+          "at": "2026-12-25T13:04:00+00:00",
+          "value": 86.2
+        },
+        {
+          "at": "2026-12-25T13:17:00+00:00",
+          "value": 86.9
+        },
+        {
+          "at": "2026-12-25T13:31:00+00:00",
+          "value": 84.3
+        },
+        {
+          "at": "2026-12-25T13:51:00+00:00",
+          "value": 80.6
+        },
+        {
+          "at": "2026-12-25T14:07:00+00:00",
+          "value": 77.4
+        },
+        {
+          "at": "2026-12-25T14:37:00+00:00",
+          "value": 70.8
+        },
+        {
+          "at": "2026-12-25T15:10:00+00:00",
+          "value": 64.9
+        },
+        {
+          "at": "2026-12-25T15:21:00+00:00",
+          "value": 62.8
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "step": "roast-rib-of-beef/roast-medium-well",
+      "place": "centre of the medium-well joint",
+      "readings": [
+        {
+          "at": "2026-12-25T13:03:00+00:00",
+          "value": 11.7
+        },
+        {
+          "at": "2026-12-25T13:17:00+00:00",
+          "value": 13.1
+        },
+        {
+          "at": "2026-12-25T13:31:00+00:00",
+          "value": 16.4
+        },
+        {
+          "at": "2026-12-25T13:36:00+00:00",
+          "value": 17.6
+        },
+        {
+          "at": "2026-12-25T13:51:00+00:00",
+          "value": 23.3
+        },
+        {
+          "at": "2026-12-25T14:07:00+00:00",
+          "value": 31.7
+        },
+        {
+          "at": "2026-12-25T14:13:00+00:00",
+          "value": 35.7
+        },
+        {
+          "at": "2026-12-25T14:37:00+00:00",
+          "value": 49.9
+        },
+        {
+          "at": "2026-12-25T14:48:00+00:00",
+          "value": 56.5
+        },
+        {
+          "at": "2026-12-25T14:59:00+00:00",
+          "value": 62
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "step": "roast-rib-of-beef/roast-rare",
+      "place": "centre of the rare joint",
+      "readings": [
+        {
+          "at": "2026-12-25T13:03:00+00:00",
+          "value": 11.7
+        },
+        {
+          "at": "2026-12-25T13:17:00+00:00",
+          "value": 12.9
+        },
+        {
+          "at": "2026-12-25T13:31:00+00:00",
+          "value": 15.4
+        },
+        {
+          "at": "2026-12-25T13:36:00+00:00",
+          "value": 16.2
+        },
+        {
+          "at": "2026-12-25T13:51:00+00:00",
+          "value": 20.4
+        },
+        {
+          "at": "2026-12-25T14:07:00+00:00",
+          "value": 26.7
+        },
+        {
+          "at": "2026-12-25T14:13:00+00:00",
+          "value": 29.8
+        },
+        {
+          "at": "2026-12-25T14:37:00+00:00",
+          "value": 42.1
+        },
+        {
+          "at": "2026-12-25T14:48:00+00:00",
+          "value": 48.1
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "step": "roast-rib-of-beef/rest-medium-well",
+      "place": "centre of the medium-well joint",
+      "readings": [
+        {
+          "at": "2026-12-25T15:10:00+00:00",
+          "value": 64.6
+        },
+        {
+          "at": "2026-12-25T15:21:00+00:00",
+          "value": 61.9
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "step": "roast-rib-of-beef/rest-rare",
+      "place": "centre of the rare joint",
+      "readings": [
+        {
+          "at": "2026-12-25T15:10:00+00:00",
+          "value": 58
+        },
+        {
+          "at": "2026-12-25T15:21:00+00:00",
+          "value": 58.9
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "about": "starter",
+      "text": "What the starter was. For Laura to answer."
+    },
+    {
+      "about": "puddings",
+      "text": "What the other puddings were, and when puddings were served. For Laura to answer. The course has no times here because none were recorded."
+    },
+    {
+      "about": "trifle",
+      "text": "Whether it was made with sherry or with syrup only. For Laura to answer."
+    },
+    {
+      "about": "trifle",
+      "text": "Whether the sponges and biscuits were ordinary or gluten-free. For Laura to answer."
+    },
+    {
+      "about": "trifle",
+      "text": "Whether it was scaled up from 6 servings for 9. For Laura to answer."
+    },
+    {
+      "about": "trifle",
+      "text": "Whether cherries or strawberries went on top. For Laura to answer."
+    },
+    {
+      "about": "trifle",
+      "text": "When it was made, how long it chilled, and how it went down. For Laura to answer."
+    },
+    {
+      "about": "courses",
+      "text": "The planned serving times were not recorded separately. The times shown as planned are the times served."
+    },
+    {
+      "about": "steps",
+      "text": "These times were written down as approximate: beef prepared 12:05, potatoes on the hob 13:55, parsnips in the pan 14:10, potatoes into the oven 14:29, parsnips and onions into the oven 14:47 (between 14:45 and 14:48), stuffing 15:00, mash potatoes boiling 15:15, second pudding batch in 10:55."
+    },
+    {
+      "about": "roast-cockerel/roast",
+      "text": "The 13:01 readings, 74°C and 84°C, were written down as approximate."
+    },
+    {
+      "about": "roast-rib-of-beef/sear",
+      "text": "When searing started and finished. It was under way at about 12:47."
+    },
+    {
+      "about": "gluten-free-yorkshire-puddings",
+      "text": "When batch 1 came out, when batch 3 went in and came out, and exactly when batch 4 came out (around midday)."
+    },
+    {
+      "about": "gluten-free-yorkshire-puddings/reheat",
+      "text": "How long reheating took, and in which oven."
+    },
+    {
+      "about": "roast-potatoes-in-beef-dripping/roast",
+      "text": "When the roast potatoes came out."
+    },
+    {
+      "about": "roast-parsnips-and-onions-in-goose-fat/roast",
+      "text": "When the parsnips and onions came out, and which oven they were in."
+    },
+    {
+      "about": "mashed-potatoes/boil",
+      "text": "When the potatoes were done."
+    },
+    {
+      "about": "steamed-vegetables",
+      "text": "When each vegetable really went on and came out. Only the carrots’ start was confirmed. The planned times are the agreed schedule."
+    },
+    {
+      "about": "pigs-in-blankets/cook",
+      "text": "When they were cooked, and for how long."
+    },
+    {
+      "about": "stuffing/cook",
+      "text": "The oven temperature, and when it came out."
+    },
+    {
+      "about": "beef-and-cockerel-gravy/reduce",
+      "text": "When the gravy was made."
+    },
+    {
+      "about": "ingredients",
+      "text": "The amounts of parsnips, white onions, mash potatoes, carrots, green beans, cabbage and broccoli are what was planned, not what was weighed."
+    }
+  ]
+}

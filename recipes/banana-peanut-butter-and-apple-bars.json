@@ -2,7 +2,7 @@
   "id": "banana-peanut-butter-and-apple-bars",
   "name": "Banana, peanut butter and apple bars",
   "v": 1,
-  "summary": "Soft baked bars made with ripe banana, peanut butter, egg and grated apple, spiced with cinnamon. Makes 12 bars.",
+  "summary": "Soft baked bars made with ripe banana, peanut butter, egg and grated apple, spiced with cinnamon. Makes 12 bars. Can also be a baby's birthday cake: make one and a half times the recipe and bake it in three round tins.",
   "serves": 12,
   "time": {
     "bake": "18 to 20 minutes"
@@ -10,7 +10,8 @@
   "contains": [
     "peanuts",
     "peanut butter",
-    "eggs"
+    "eggs",
+    "milk"
   ],
   "equipment": [
     "main-oven",
@@ -41,7 +42,7 @@
       "id": "apple",
       "item": "small apple",
       "quantity": 2,
-      "note": "Grated."
+      "note": "Grated. The original recipe uses 1 apple."
     },
     {
       "id": "baking-powder",
@@ -106,7 +107,11 @@
     {
       "id": "fill-dish",
       "text": "Tip the mixture into the lined dish and level the top.",
-      "kind": "action"
+      "kind": "action",
+      "detail": [
+        "To make individual loaves instead, divide the mixture between lined mini loaf tins and level the tops.",
+        "To make a birthday cake instead, divide one and a half times the mixture evenly between three lined round tins and level the tops."
+      ]
     },
     {
       "id": "bake",
@@ -120,7 +125,12 @@
       "equipment": "main-oven",
       "setting": {
         "temperature": 180
-      }
+      },
+      "detail": [
+        "Individual loaves may need less time than the 18 to 20 minutes given for the bars, so start checking them early.",
+        "The time for round cake layers depends on the size of the tins, so start checking them early too.",
+        "Loaves and cake layers should be golden brown on top and set in the middle."
+      ]
     },
     {
       "id": "cool",
@@ -131,7 +141,11 @@
     {
       "id": "slice",
       "text": "Cut into 12 bars and serve.",
-      "kind": "action"
+      "kind": "action",
+      "detail": [
+        "For the birthday cake, do not cut the bake into bars. Make sure the three rounds are completely cold, so the cream does not melt.",
+        "Mix whipped cream with yoghurt, then layer it between the rounds with berries pressed down into it until they are covered."
+      ]
     }
   ],
   "gaps": [
@@ -145,9 +159,6 @@
     "title": "Banana, peanut butter and apple bars",
     "captured": "2026-12-29"
   },
-  "checkedFree": [
-    "gluten"
-  ],
   "typeOfMeal": [
     "Baby meals"
   ],

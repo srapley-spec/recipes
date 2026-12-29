@@ -36,14 +36,16 @@
     {
       "id": "starter",
       "name": "Starter",
-      "plannedServeAt": "2026-12-25T12:00:00+00:00",
       "servedAt": "2026-12-25T12:00:00+00:00"
     },
     {
       "id": "main",
       "name": "Main",
-      "plannedServeAt": "2026-12-25T15:50:00+00:00",
       "servedAt": "2026-12-25T15:50:00+00:00"
+    },
+    {
+      "id": "puddings",
+      "name": "Puddings"
     }
   ],
   "pins": {
@@ -848,7 +850,7 @@
     },
     {
       "about": "puddings",
-      "text": "What the other puddings were, and when puddings were served. For Laura to answer. The course has no times here because none were recorded."
+      "text": "What the other puddings were, and when puddings were served. For Laura to answer."
     },
     {
       "about": "trifle",
@@ -872,7 +874,7 @@
     },
     {
       "about": "courses",
-      "text": "The planned serving times were not recorded separately. The times shown as planned are the times served."
+      "text": "The planned serving times were not recorded, only when the starter and main were served."
     },
     {
       "about": "steps",

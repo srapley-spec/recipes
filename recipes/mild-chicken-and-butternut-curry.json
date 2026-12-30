@@ -1,0 +1,245 @@
+{
+  "id": "mild-chicken-and-butternut-curry",
+  "name": "Mild chicken and butternut curry",
+  "v": 1,
+  "serves": 6,
+  "contains": [
+    "milk",
+    "yoghurt",
+    "gluten",
+    "wheat",
+    "coconut"
+  ],
+  "choices": [
+    {
+      "id": "squash",
+      "label": "Butternut squash",
+      "options": [
+        {
+          "id": "roasted",
+          "label": "Already roasted",
+          "detail": "Simmers for about 15 minutes"
+        },
+        {
+          "id": "raw",
+          "label": "Raw, in small cubes",
+          "detail": "Simmers for about 25 minutes"
+        }
+      ]
+    }
+  ],
+  "ingredients": [
+    {
+      "id": "chicken-mince",
+      "item": "Chicken mince",
+      "quantity": 500,
+      "unit": "g",
+      "note": "Thigh mince is juicier. You can also pulse thigh meat in a food processor."
+    },
+    {
+      "id": "roasted-butternut",
+      "item": "Roasted butternut squash flesh",
+      "quantity": 400,
+      "unit": "g",
+      "when": {
+        "squash": "roasted"
+      },
+      "note": "Optional"
+    },
+    {
+      "id": "raw-butternut",
+      "item": "Raw/frozen butternut squash, in small cubes",
+      "quantity": 400,
+      "unit": "g",
+      "when": {
+        "squash": "raw"
+      }
+    },
+    {
+      "id": "onion",
+      "item": "Onion",
+      "quantity": 1
+    },
+    {
+      "id": "garlic",
+      "item": "Garlic cloves",
+      "quantity": 2
+    },
+    {
+      "id": "ginger",
+      "item": "Grated ginger",
+      "quantity": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "curry-powder",
+      "item": "Mild curry powder",
+      "quantity": 1,
+      "unit": "tsp",
+      "note": "Start with 1 tsp and go up to 2 tsp if you like. Check the label for salt, sesame and mustard."
+    },
+    {
+      "id": "carrot",
+      "item": "Carrot, grated",
+      "quantity": 1
+    },
+    {
+      "id": "apple",
+      "item": "Apple, grated",
+      "quantity": 1
+    },
+    {
+      "id": "coconut-milk",
+      "item": "Coconut milk",
+      "quantity": 400,
+      "unit": "g",
+      "pack": "400g tin"
+    },
+    {
+      "id": "water-or-stock",
+      "item": "Water or unsalted stock",
+      "quantity": 200,
+      "unit": "ml",
+      "note": "An approximate amount."
+    },
+    {
+      "id": "spinach",
+      "item": "Spinach",
+      "amount": "a handful",
+      "note": "If using frozen, leave to thaw whole prepping everything else, remove long stringy stalks, at to a proton before blending for the spinach to warm through."
+    },
+    {
+      "id": "oil",
+      "item": "Oil",
+      "amount": "a little"
+    },
+    {
+      "id": "to-serve-with",
+      "item": "Soft rice, small pasta or toast fingers",
+      "amount": "to serve",
+      "optional": true
+    },
+    {
+      "id": "greek-yoghurt",
+      "item": "Greek yoghurt",
+      "amount": "a spoonful on each portion",
+      "optional": true,
+      "note": "Optional"
+    }
+  ],
+  "steps": [
+    {
+      "id": "soften-onion",
+      "text": "Cook the onion, garlic and ginger gently in a little oil until soft.",
+      "kind": "action",
+      "uses": [
+        "oil",
+        "onion",
+        "garlic",
+        "ginger"
+      ]
+    },
+    {
+      "id": "cook-curry-powder",
+      "text": "Stir in the curry powder and let it cook briefly.",
+      "kind": "fixed",
+      "minutes": 1,
+      "endText": "Add the chicken mince to the pan.",
+      "uses": [
+        "curry-powder"
+      ]
+    },
+    {
+      "id": "brown-mince",
+      "text": "Brown the chicken mince in the pan, separating any lumps as you go.",
+      "kind": "action",
+      "uses": [
+        "chicken-mince"
+      ]
+    },
+    {
+      "id": "add-squash-and-liquid",
+      "text": "Tip in the butternut squash, carrot, apple, coconut milk and the water or stock.",
+      "kind": "action",
+      "uses": [
+        "roasted-butternut",
+        "raw-butternut",
+        "carrot",
+        "apple",
+        "coconut-milk",
+        "water-or-stock"
+      ]
+    },
+    {
+      "id": "simmer-roasted",
+      "text": "Simmer the curry with the roasted squash.",
+      "kind": "fixed",
+      "minutes": 15,
+      "endText": "Check the chicken in the pan. It must be white all through, with no pink.",
+      "after": [
+        "add-squash-and-liquid"
+      ],
+      "when": {
+        "squash": "roasted"
+      }
+    },
+    {
+      "id": "simmer-raw",
+      "text": "Simmer the curry with the raw squash cubes.",
+      "kind": "fixed",
+      "minutes": 25,
+      "endText": "Check the chicken in the pan. It must be white all through, with no pink.",
+      "after": [
+        "add-squash-and-liquid"
+      ],
+      "when": {
+        "squash": "raw"
+      }
+    },
+    {
+      "id": "check-chicken",
+      "text": "Check that the chicken is white all the way through, with no pink left. If there is any pink, keep simmering and check again.",
+      "kind": "action",
+      "after": [
+        "simmer-roasted",
+        "simmer-raw"
+      ]
+    },
+    {
+      "id": "add-spinach",
+      "text": "Mix the spinach through the curry.",
+      "kind": "action",
+      "uses": [
+        "spinach"
+      ]
+    },
+    {
+      "id": "blend-part",
+      "text": "Blend roughly a third of the curry, leaving soft pieces in a smooth sauce.",
+      "kind": "action"
+    },
+    {
+      "id": "serve",
+      "text": "Let the curry cool until it is warm rather than hot, then serve.",
+      "detail": [
+        "Goes with soft rice or small pasta, or use it as a dip for fingers of toast.",
+        "Greek yoghurt spooned on top helps to cool it.",
+        "To freeze: let it cool, divide it into portions and keep it in the freezer for no more than 3 months.",
+        "From the freezer: heat until piping hot, then let it cool before serving. Do not reheat it more than once.",
+        "Rice: freeze it apart from the curry, no more than an hour after cooking it, or make it fresh each time."
+      ],
+      "kind": "action",
+      "uses": [
+        "to-serve-with",
+        "greek-yoghurt"
+      ]
+    }
+  ],
+  "source": {
+    "title": "Mild chicken and butternut curry",
+    "captured": "2026-12-30"
+  },
+  "typeOfMeal": [
+    "Baby meals"
+  ]
+}

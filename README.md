@@ -4,6 +4,7 @@ The recipes, menus and finished meals behind a home cooking app. This repository
 
 - `recipes/`: one file for each recipe. A recipe can be a part of another, so the herb butter and each steamed vegetable can be used alone.
 - `menus/`: which recipes make up a meal, course by course.
+- `pictures/`: a picture for a recipe until there is one of our own. Other people took them; `pictures.json` says who, on what licence and where each is from. All are cropped.
 - `cooks/`: what happened when a meal was cooked, with times and probe temperatures.
 
 Anything that was not written down is listed under `gaps`, or marked `planned` or `not-recorded`. It is never filled in with a guess that looks like a fact.

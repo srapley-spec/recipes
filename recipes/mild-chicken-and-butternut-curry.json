@@ -63,7 +63,8 @@
     {
       "id": "garlic",
       "item": "Garlic cloves",
-      "quantity": 2
+      "quantity": 2,
+      "note": "Alternative: 1 tsp dried garlic powder."
     },
     {
       "id": "ginger",
@@ -172,37 +173,27 @@
     },
     {
       "id": "simmer-roasted",
-      "text": "Simmer the curry with the roasted squash.",
+      "text": "Simmer the curry with the roasted or raw/frozen squash for 15-25 minutes, depending on the squash used.",
       "kind": "fixed",
-      "minutes": 15,
+      "minutes": {
+        "min": 15,
+        "max": 25
+      },
       "endText": "Check the chicken in the pan. It must be white all through, with no pink.",
       "after": [
         "add-squash-and-liquid"
       ],
-      "when": {
-        "squash": "roasted"
-      }
-    },
-    {
-      "id": "simmer-raw",
-      "text": "Simmer the curry with the raw squash cubes.",
-      "kind": "fixed",
-      "minutes": 25,
-      "endText": "Check the chicken in the pan. It must be white all through, with no pink.",
-      "after": [
-        "add-squash-and-liquid"
-      ],
-      "when": {
-        "squash": "raw"
-      }
+      "detail": [
+        "Cook until the vegetables are tender.",
+        "Allow about 15 minutes for roasted squash and about 25 minutes for raw or frozen cubes."
+      ]
     },
     {
       "id": "check-chicken",
       "text": "Check that the chicken is white all the way through, with no pink left. If there is any pink, keep simmering and check again.",
       "kind": "action",
       "after": [
-        "simmer-roasted",
-        "simmer-raw"
+        "simmer-roasted"
       ]
     },
     {

@@ -210,6 +210,24 @@
       ]
     }
   ],
+  "canBeMadeFree": [
+    {
+      "allergen": "gluten",
+      "notes": [
+        "Gluten-free sponge can go soft faster, so dip it only briefly."
+      ],
+      "swaps": [
+        {
+          "ingredient": "trifle-sponges",
+          "use": "gluten-free madeleines or gluten-free Madeira cake"
+        },
+        {
+          "ingredient": "ratafia-or-almond-biscuits",
+          "use": "gluten-free amaretti"
+        }
+      ]
+    }
+  ],
   "typeOfMeal": [
     "Celebration"
   ],

@@ -1,0 +1,427 @@
+{
+  "id": "thai-green-turkey-curry-with-maple-bacon",
+  "name": "Thai green turkey curry with crisp maple bacon",
+  "v": 1,
+  "summary": "Tender turkey and green beans in a fragrant coconut sauce, served with jasmine rice and topped with crisp, smoky-sweet bacon. One crown gives far more turkey than a single bowl needs, so there will be plenty left over.",
+  "source": {
+    "title": "Made up by Claude",
+    "captured": "2026-12-31"
+  },
+  "serves": 1,
+  "time": {
+    "total": "About 135 minutes, and up to 150",
+    "hands-on": "About 30 minutes"
+  },
+  "diet": [],
+  "contains": [
+    "turkey",
+    "poultry",
+    "pork",
+    "bacon",
+    "coconut"
+  ],
+  "equipment": [
+    "main-oven",
+    "hob",
+    "roasting tin",
+    "baking tray",
+    "small saucepan with a lid",
+    "medium saucepan",
+    "sieve",
+    "temperature probe"
+  ],
+  "ingredients": [
+    {
+      "id": "turkey-crown",
+      "group": "Turkey and bacon",
+      "item": "Slow-cooked turkey crown wrapped in maple-cured bacon",
+      "quantity": 1,
+      "scales": false,
+      "note": "Use about 150 g of the cooked turkey and 2 rashers of the bacon per person. The rest is for other meals."
+    },
+    {
+      "id": "makrut-lime-leaves",
+      "group": "Curry",
+      "item": "Dried makrut lime leaves",
+      "quantity": 2
+    },
+    {
+      "id": "lemongrass",
+      "group": "Curry",
+      "item": "Dried lemongrass",
+      "quantity": 1,
+      "unit": "tsp",
+      "note": "Or half a fresh stalk, bruised with the back of a knife."
+    },
+    {
+      "id": "boiling-water",
+      "group": "Curry",
+      "item": "Boiling water",
+      "quantity": 60,
+      "unit": "ml"
+    },
+    {
+      "id": "vegetable-oil",
+      "group": "Curry",
+      "item": "Vegetable oil",
+      "quantity": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "thai-green-paste",
+      "group": "Curry",
+      "item": "Thai green curry paste",
+      "quantity": 40,
+      "unit": "g",
+      "pack": "190g jar"
+    },
+    {
+      "id": "coconut-milk",
+      "group": "Curry",
+      "item": "Full-fat coconut milk",
+      "quantity": 200,
+      "unit": "ml",
+      "pack": "400ml tin"
+    },
+    {
+      "id": "green-beans",
+      "group": "Curry",
+      "item": "Fine green beans, trimmed and halved",
+      "quantity": 80,
+      "unit": "g"
+    },
+    {
+      "id": "lime",
+      "group": "Curry",
+      "item": "Lime",
+      "quantity": 0.5,
+      "note": "Squeeze in a little at a time, to taste."
+    },
+    {
+      "id": "jasmine-rice",
+      "group": "Rice",
+      "item": "Jasmine rice",
+      "quantity": 75,
+      "unit": "g"
+    },
+    {
+      "id": "rice-water",
+      "group": "Rice",
+      "item": "Cold water, for the rice",
+      "quantity": 130,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "id": "heat-oven",
+      "text": "Heat the main oven to 190°C, or to the temperature on the turkey pack if that is different.",
+      "kind": "fixed",
+      "minutes": 15,
+      "endText": "The main oven should be hot. Put the turkey in.",
+      "after": [],
+      "equipment": "main-oven",
+      "setting": {
+        "temperature": 190,
+        "note": "Follow the pack if it gives a different temperature."
+      },
+      "detail": [
+        "Read the turkey pack now. Its oven temperature, time and any instructions about foil or the cooking bag come before the ones here.",
+        "The oven is ready when its light goes out or it shows the set temperature."
+      ]
+    },
+    {
+      "id": "prepare-crown",
+      "text": "Unwrap the turkey crown as the pack says and sit it in a roasting tin, bacon side up.",
+      "kind": "action",
+      "activeMinutes": 5,
+      "after": [],
+      "uses": [
+        "turkey-crown"
+      ],
+      "detail": [
+        "Do not rinse the turkey.",
+        "Wash your hands, and anything the turkey or its juices have touched."
+      ]
+    },
+    {
+      "id": "roast-crown",
+      "text": "Roast the turkey crown until the thickest part reaches 75°C.",
+      "kind": "probe",
+      "minutes": {
+        "min": 75,
+        "max": 90
+      },
+      "after": [
+        "heat-oven",
+        "prepare-crown"
+      ],
+      "equipment": "main-oven",
+      "setting": {
+        "temperature": 190,
+        "note": "Follow the pack if it gives a different temperature."
+      },
+      "probes": [
+        {
+          "place": "Thickest part of the breast, away from any bone",
+          "target": 75,
+          "food": "poultry"
+        }
+      ],
+      "uses": [
+        "turkey-crown"
+      ],
+      "endText": "Take the roasting tin out of the main oven and leave the oven on for the bacon.",
+      "detail": [
+        "Cook it for at least as long as the pack says, and check the temperature as well.",
+        "The middle has to stay at 70°C or above for at least 2 minutes. Check more than one place.",
+        "The juices should run clear, and the meat should be steaming hot in the middle.",
+        "If the bacon darkens too quickly, lay foil loosely over the top."
+      ]
+    },
+    {
+      "id": "lift-off-bacon",
+      "text": "Lift the bacon off the turkey and lay 2 rashers flat on a baking tray.",
+      "kind": "action",
+      "activeMinutes": 3,
+      "after": [
+        "roast-crown"
+      ],
+      "uses": [
+        "turkey-crown"
+      ],
+      "detail": [
+        "Use tongs, as the bacon will be hot.",
+        "Keep the rest of the bacon with the leftover turkey."
+      ]
+    },
+    {
+      "id": "rest-turkey",
+      "text": "Rest the turkey, loosely covered with foil.",
+      "kind": "hold",
+      "minutes": 15,
+      "maxMinutes": 30,
+      "after": [
+        "lift-off-bacon"
+      ],
+      "uses": [
+        "turkey-crown"
+      ],
+      "detail": [
+        "Resting keeps the meat juicy and makes it easier to carve."
+      ]
+    },
+    {
+      "id": "crisp-bacon",
+      "text": "Put the tray of bacon in the main oven to crisp.",
+      "kind": "fixed",
+      "minutes": 8,
+      "after": [
+        "lift-off-bacon"
+      ],
+      "equipment": "main-oven",
+      "setting": {
+        "temperature": 190
+      },
+      "uses": [
+        "turkey-crown"
+      ],
+      "endText": "Take the baking tray out of the main oven.",
+      "detail": [
+        "Look after 5 minutes, as the maple cure can burn quickly.",
+        "It is done when it is deep golden brown and the fat has gone crisp, with no pink, soft patches. It is too thin to probe, but it has to be at 70°C or above all through for at least 2 minutes.",
+        "It gets crisper as it cools."
+      ]
+    },
+    {
+      "id": "soak-aromatics",
+      "text": "Put the lime leaves and lemongrass in a cup, pour over the boiling water and leave to soak.",
+      "kind": "fixed",
+      "minutes": 10,
+      "after": [
+        "lift-off-bacon"
+      ],
+      "uses": [
+        "makrut-lime-leaves",
+        "lemongrass",
+        "boiling-water"
+      ],
+      "endText": "Strain the soaking water into a jug. Keep the lime leaves and throw away the lemongrass.",
+      "detail": [
+        "The water should smell strongly of lime and lemongrass. Straining it keeps woody bits out of the sauce."
+      ]
+    },
+    {
+      "id": "start-rice",
+      "text": "Rinse the rice in a sieve, put it in the small saucepan with the cold water and bring it to the boil on the hob.",
+      "kind": "action",
+      "activeMinutes": 5,
+      "after": [
+        "lift-off-bacon"
+      ],
+      "uses": [
+        "jasmine-rice",
+        "rice-water"
+      ],
+      "detail": [
+        "Rinse until the water runs almost clear, then drain well."
+      ]
+    },
+    {
+      "id": "simmer-rice",
+      "text": "Cover the rice with the lid and cook on the lowest heat.",
+      "kind": "fixed",
+      "minutes": 10,
+      "after": [
+        "start-rice"
+      ],
+      "uses": [
+        "jasmine-rice"
+      ],
+      "endText": "Take the rice pan off the hob and leave the lid on.",
+      "detail": [
+        "Keep the lid on while it cooks.",
+        "It is done when the water has gone and there are small holes in the surface. If it is still wet, give it 2 more minutes."
+      ]
+    },
+    {
+      "id": "stand-rice",
+      "text": "Leave the rice to stand off the heat with the lid on.",
+      "kind": "hold",
+      "minutes": 5,
+      "maxMinutes": 15,
+      "after": [
+        "simmer-rice"
+      ],
+      "uses": [
+        "jasmine-rice"
+      ],
+      "detail": [
+        "Eat the rice soon after it is cooked and do not leave it sitting out.",
+        "If any is left, cool it quickly, put it in the fridge within 1 hour and eat it within 24 hours. Reheat it only once, until steaming hot all through."
+      ]
+    },
+    {
+      "id": "fry-paste",
+      "text": "Heat the oil in the medium saucepan over a medium heat and fry the curry paste, stirring.",
+      "kind": "action",
+      "activeMinutes": 2,
+      "after": [
+        "soak-aromatics"
+      ],
+      "uses": [
+        "vegetable-oil",
+        "thai-green-paste"
+      ],
+      "detail": [
+        "It is ready when it smells fragrant and has darkened slightly. Turn the heat down if it catches."
+      ]
+    },
+    {
+      "id": "add-coconut-milk",
+      "text": "Stir in the coconut milk, the strained soaking water and the lime leaves, and bring to a gentle simmer.",
+      "kind": "action",
+      "activeMinutes": 3,
+      "after": [
+        "fry-paste"
+      ],
+      "uses": [
+        "coconut-milk",
+        "makrut-lime-leaves",
+        "boiling-water"
+      ],
+      "detail": [
+        "Shake the tin well before opening it.",
+        "Keep the bubbles gentle, as hard boiling can make the sauce split."
+      ]
+    },
+    {
+      "id": "cook-beans",
+      "text": "Add the green beans and simmer gently.",
+      "kind": "fixed",
+      "minutes": 6,
+      "after": [
+        "add-coconut-milk"
+      ],
+      "uses": [
+        "green-beans"
+      ],
+      "endText": "Check the beans in the pan on the hob, then add the turkey.",
+      "detail": [
+        "The beans should be bright green and just tender when you bite one. The sauce should lightly coat a spoon."
+      ]
+    },
+    {
+      "id": "carve-turkey",
+      "text": "Carve about 150 g of the turkey and cut it into bite-sized pieces.",
+      "kind": "action",
+      "activeMinutes": 4,
+      "after": [
+        "rest-turkey"
+      ],
+      "uses": [
+        "turkey-crown"
+      ],
+      "detail": [
+        "Use a clean board and knife.",
+        "Cool the leftover turkey and bacon quickly, cover, and put them in the fridge within 2 hours. Eat them within 2 days.",
+        "Check the pack before reheating leftovers. If it says not to reheat, eat them cold."
+      ]
+    },
+    {
+      "id": "warm-turkey",
+      "text": "Stir the turkey into the curry and warm it through gently.",
+      "kind": "fixed",
+      "minutes": 3,
+      "after": [
+        "cook-beans",
+        "carve-turkey"
+      ],
+      "uses": [
+        "turkey-crown"
+      ],
+      "endText": "Take the curry pan off the hob.",
+      "detail": [
+        "The turkey should be steaming hot all through. It does not need long, and too much cooking will dry it out."
+      ]
+    },
+    {
+      "id": "season-curry",
+      "text": "Lift out the lime leaves, then stir in lime juice to taste.",
+      "kind": "action",
+      "activeMinutes": 1,
+      "after": [
+        "warm-turkey"
+      ],
+      "uses": [
+        "lime",
+        "makrut-lime-leaves"
+      ],
+      "detail": [
+        "Start with about 1 teaspoon of juice and taste before adding more.",
+        "Taste before adding any salt, as the paste, turkey and bacon are already salty."
+      ]
+    },
+    {
+      "id": "serve",
+      "text": "Fluff the rice with a fork, spoon the curry alongside and crumble the crisp bacon over the top.",
+      "kind": "action",
+      "activeMinutes": 2,
+      "after": [
+        "season-curry",
+        "stand-rice",
+        "crisp-bacon"
+      ],
+      "uses": [
+        "jasmine-rice",
+        "turkey-crown"
+      ],
+      "detail": [
+        "Add the bacon at the last moment so it stays crisp."
+      ]
+    }
+  ],
+  "timeOfYear": [
+    "Any time"
+  ]
+}

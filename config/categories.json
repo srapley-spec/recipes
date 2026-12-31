@@ -1,5 +1,5 @@
 {
   "v": 1,
-  "typeOfMeal": ["Weeknight supper", "Sunday roast", "Celebration", "Baby meals"],
+  "typeOfMeal": ["Weeknight supper", "Sunday roast", "Celebration", "Baby meals", "Puddings"],
   "timeOfYear": [{ "name": "Winter" }, { "name": "Christmas" }, { "name": "Any time" }]
 }

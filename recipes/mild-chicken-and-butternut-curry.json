@@ -230,6 +230,20 @@
     "title": "Mild chicken and butternut curry",
     "captured": "2026-12-30"
   },
+  "canBeMadeFree": [
+    {
+      "allergen": "gluten",
+      "notes": [
+        "Cook gluten-free pasta in its own water, and toast the bread away from ordinary crumbs."
+      ],
+      "swaps": [
+        {
+          "ingredient": "to-serve-with",
+          "use": "soft rice, gluten-free pasta or gluten-free toast"
+        }
+      ]
+    }
+  ],
   "typeOfMeal": [
     "Baby meals"
   ]

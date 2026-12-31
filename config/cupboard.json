@@ -9,6 +9,9 @@
     },
     {
       "name": "Red curry paste",
+      "alsoCalled": [
+        "Thai red curry paste"
+      ],
       "kind": "Sauces and pastes",
       "pack": "114g"
     },
@@ -49,6 +52,9 @@
     },
     {
       "name": "Thai green paste",
+      "alsoCalled": [
+        "Thai green curry paste"
+      ],
       "kind": "Sauces and pastes",
       "brand": "Waitrose",
       "pack": "190g",
@@ -145,6 +151,9 @@
     },
     {
       "name": "Ground cumin",
+      "alsoCalled": [
+        "Cumin"
+      ],
       "kind": "Large bags and rubs",
       "pack": "500g"
     },
@@ -170,6 +179,9 @@
     },
     {
       "name": "Coriander leaf",
+      "alsoCalled": [
+        "Dried coriander leaf"
+      ],
       "kind": "Herbs"
     },
     {
@@ -207,6 +219,9 @@
     },
     {
       "name": "Makrut lime leaves",
+      "alsoCalled": [
+        "Kaffir lime leaves"
+      ],
       "kind": "Herbs"
     },
     {
@@ -219,6 +234,10 @@
     },
     {
       "name": "Cayenne chilli pepper",
+      "alsoCalled": [
+        "Cayenne pepper",
+        "Cayenne"
+      ],
       "kind": "Spices",
       "dateOnLid": "2024-04-16"
     },
@@ -228,6 +247,9 @@
     },
     {
       "name": "Hot chilli powder",
+      "alsoCalled": [
+        "Chilli powder"
+      ],
       "kind": "Spices",
       "count": 2
     },
@@ -258,10 +280,17 @@
     },
     {
       "name": "Crushed chillies",
+      "alsoCalled": [
+        "Chilli flakes",
+        "Dried chilli flakes"
+      ],
       "kind": "Spices"
     },
     {
       "name": "Ground cumin",
+      "alsoCalled": [
+        "Cumin"
+      ],
       "kind": "Spices",
       "dateOnLid": "2025-02-16"
     },
@@ -332,6 +361,9 @@
     },
     {
       "name": "Sweet smoked paprika",
+      "alsoCalled": [
+        "Smoked paprika"
+      ],
       "kind": "Spices",
       "brand": "La Chinata"
     },
@@ -355,6 +387,9 @@
     },
     {
       "name": "Ground turmeric",
+      "alsoCalled": [
+        "Turmeric"
+      ],
       "kind": "Spices",
       "count": 2
     },

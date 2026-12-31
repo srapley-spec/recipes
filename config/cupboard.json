@@ -1,0 +1,414 @@
+{
+  "v": 1,
+  "checkedOn": "2026-12-31",
+  "note": "What was seen on that day, not what is left now. No count means it was not counted. dateOnLid is as printed on the lid, which does not say what the date is for. unconfirmed says what still needs checking. gaps are things seen whose labels could not be read.",
+  "items": [
+    {
+      "name": "XO style sauce",
+      "kind": "Sauces and pastes"
+    },
+    {
+      "name": "Red curry paste",
+      "kind": "Sauces and pastes",
+      "pack": "114g"
+    },
+    {
+      "name": "Chilli con carne sauce",
+      "kind": "Sauces and pastes",
+      "brand": "M&S"
+    },
+    {
+      "name": "Family chilli sauce",
+      "kind": "Sauces and pastes",
+      "brand": "M&S",
+      "pack": "500g"
+    },
+    {
+      "name": "Tomato and basil sauce",
+      "kind": "Sauces and pastes",
+      "brand": "Loyd Grossman"
+    },
+    {
+      "name": "Balti cooking sauce",
+      "kind": "Sauces and pastes",
+      "brand": "Sharwood's",
+      "pack": "420g",
+      "count": 3
+    },
+    {
+      "name": "Harissa paste",
+      "kind": "Sauces and pastes",
+      "brand": "Sainsbury's",
+      "pack": "90g"
+    },
+    {
+      "name": "Shawarma spice paste",
+      "kind": "Sauces and pastes",
+      "brand": "Waitrose",
+      "pack": "180g"
+    },
+    {
+      "name": "Thai green paste",
+      "kind": "Sauces and pastes",
+      "brand": "Waitrose",
+      "pack": "190g",
+      "count": 3
+    },
+    {
+      "name": "White truffle oil",
+      "kind": "Sauces and pastes",
+      "pack": "100ml"
+    },
+    {
+      "name": "Cannellini beans",
+      "kind": "Tins, jars and stock",
+      "brand": "Biona",
+      "pack": "400g"
+    },
+    {
+      "name": "Cannellini beans",
+      "kind": "Tins, jars and stock",
+      "brand": "Morrisons",
+      "pack": "400g"
+    },
+    {
+      "name": "Cannellini beans",
+      "kind": "Tins, jars and stock",
+      "brand": "Waitrose Essential",
+      "pack": "400g"
+    },
+    {
+      "name": "Chickpeas",
+      "kind": "Tins, jars and stock",
+      "brand": "Waitrose Essential",
+      "pack": "400g",
+      "count": 1
+    },
+    {
+      "name": "Chickpeas",
+      "kind": "Tins, jars and stock",
+      "brand": "Sainsbury's",
+      "pack": "400g",
+      "count": 1
+    },
+    {
+      "name": "Butter beans",
+      "kind": "Tins, jars and stock",
+      "brand": "Sainsbury's",
+      "pack": "400g",
+      "count": 2
+    },
+    {
+      "name": "Mixed bean salad in vinaigrette",
+      "kind": "Tins, jars and stock",
+      "brand": "Sainsbury's",
+      "pack": "400g"
+    },
+    {
+      "name": "Capers in brine",
+      "kind": "Tins, jars and stock",
+      "count": 2
+    },
+    {
+      "name": "Chicken cooking bone broth",
+      "kind": "Tins, jars and stock",
+      "pack": "350ml",
+      "unconfirmed": "The brand. Probably Freja."
+    },
+    {
+      "name": "Chicken stock",
+      "kind": "Tins, jars and stock",
+      "brand": "Potts",
+      "pack": "500ml",
+      "count": 2
+    },
+    {
+      "name": "Garam masala",
+      "kind": "Large bags and rubs",
+      "pack": "500g",
+      "dateOnLid": "2024",
+      "note": "The date is a best before date."
+    },
+    {
+      "name": "\"Freaka powder\"",
+      "kind": "Large bags and rubs",
+      "pack": "very large bag",
+      "unconfirmed": "What it is. Written down as it was heard. Probably paprika."
+    },
+    {
+      "name": "Curry mix with cumin and coriander",
+      "kind": "Large bags and rubs"
+    },
+    {
+      "name": "Black mustard seeds",
+      "kind": "Large bags and rubs"
+    },
+    {
+      "name": "Ground cumin",
+      "kind": "Large bags and rubs",
+      "pack": "500g"
+    },
+    {
+      "name": "Ground coriander",
+      "kind": "Large bags and rubs",
+      "pack": "very large bag"
+    },
+    {
+      "name": "Sweet bones and butts maple barbecue rub",
+      "kind": "Large bags and rubs",
+      "brand": "Meat Collab"
+    },
+    {
+      "name": "Dirty Cow rub",
+      "kind": "Large bags and rubs",
+      "brand": "Meat Collab",
+      "note": "For brisket and beef ribs."
+    },
+    {
+      "name": "Basil",
+      "kind": "Herbs"
+    },
+    {
+      "name": "Coriander leaf",
+      "kind": "Herbs"
+    },
+    {
+      "name": "Dill",
+      "kind": "Herbs"
+    },
+    {
+      "name": "Mint",
+      "kind": "Herbs"
+    },
+    {
+      "name": "Oregano",
+      "kind": "Herbs"
+    },
+    {
+      "name": "Parsley",
+      "kind": "Herbs"
+    },
+    {
+      "name": "Tarragon",
+      "kind": "Herbs"
+    },
+    {
+      "name": "Thyme",
+      "kind": "Herbs"
+    },
+    {
+      "name": "Herbes de Provence",
+      "kind": "Herbs",
+      "count": 2
+    },
+    {
+      "name": "Italian-style herb blend",
+      "kind": "Herbs"
+    },
+    {
+      "name": "Makrut lime leaves",
+      "kind": "Herbs"
+    },
+    {
+      "name": "Lemongrass",
+      "kind": "Herbs"
+    },
+    {
+      "name": "Cardamom pods",
+      "kind": "Spices"
+    },
+    {
+      "name": "Cayenne chilli pepper",
+      "kind": "Spices",
+      "dateOnLid": "2024-04-16"
+    },
+    {
+      "name": "Celery salt",
+      "kind": "Spices"
+    },
+    {
+      "name": "Hot chilli powder",
+      "kind": "Spices",
+      "count": 2
+    },
+    {
+      "name": "Mild chilli powder",
+      "kind": "Spices",
+      "dateOnLid": "2025-02-16"
+    },
+    {
+      "name": "Ground cinnamon",
+      "kind": "Spices",
+      "count": 2
+    },
+    {
+      "name": "Whole cloves",
+      "kind": "Spices",
+      "count": 2
+    },
+    {
+      "name": "Ground coriander",
+      "kind": "Spices"
+    },
+    {
+      "name": "Coriander",
+      "kind": "Spices",
+      "brand": "Natco",
+      "unconfirmed": "Seeds or ground. Probably seeds."
+    },
+    {
+      "name": "Crushed chillies",
+      "kind": "Spices"
+    },
+    {
+      "name": "Ground cumin",
+      "kind": "Spices",
+      "dateOnLid": "2025-02-16"
+    },
+    {
+      "name": "Cumin seeds",
+      "kind": "Spices",
+      "dateOnLid": "2023-10-05"
+    },
+    {
+      "name": "Fennel seeds",
+      "kind": "Spices"
+    },
+    {
+      "name": "Garam masala",
+      "kind": "Spices",
+      "brand": "Waitrose"
+    },
+    {
+      "name": "Garam masala",
+      "kind": "Spices",
+      "brand": "Bart"
+    },
+    {
+      "name": "Ground ginger",
+      "kind": "Spices",
+      "count": 2,
+      "dateOnLid": "2023-11-04",
+      "note": "The date is on one of the two."
+    },
+    {
+      "name": "Juniper berries",
+      "kind": "Spices"
+    },
+    {
+      "name": "Mace",
+      "kind": "Spices",
+      "dateOnLid": "2023-08"
+    },
+    {
+      "name": "Ground nutmeg",
+      "kind": "Spices",
+      "dateOnLid": "2023-10-07"
+    },
+    {
+      "name": "Onion granules",
+      "kind": "Spices",
+      "dateOnLid": "2022-10-12"
+    },
+    {
+      "name": "Onion salt",
+      "kind": "Spices",
+      "unconfirmed": "What it is. The label was partly hidden."
+    },
+    {
+      "name": "Paprika",
+      "kind": "Spices"
+    },
+    {
+      "name": "Smoked paprika",
+      "kind": "Spices",
+      "brand": "Schwartz",
+      "dateOnLid": "2024-03-17"
+    },
+    {
+      "name": "Hot smoked paprika",
+      "kind": "Spices",
+      "brand": "La Chinata"
+    },
+    {
+      "name": "Sweet smoked paprika",
+      "kind": "Spices",
+      "brand": "La Chinata"
+    },
+    {
+      "name": "Saffron",
+      "kind": "Spices"
+    },
+    {
+      "name": "Sesame seeds",
+      "kind": "Spices",
+      "dateOnLid": "2023-07-17"
+    },
+    {
+      "name": "Star anise",
+      "kind": "Spices"
+    },
+    {
+      "name": "Sumac",
+      "kind": "Spices",
+      "dateOnLid": "2022-08-11"
+    },
+    {
+      "name": "Ground turmeric",
+      "kind": "Spices",
+      "count": 2
+    },
+    {
+      "name": "Vanilla pods",
+      "kind": "Spices",
+      "pack": "pack of 2"
+    },
+    {
+      "name": "Cajun seasoning",
+      "kind": "Mixes and baking"
+    },
+    {
+      "name": "Everything Greek seasoning",
+      "kind": "Mixes and baking"
+    },
+    {
+      "name": "Fajita seasoning",
+      "kind": "Mixes and baking",
+      "count": 2,
+      "dateOnLid": "2027-03-08",
+      "note": "The date is on one of the two."
+    },
+    {
+      "name": "Italian seasoning",
+      "kind": "Mixes and baking"
+    },
+    {
+      "name": "Middle Eastern style spice mix",
+      "kind": "Mixes and baking"
+    },
+    {
+      "name": "Mild curry powder",
+      "kind": "Mixes and baking"
+    },
+    {
+      "name": "Spicy Italian seasoning",
+      "kind": "Mixes and baking",
+      "count": 2
+    },
+    {
+      "name": "Xanthan gum",
+      "kind": "Mixes and baking"
+    }
+  ],
+  "gaps": [
+    "A jar with a dark green lid and no label showing.",
+    "A jar with a bright green lid and no label showing. It may be the lime leaves already listed.",
+    "Two Schwartz jars with green lids.",
+    "A Bart jar with a black lid that starts \"WIN\".",
+    "A Diddly Squat Farm tin.",
+    "A jar with a black safety-button lid, best before August 2026.",
+    "A clear tub of a dried herb or seasoning.",
+    "Two square black tins, one starting \"ARO\".",
+    "A blue packet with a yellow clip."
+  ]
+}

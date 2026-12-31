@@ -68,7 +68,8 @@
       "uses": [
         "butter"
       ],
-      "status": "not-recorded"
+      "status": "not-recorded",
+      "ahead": "day-before"
     },
     {
       "id": "mix",
@@ -76,7 +77,8 @@
       "kind": "action",
       "detail": [
         "Crush the garlic finely.",
-        "Grate only the yellow of the lemon. The white pith is bitter."
+        "Grate only the yellow of the lemon. The white pith is bitter.",
+        "If you make it early, cover it and keep it in the fridge. Take it out in time to soften again before you use it."
       ],
       "uses": [
         "butter",
@@ -85,7 +87,8 @@
         "greek-herbs",
         "salt",
         "pepper"
-      ]
+      ],
+      "ahead": "day-before"
     }
   ],
   "gaps": [

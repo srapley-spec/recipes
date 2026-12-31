@@ -86,7 +86,7 @@
     {
       "id": "green-beans",
       "group": "Curry",
-      "item": "Fine green beans, trimmed and halved",
+      "item": "Fine green beans",
       "quantity": 80,
       "unit": "g"
     },
@@ -234,6 +234,20 @@
       ]
     },
     {
+      "id": "prepare-beans",
+      "text": "Trim the green beans and cut them in half.",
+      "kind": "action",
+      "activeMinutes": 3,
+      "after": [],
+      "uses": [
+        "green-beans"
+      ],
+      "ahead": "day-before",
+      "detail": [
+        "If you do it early, keep it covered in the fridge."
+      ]
+    },
+    {
       "id": "soak-aromatics",
       "text": "Put the lime leaves and lemongrass in a cup, pour over the boiling water and leave to soak.",
       "kind": "fixed",
@@ -307,7 +321,8 @@
       "kind": "action",
       "activeMinutes": 2,
       "after": [
-        "soak-aromatics"
+        "soak-aromatics",
+        "prepare-beans"
       ],
       "uses": [
         "vegetable-oil",
@@ -423,5 +438,11 @@
   ],
   "timeOfYear": [
     "Any time"
+  ],
+  "gaps": [
+    {
+      "about": "time",
+      "text": "The minutes given for the prep are estimates, because nobody has timed it."
+    }
   ]
 }

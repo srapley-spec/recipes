@@ -68,7 +68,7 @@
     {
       "id": "ratafia-or-almond-biscuits",
       "group": "Base",
-      "item": "amaretti, ratafia or other almond biscuits, crumbled",
+      "item": "amaretti, ratafia or other almond biscuits",
       "quantity": 16
     },
     {
@@ -148,7 +148,7 @@
     {
       "id": "build-4",
       "stage": "build",
-      "text": "Scatter the crumbled almond biscuits over the pressed sponge and press gently. Chop the pears and scatter them on top.",
+      "text": "Crumble the almond biscuits over the pressed sponge and press gently. Chop the pears and scatter them on top.",
       "kind": "action"
     },
     {

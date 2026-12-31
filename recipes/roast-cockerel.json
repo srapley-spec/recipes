@@ -42,14 +42,14 @@
     },
     {
       "id": "lemon",
-      "item": "lemon, cut into pieces",
+      "item": "lemon",
       "quantity": 0.5,
       "group": "Cavity",
       "scales": false
     },
     {
       "id": "cavity-garlic",
-      "item": "garlic cloves, lightly crushed",
+      "item": "garlic cloves",
       "quantity": 2,
       "group": "Cavity",
       "scales": false
@@ -86,21 +86,21 @@
     },
     {
       "id": "onions",
-      "item": "brown onions, quartered",
+      "item": "brown onions",
       "quantity": 2,
       "group": "Roasting tin",
       "scales": false
     },
     {
       "id": "carrots",
-      "item": "carrots, roughly chopped",
+      "item": "carrots",
       "quantity": 2,
       "group": "Roasting tin",
       "scales": false
     },
     {
       "id": "tin-garlic",
-      "item": "garlic cloves, lightly crushed",
+      "item": "garlic cloves",
       "quantity": 2,
       "group": "Roasting tin",
       "scales": false
@@ -125,11 +125,31 @@
   ],
   "steps": [
     {
+      "id": "cut-vegetables",
+      "text": "Quarter the onions, roughly chop the carrots, lightly crush the garlic and cut the lemon into pieces.",
+      "kind": "action",
+      "activeMinutes": 10,
+      "after": [],
+      "uses": [
+        "lemon",
+        "cavity-garlic",
+        "onions",
+        "carrots",
+        "tin-garlic"
+      ],
+      "ahead": "day-before",
+      "detail": [
+        "Keep the lemon and 2 garlic cloves apart from the rest. They go inside the bird.",
+        "If you do it early, keep it covered in the fridge."
+      ]
+    },
+    {
       "id": "prepare-bird",
       "text": "Butter and season the cockerel.",
       "kind": "action",
       "after": [
-        "garlic-lemon-herb-butter/mix"
+        "garlic-lemon-herb-butter/mix",
+        "cut-vegetables"
       ],
       "detail": [
         "Take out the giblets. Keep the neck, heart and gizzard for the tin. The liver is not used.",
@@ -258,7 +278,7 @@
     },
     {
       "about": "time",
-      "text": "How long the hands-on steps take was not recorded. A plan allows 5 minutes for each."
+      "text": "The minutes given for the prep are estimates, because nobody has timed it. How long the other hands-on steps take was not recorded, so a plan allows 5 minutes for each."
     }
   ]
 }

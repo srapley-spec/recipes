@@ -48,7 +48,8 @@
       ],
       "uses": [
         "potatoes"
-      ]
+      ],
+      "activeMinutes": 20
     },
     {
       "id": "boil",
@@ -127,7 +128,7 @@
     },
     {
       "about": "time",
-      "text": "How long the hands-on steps take was not recorded. A plan allows 5 minutes for each."
+      "text": "The minutes given for the prep are estimates, because nobody has timed it. How long the other hands-on steps take was not recorded, so a plan allows 5 minutes for each."
     }
   ]
 }

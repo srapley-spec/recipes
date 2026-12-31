@@ -48,7 +48,7 @@
     },
     {
       "id": "raw-butternut",
-      "item": "Raw/frozen butternut squash, in small cubes",
+      "item": "Raw/frozen butternut squash",
       "quantity": 400,
       "unit": "g",
       "when": {
@@ -81,12 +81,12 @@
     },
     {
       "id": "carrot",
-      "item": "Carrot, grated",
+      "item": "Carrot",
       "quantity": 1
     },
     {
       "id": "apple",
-      "item": "Apple, grated",
+      "item": "Apple",
       "quantity": 1
     },
     {
@@ -129,6 +129,41 @@
     }
   ],
   "steps": [
+    {
+      "id": "prepare-vegetables",
+      "text": "Peel and chop the onion and garlic. Grate the ginger and the carrot. If you are using raw squash, cut it into small cubes.",
+      "kind": "action",
+      "activeMinutes": 20,
+      "after": [],
+      "uses": [
+        "onion",
+        "garlic",
+        "ginger",
+        "carrot",
+        "raw-butternut"
+      ],
+      "ahead": "day-before",
+      "detail": [
+        "Frozen squash that is already in cubes needs nothing doing to it.",
+        "If the spinach is frozen, take it out to thaw now. Pull off any long stringy stalks.",
+        "If you do it early, keep it covered in the fridge."
+      ]
+    },
+    {
+      "id": "grate-apple",
+      "text": "Grate the apple.",
+      "kind": "action",
+      "activeMinutes": 2,
+      "after": [
+        "prepare-vegetables"
+      ],
+      "uses": [
+        "apple"
+      ],
+      "detail": [
+        "Do this last, because it browns."
+      ]
+    },
     {
       "id": "soften-onion",
       "text": "Cook the onion, garlic and ginger gently in a little oil until soft.",
@@ -246,5 +281,11 @@
   ],
   "typeOfMeal": [
     "Baby meals"
+  ],
+  "gaps": [
+    {
+      "about": "time",
+      "text": "The minutes given for the prep are estimates, because nobody has timed it."
+    }
   ]
 }

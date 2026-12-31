@@ -60,21 +60,21 @@
     },
     {
       "id": "onions",
-      "item": "brown onions, quartered",
+      "item": "brown onions",
       "quantity": 3,
       "group": "Roasting tin",
       "scales": false
     },
     {
       "id": "carrots",
-      "item": "carrots, roughly chopped",
+      "item": "carrots",
       "quantity": 2,
       "group": "Roasting tin",
       "scales": false
     },
     {
       "id": "garlic",
-      "item": "garlic cloves, lightly crushed",
+      "item": "garlic cloves",
       "quantity": 4,
       "group": "Roasting tin",
       "note": "About 4.",
@@ -115,6 +115,22 @@
       ]
     },
     {
+      "id": "cut-vegetables",
+      "text": "Quarter the onions, roughly chop the carrots and lightly crush the garlic.",
+      "kind": "action",
+      "activeMinutes": 8,
+      "after": [],
+      "uses": [
+        "onions",
+        "carrots",
+        "garlic"
+      ],
+      "ahead": "day-before",
+      "detail": [
+        "If you do it early, keep it covered in the fridge."
+      ]
+    },
+    {
       "id": "prepare-tin",
       "text": "Fill the roasting tin with the vegetables and herbs.",
       "kind": "action",
@@ -130,6 +146,10 @@
         "thyme",
         "herbes-de-provence",
         "olive-oil"
+      ],
+      "after": [
+        "prepare-beef",
+        "cut-vegetables"
       ]
     },
     {
@@ -282,7 +302,7 @@
     },
     {
       "about": "time",
-      "text": "How long the hands-on steps take was not recorded. A plan allows 5 minutes for each."
+      "text": "The minutes given for the prep are estimates, because nobody has timed it. How long the other hands-on steps take was not recorded, so a plan allows 5 minutes for each."
     }
   ]
 }

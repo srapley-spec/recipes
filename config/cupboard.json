@@ -490,6 +490,82 @@
       ],
       "kind": "Spices",
       "brand": "Kirkland Signature"
+    },
+    {
+      "name": "Minced garlic",
+      "kind": "Tins, jars and stock",
+      "brand": "Kirkland Signature",
+      "pack": "1.36kg",
+      "note": "California garlic."
+    },
+    {
+      "name": "Fajita seasoning",
+      "kind": "Mixes and baking",
+      "brand": "Schwartz",
+      "pack": "530g",
+      "note": "About three quarters full. May be one already listed."
+    },
+    {
+      "name": "Italian seasoning",
+      "kind": "Mixes and baking",
+      "brand": "Schwartz",
+      "pack": "190g",
+      "note": "About a fifth full. May be one already listed."
+    },
+    {
+      "name": "Parsley",
+      "kind": "Herbs",
+      "pack": "110g",
+      "note": "Dried, finely chopped. Almost full. May be one already listed."
+    },
+    {
+      "name": "Cream of tartar",
+      "kind": "Mixes and baking",
+      "brand": "Waitrose Cooks' Ingredients"
+    },
+    {
+      "name": "Baking powder",
+      "kind": "Mixes and baking",
+      "brand": "Sainsbury's"
+    },
+    {
+      "name": "Tomato puree",
+      "kind": "Tins, jars and stock",
+      "brand": "Sainsbury's Italiano"
+    },
+    {
+      "name": "Cinnamon sticks",
+      "kind": "Spices",
+      "brand": "Waitrose Cooks' Ingredients",
+      "count": 2
+    },
+    {
+      "name": "Bouquet garni",
+      "kind": "Herbs",
+      "brand": "Bart",
+      "count": 2
+    },
+    {
+      "name": "Dried wild mushrooms",
+      "kind": "Tins, jars and stock",
+      "brand": "Waitrose Cooks' Ingredients"
+    },
+    {
+      "name": "Mild curry powder",
+      "kind": "Mixes and baking",
+      "brand": "Sainsbury's Inspired to Cook",
+      "note": "May be one already listed."
+    },
+    {
+      "name": "Fish sauce",
+      "alsoCalled": [
+        "Nam pla"
+      ],
+      "kind": "Sauces and pastes",
+      "brand": "Waitrose Cooks' Ingredients",
+      "count": 2,
+      "dateOnLid": "2023",
+      "note": "Both full."
     }
   ],
   "gaps": [

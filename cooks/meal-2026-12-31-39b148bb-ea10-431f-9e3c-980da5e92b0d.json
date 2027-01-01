@@ -1,0 +1,1103 @@
+{
+  "v": 1,
+  "id": "meal-2026-12-31-39b148bb-ea10-431f-9e3c-980da5e92b0d",
+  "name": "Thai green turkey curry with crisp maple bacon",
+  "choices": {},
+  "pins": {
+    "thai-green-turkey-curry-with-maple-bacon": "dbeefed2a981e86a6214a21c79b1147ed21fe08e"
+  },
+  "date": "2026-12-31",
+  "away": false,
+  "headCount": 2,
+  "courses": [
+    {
+      "id": "main",
+      "name": "Main",
+      "plannedServeAt": "2026-12-31T18:13:00+00:00"
+    }
+  ],
+  "steps": [
+    {
+      "id": "thai-green-turkey-curry-with-maple-bacon/heat-oven",
+      "text": "Heat the main oven to 190°C, or to the temperature on the turkey pack if that is different.",
+      "status": "done",
+      "actual": {
+        "end": "2026-12-31T16:01:41.255Z"
+      },
+      "planned": {
+        "start": "2026-12-31T16:05:30.000Z",
+        "end": "2026-12-31T16:20:30.000Z"
+      }
+    },
+    {
+      "id": "thai-green-turkey-curry-with-maple-bacon/prepare-crown",
+      "text": "Unwrap the turkey crown as the pack says and sit it in a roasting tin, bacon side up.",
+      "status": "done",
+      "actual": {
+        "end": "2026-12-31T16:01:42.048Z"
+      },
+      "planned": {
+        "start": "2026-12-31T16:15:30.000Z",
+        "end": "2026-12-31T16:20:30.000Z"
+      }
+    },
+    {
+      "id": "thai-green-turkey-curry-with-maple-bacon/roast-crown",
+      "text": "Roast the turkey crown until the thickest part reaches 75°C.",
+      "status": "done",
+      "actual": {
+        "end": "2026-12-31T17:09:55.444Z"
+      },
+      "planned": {
+        "start": "2026-12-31T16:20:30.000Z",
+        "end": "2026-12-31T17:43:00.000Z"
+      }
+    },
+    {
+      "id": "thai-green-turkey-curry-with-maple-bacon/lift-off-bacon",
+      "text": "Lift the bacon off the turkey and lay 2 rashers flat on a baking tray.",
+      "status": "done",
+      "actual": {
+        "end": "2026-12-31T17:09:45.352Z"
+      },
+      "planned": {
+        "start": "2026-12-31T17:43:00.000Z",
+        "end": "2026-12-31T17:46:00.000Z"
+      }
+    },
+    {
+      "id": "thai-green-turkey-curry-with-maple-bacon/soak-aromatics",
+      "text": "Put the lime leaves and lemongrass in a cup, pour over the boiling water and leave to soak.",
+      "status": "done",
+      "actual": {
+        "end": "2026-12-31T16:16:32.769Z"
+      },
+      "planned": {
+        "start": "2026-12-31T17:46:00.000Z",
+        "end": "2026-12-31T17:56:00.000Z"
+      }
+    },
+    {
+      "id": "thai-green-turkey-curry-with-maple-bacon/rest-turkey",
+      "text": "Rest the turkey, loosely covered with foil.",
+      "status": "done",
+      "actual": {
+        "end": "2026-12-31T17:19:57.970Z"
+      },
+      "planned": {
+        "start": "2026-12-31T17:48:00.000Z",
+        "end": "2026-12-31T18:03:00.000Z"
+      }
+    },
+    {
+      "id": "thai-green-turkey-curry-with-maple-bacon/start-rice",
+      "text": "Rinse the rice in a sieve, put it in the small saucepan with the cold water and bring it to the boil on the hob.",
+      "status": "not-confirmed",
+      "planned": {
+        "start": "2026-12-31T17:51:00.000Z",
+        "end": "2026-12-31T17:56:00.000Z"
+      }
+    },
+    {
+      "id": "thai-green-turkey-curry-with-maple-bacon/simmer-rice",
+      "text": "Cover the rice with the lid and cook on the lowest heat.",
+      "status": "not-confirmed",
+      "planned": {
+        "start": "2026-12-31T17:56:00.000Z",
+        "end": "2026-12-31T18:06:00.000Z"
+      }
+    },
+    {
+      "id": "thai-green-turkey-curry-with-maple-bacon/fry-paste",
+      "text": "Heat the oil in the medium saucepan over a medium heat and fry the curry paste, stirring.",
+      "status": "done",
+      "actual": {
+        "end": "2026-12-31T17:03:19.865Z"
+      },
+      "planned": {
+        "start": "2026-12-31T17:56:00.000Z",
+        "end": "2026-12-31T17:58:00.000Z"
+      }
+    },
+    {
+      "id": "thai-green-turkey-curry-with-maple-bacon/add-coconut-milk",
+      "text": "Stir in the coconut milk, the strained soaking water and the lime leaves, and bring to a gentle simmer.",
+      "status": "not-confirmed",
+      "planned": {
+        "start": "2026-12-31T17:58:00.000Z",
+        "end": "2026-12-31T18:01:00.000Z"
+      }
+    },
+    {
+      "id": "thai-green-turkey-curry-with-maple-bacon/cook-beans",
+      "text": "Add the green beans and simmer gently.",
+      "status": "not-confirmed",
+      "planned": {
+        "start": "2026-12-31T18:01:00.000Z",
+        "end": "2026-12-31T18:07:00.000Z"
+      }
+    },
+    {
+      "id": "thai-green-turkey-curry-with-maple-bacon/crisp-bacon",
+      "text": "Put the tray of bacon in the main oven to crisp.",
+      "status": "not-confirmed",
+      "planned": {
+        "start": "2026-12-31T18:03:00.000Z",
+        "end": "2026-12-31T18:11:00.000Z"
+      }
+    },
+    {
+      "id": "thai-green-turkey-curry-with-maple-bacon/carve-turkey",
+      "text": "Carve about 150 g of the turkey and cut it into bite-sized pieces.",
+      "status": "not-confirmed",
+      "planned": {
+        "start": "2026-12-31T18:03:00.000Z",
+        "end": "2026-12-31T18:07:00.000Z"
+      }
+    },
+    {
+      "id": "thai-green-turkey-curry-with-maple-bacon/stand-rice",
+      "text": "Leave the rice to stand off the heat with the lid on.",
+      "status": "not-confirmed",
+      "planned": {
+        "start": "2026-12-31T18:06:00.000Z",
+        "end": "2026-12-31T18:11:00.000Z"
+      }
+    },
+    {
+      "id": "thai-green-turkey-curry-with-maple-bacon/warm-turkey",
+      "text": "Stir the turkey into the curry and warm it through gently.",
+      "status": "not-confirmed",
+      "planned": {
+        "start": "2026-12-31T18:07:00.000Z",
+        "end": "2026-12-31T18:10:00.000Z"
+      }
+    },
+    {
+      "id": "thai-green-turkey-curry-with-maple-bacon/season-curry",
+      "text": "Lift out the lime leaves, then stir in lime juice to taste.",
+      "status": "not-confirmed",
+      "planned": {
+        "start": "2026-12-31T18:10:00.000Z",
+        "end": "2026-12-31T18:11:00.000Z"
+      }
+    },
+    {
+      "id": "thai-green-turkey-curry-with-maple-bacon/serve",
+      "text": "Fluff the rice with a fork, spoon the curry alongside and crumble the crisp bacon over the top.",
+      "status": "not-confirmed",
+      "planned": {
+        "start": "2026-12-31T18:11:00.000Z",
+        "end": "2026-12-31T18:13:00.000Z"
+      }
+    }
+  ],
+  "probes": [
+    {
+      "number": 1,
+      "step": "thai-green-turkey-curry-with-maple-bacon/roast-crown",
+      "place": "Thickest part of the breast, away from any bone",
+      "target": 75,
+      "readings": [
+        {
+          "at": "2026-12-31T17:06:52.316Z",
+          "value": 73.1
+        },
+        {
+          "at": "2026-12-31T17:07:42.498Z",
+          "value": 73.7
+        },
+        {
+          "at": "2026-12-31T17:08:42.874Z",
+          "value": 74.6
+        },
+        {
+          "at": "2026-12-31T17:09:43.066Z",
+          "value": 75.4
+        },
+        {
+          "at": "2026-12-31T17:10:43.481Z",
+          "value": 76.1
+        },
+        {
+          "at": "2026-12-31T17:11:46.379Z",
+          "value": 76.6
+        },
+        {
+          "at": "2026-12-31T17:12:52.202Z",
+          "value": 77
+        },
+        {
+          "at": "2026-12-31T17:13:52.230Z",
+          "value": 77.4
+        },
+        {
+          "at": "2026-12-31T17:14:53.440Z",
+          "value": 77
+        },
+        {
+          "at": "2026-12-31T17:15:54.719Z",
+          "value": 76.1
+        },
+        {
+          "at": "2026-12-31T17:16:56.021Z",
+          "value": 75.2
+        },
+        {
+          "at": "2026-12-31T17:17:56.826Z",
+          "value": 74.6
+        },
+        {
+          "at": "2026-12-31T17:18:57.708Z",
+          "value": 73.8
+        },
+        {
+          "at": "2026-12-31T17:19:59.546Z",
+          "value": 73.2
+        },
+        {
+          "at": "2026-12-31T17:20:50.334Z",
+          "value": 72.6
+        },
+        {
+          "at": "2026-12-31T17:21:59.988Z",
+          "value": 71.8
+        },
+        {
+          "at": "2026-12-31T17:22:59.840Z",
+          "value": 71.5
+        },
+        {
+          "at": "2026-12-31T17:23:49.989Z",
+          "value": 71.4
+        },
+        {
+          "at": "2026-12-31T17:24:50.070Z",
+          "value": 71.6
+        },
+        {
+          "at": "2026-12-31T17:25:55.727Z",
+          "value": 72
+        },
+        {
+          "at": "2026-12-31T17:26:55.834Z",
+          "value": 72.9
+        },
+        {
+          "at": "2026-12-31T17:27:55.981Z",
+          "value": 73.5
+        },
+        {
+          "at": "2026-12-31T17:28:56.071Z",
+          "value": 74.6
+        },
+        {
+          "at": "2026-12-31T17:29:40.345Z",
+          "value": 75
+        },
+        {
+          "at": "2026-12-31T17:30:40.498Z",
+          "value": 75.3
+        },
+        {
+          "at": "2026-12-31T17:31:50.639Z",
+          "value": 75.5
+        },
+        {
+          "at": "2026-12-31T17:32:50.928Z",
+          "value": 76
+        },
+        {
+          "at": "2026-12-31T17:33:51.082Z",
+          "value": 76.5
+        },
+        {
+          "at": "2026-12-31T17:34:51.212Z",
+          "value": 77
+        },
+        {
+          "at": "2026-12-31T17:35:51.423Z",
+          "value": 77.6
+        },
+        {
+          "at": "2026-12-31T17:36:51.408Z",
+          "value": 78.2
+        },
+        {
+          "at": "2026-12-31T17:37:58.872Z",
+          "value": 79
+        },
+        {
+          "at": "2026-12-31T17:38:59.001Z",
+          "value": 79.8
+        },
+        {
+          "at": "2026-12-31T17:39:59.100Z",
+          "value": 80.7
+        },
+        {
+          "at": "2026-12-31T17:40:59.330Z",
+          "value": 81.4
+        },
+        {
+          "at": "2026-12-31T17:41:53.683Z",
+          "value": 64
+        },
+        {
+          "at": "2026-12-31T17:42:55.060Z",
+          "value": 46.7
+        },
+        {
+          "at": "2026-12-31T17:43:55.500Z",
+          "value": 36.8
+        },
+        {
+          "at": "2026-12-31T17:44:57.065Z",
+          "value": 30.9
+        },
+        {
+          "at": "2026-12-31T17:45:47.632Z",
+          "value": 27.9
+        },
+        {
+          "at": "2026-12-31T17:46:48.415Z",
+          "value": 25.3
+        },
+        {
+          "at": "2026-12-31T17:47:49.783Z",
+          "value": 23.7
+        },
+        {
+          "at": "2026-12-31T17:48:50.519Z",
+          "value": 22.6
+        },
+        {
+          "at": "2026-12-31T17:49:51.130Z",
+          "value": 21.9
+        },
+        {
+          "at": "2026-12-31T17:50:41.197Z",
+          "value": 21.4
+        },
+        {
+          "at": "2026-12-31T17:51:43.265Z",
+          "value": 20.8
+        },
+        {
+          "at": "2026-12-31T17:52:43.324Z",
+          "value": 20.6
+        },
+        {
+          "at": "2026-12-31T17:53:43.408Z",
+          "value": 20.4
+        },
+        {
+          "at": "2026-12-31T17:54:43.571Z",
+          "value": 20.3
+        },
+        {
+          "at": "2026-12-31T17:55:53.753Z",
+          "value": 20.1
+        },
+        {
+          "at": "2026-12-31T17:56:53.805Z",
+          "value": 20.1
+        },
+        {
+          "at": "2026-12-31T17:57:53.896Z",
+          "value": 20
+        },
+        {
+          "at": "2026-12-31T17:58:54.049Z",
+          "value": 19.9
+        },
+        {
+          "at": "2026-12-31T17:59:54.068Z",
+          "value": 19.9
+        },
+        {
+          "at": "2026-12-31T18:00:54.372Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T18:01:54.388Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T18:02:54.478Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T18:03:44.594Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T18:04:44.670Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T18:05:44.739Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T18:06:44.921Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T18:07:45.032Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T18:08:55.083Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T18:09:55.164Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T18:10:55.229Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T18:11:55.290Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T18:12:55.475Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T18:13:45.532Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T18:14:45.293Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:15:45.517Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:16:55.626Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T18:17:55.809Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T18:18:55.954Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T18:19:56.041Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T18:20:56.118Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T18:21:56.295Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T18:22:56.360Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T18:23:56.426Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T18:24:56.670Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T18:25:56.590Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T18:26:46.721Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T18:27:46.795Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:28:46.954Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:29:47.101Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:30:57.132Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:31:47.355Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:32:42.426Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:33:43.382Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:34:42.663Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:35:52.795Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:36:52.863Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:37:52.983Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:38:53.082Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:39:53.179Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:40:53.233Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:41:53.378Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:42:43.422Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:43:43.499Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:44:43.601Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:45:43.778Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:46:43.990Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:47:44.023Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:48:54.102Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:49:54.198Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:50:54.378Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:51:54.515Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:52:54.613Z",
+          "value": 19.5
+        },
+        {
+          "at": "2026-12-31T18:53:54.786Z",
+          "value": 19.5
+        },
+        {
+          "at": "2026-12-31T18:54:54.936Z",
+          "value": 19.5
+        },
+        {
+          "at": "2026-12-31T18:55:55.070Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:56:55.183Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:57:55.233Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:58:45.397Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T18:59:45.656Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T19:00:45.736Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T19:01:46.212Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T19:02:45.965Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T19:03:56.061Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T19:04:56.267Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T19:05:56.577Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T19:06:56.632Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T19:07:56.748Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T19:08:57.137Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T19:09:57.014Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T19:10:57.196Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T19:11:57.352Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T19:12:57.505Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T19:13:57.590Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T19:14:57.753Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T19:15:57.935Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T19:16:58.181Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T19:17:58.345Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T19:18:58.350Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T19:19:48.615Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T19:20:48.673Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T19:21:48.732Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T19:22:48.808Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T19:23:48.981Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T19:24:59.189Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T19:25:59.297Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T19:26:59.425Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T19:27:59.417Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T19:28:59.553Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T19:29:59.745Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T19:30:49.989Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T19:31:50.238Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T19:32:50.345Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T19:33:50.415Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T19:34:50.612Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T19:35:50.724Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T19:36:50.781Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T19:37:40.817Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T19:38:40.839Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T19:39:41.015Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T19:40:41.247Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T19:41:41.221Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T19:42:41.314Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T19:43:51.475Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T19:44:51.565Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T19:45:51.743Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T19:46:51.905Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T19:47:52.006Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T19:48:52.191Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T19:49:52.236Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T19:50:52.309Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T19:51:52.399Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T19:52:42.504Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T19:53:42.764Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T19:54:42.783Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T19:55:42.844Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T19:56:43.096Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T19:57:53.013Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T19:58:53.262Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T19:59:53.342Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T20:00:53.442Z",
+          "value": 19.8
+        },
+        {
+          "at": "2026-12-31T20:01:53.588Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:02:57.234Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:03:57.637Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:04:57.801Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:05:57.869Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:06:58.024Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:07:58.077Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:08:58.182Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:09:58.319Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:10:48.459Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:11:48.535Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:12:58.774Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:13:58.809Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:14:58.883Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:15:59.086Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:16:59.116Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:17:59.203Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:18:59.346Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:19:49.475Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:20:49.588Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:21:49.654Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:22:49.724Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:23:49.770Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:24:59.868Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:25:59.882Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:26:59.956Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:27:50.057Z",
+          "value": 19.7
+        },
+        {
+          "at": "2026-12-31T20:28:50.136Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T20:29:50.204Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T20:30:50.386Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T20:31:50.469Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T20:32:50.533Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T20:33:50.715Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T20:34:57.231Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T20:35:57.304Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T20:36:57.524Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T20:37:57.598Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T20:38:57.734Z",
+          "value": 19.6
+        },
+        {
+          "at": "2026-12-31T20:39:27.772Z",
+          "value": 19.6
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "about": "thai-green-turkey-curry-with-maple-bacon/start-rice",
+      "text": "Nobody confirmed when this was done."
+    },
+    {
+      "about": "thai-green-turkey-curry-with-maple-bacon/simmer-rice",
+      "text": "Nobody confirmed when this was done."
+    },
+    {
+      "about": "thai-green-turkey-curry-with-maple-bacon/add-coconut-milk",
+      "text": "Nobody confirmed when this was done."
+    },
+    {
+      "about": "thai-green-turkey-curry-with-maple-bacon/cook-beans",
+      "text": "Nobody confirmed when this was done."
+    },
+    {
+      "about": "thai-green-turkey-curry-with-maple-bacon/crisp-bacon",
+      "text": "Nobody confirmed when this was done."
+    },
+    {
+      "about": "thai-green-turkey-curry-with-maple-bacon/carve-turkey",
+      "text": "Nobody confirmed when this was done."
+    },
+    {
+      "about": "thai-green-turkey-curry-with-maple-bacon/stand-rice",
+      "text": "Nobody confirmed when this was done."
+    },
+    {
+      "about": "thai-green-turkey-curry-with-maple-bacon/warm-turkey",
+      "text": "Nobody confirmed when this was done."
+    },
+    {
+      "about": "thai-green-turkey-curry-with-maple-bacon/season-curry",
+      "text": "Nobody confirmed when this was done."
+    },
+    {
+      "about": "thai-green-turkey-curry-with-maple-bacon/serve",
+      "text": "Nobody confirmed when this was done."
+    }
+  ]
+}

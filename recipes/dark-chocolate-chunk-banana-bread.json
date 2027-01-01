@@ -1,0 +1,345 @@
+{
+  "id": "dark-chocolate-chunk-banana-bread",
+  "name": "Dark chocolate chunk banana bread",
+  "v": 1,
+  "summary": "A big, soft, buttery banana bread with pools of dark chocolate, baked in a round cake tin.",
+  "source": {
+    "title": "Made up by Claude",
+    "captured": "2027-01-01"
+  },
+  "serves": 10,
+  "time": {
+    "total": "About 85 minutes, including heating the oven and a short cool",
+    "baking": "About 50 minutes"
+  },
+  "diet": [
+    "vegetarian"
+  ],
+  "contains": [
+    "gluten",
+    "wheat",
+    "milk",
+    "butter",
+    "eggs",
+    "soya"
+  ],
+  "equipment": [
+    "main-oven",
+    "hob",
+    "saucepan",
+    "cake-tin",
+    "cooling-rack"
+  ],
+  "ingredients": [
+    {
+      "id": "bananas",
+      "item": "Very ripe bananas",
+      "quantity": 5,
+      "note": "Medium ones, about 500g once peeled"
+    },
+    {
+      "id": "butter",
+      "item": "Butter",
+      "quantity": 125,
+      "unit": "g"
+    },
+    {
+      "id": "butter-for-tin",
+      "item": "Butter, for the tin",
+      "quantity": 5,
+      "unit": "g"
+    },
+    {
+      "id": "light-brown-sugar",
+      "item": "Light brown soft sugar",
+      "quantity": 150,
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "item": "Eggs",
+      "quantity": 3,
+      "note": "Medium or large"
+    },
+    {
+      "id": "plain-flour",
+      "item": "Plain flour",
+      "quantity": 300,
+      "unit": "g",
+      "note": "Not the strong white flour, which makes it chewy"
+    },
+    {
+      "id": "baking-powder",
+      "item": "Baking powder",
+      "quantity": 3,
+      "unit": "tsp",
+      "note": "Level teaspoons"
+    },
+    {
+      "id": "salt",
+      "item": "Fine salt",
+      "quantity": 0.25,
+      "unit": "tsp",
+      "optional": true
+    },
+    {
+      "id": "dark-chocolate",
+      "item": "Dark chocolate",
+      "quantity": 150,
+      "unit": "g"
+    },
+    {
+      "id": "vanilla-extract",
+      "item": "Vanilla extract",
+      "quantity": 1,
+      "unit": "tsp",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "id": "heat-oven",
+      "text": "Heat the main oven to 160°C fan",
+      "detail": [
+        "Put a shelf in the middle before you turn it on."
+      ],
+      "kind": "fixed",
+      "minutes": 15,
+      "endText": "Check that the main oven is up to temperature, and leave it on for the banana bread.",
+      "after": [],
+      "equipment": "main-oven",
+      "setting": {
+        "mode": "fan",
+        "temperature": 160
+      },
+      "uses": []
+    },
+    {
+      "id": "melt-butter",
+      "text": "Melt the butter gently, then take it off the heat",
+      "detail": [
+        "Use a medium saucepan on the front left burner, turned low.",
+        "Stop when the last lumps are just melting, so that it cools a little while you do the rest."
+      ],
+      "kind": "action",
+      "activeMinutes": 3,
+      "after": [],
+      "equipment": "hob",
+      "uses": [
+        "butter"
+      ]
+    },
+    {
+      "id": "line-tin",
+      "text": "Grease the round cake tin and line it with baking paper",
+      "detail": [
+        "Line the base and the sides, with the paper standing a little above the rim.",
+        "A deep tin about 23cm across is the right size. The batter should fill it by no more than two thirds."
+      ],
+      "kind": "action",
+      "activeMinutes": 3,
+      "after": [],
+      "equipment": "cake-tin",
+      "uses": [
+        "butter-for-tin"
+      ]
+    },
+    {
+      "id": "chop-chocolate",
+      "text": "Chop the dark chocolate into chunks",
+      "detail": [
+        "Aim for pieces about 1cm across, so that they melt into pools.",
+        "If you do it ahead, keep it covered in a cool, dry place."
+      ],
+      "kind": "action",
+      "activeMinutes": 3,
+      "after": [],
+      "ahead": "day-before",
+      "uses": [
+        "dark-chocolate"
+      ]
+    },
+    {
+      "id": "mix-dry",
+      "text": "Mix the flour, baking powder and salt in a large bowl",
+      "detail": [
+        "Whisk them together well so that the baking powder is spread evenly.",
+        "If you do it ahead, keep it covered and dry at room temperature."
+      ],
+      "kind": "action",
+      "activeMinutes": 2,
+      "after": [],
+      "ahead": "day-before",
+      "uses": [
+        "plain-flour",
+        "baking-powder",
+        "salt"
+      ]
+    },
+    {
+      "id": "mash-bananas",
+      "text": "Peel all the bananas and mash them in a second large bowl",
+      "detail": [
+        "Use a fork. A few small lumps are good."
+      ],
+      "kind": "action",
+      "activeMinutes": 3,
+      "after": [],
+      "uses": [
+        "bananas"
+      ]
+    },
+    {
+      "id": "mix-wet",
+      "text": "Whisk the sugar, melted butter, eggs and vanilla into the bananas",
+      "detail": [
+        "Whisk in the sugar and butter first, then the eggs. The butter should be warm, not hot, so that it does not scramble the eggs.",
+        "It may look a little curdled. That is fine."
+      ],
+      "kind": "action",
+      "activeMinutes": 3,
+      "after": [
+        "melt-butter",
+        "mash-bananas"
+      ],
+      "uses": [
+        "bananas",
+        "light-brown-sugar",
+        "butter",
+        "eggs",
+        "vanilla-extract"
+      ]
+    },
+    {
+      "id": "fold-together",
+      "text": "Fold the banana mixture and two thirds of the chocolate into the flour",
+      "detail": [
+        "Use a large spoon or spatula and stop as soon as no dry flour shows. Too much mixing makes it tough.",
+        "The batter has raw egg and raw flour in it, so do not taste it, and wash your hands afterwards."
+      ],
+      "kind": "action",
+      "activeMinutes": 2,
+      "after": [
+        "mix-wet",
+        "mix-dry",
+        "chop-chocolate"
+      ],
+      "uses": [
+        "plain-flour",
+        "baking-powder",
+        "salt",
+        "bananas",
+        "light-brown-sugar",
+        "butter",
+        "eggs",
+        "vanilla-extract",
+        "dark-chocolate"
+      ]
+    },
+    {
+      "id": "fill-tin",
+      "text": "Spoon the batter into the tin and scatter the rest of the chocolate on top",
+      "detail": [
+        "Level the top, then press the chunks in lightly."
+      ],
+      "kind": "action",
+      "activeMinutes": 2,
+      "after": [
+        "fold-together",
+        "line-tin"
+      ],
+      "equipment": "cake-tin",
+      "uses": [
+        "dark-chocolate"
+      ]
+    },
+    {
+      "id": "bake",
+      "text": "Bake the banana bread on the middle shelf",
+      "detail": [
+        "Start checking after 40 minutes. Do not open the door before then, or the middle may sink.",
+        "It is done when it is well risen and deep golden, the middle springs back, and a skewer in the centre comes out with no wet batter on it. Melted chocolate on the skewer is fine: try another spot.",
+        "If the top browns too soon, lay foil loosely over it. If the middle is still wet, give it 5 more minutes at a time."
+      ],
+      "kind": "fixed",
+      "minutes": 50,
+      "endText": "Check the middle with a skewer, then take the tin out of the main oven.",
+      "after": [
+        "fill-tin",
+        "heat-oven"
+      ],
+      "equipment": "main-oven",
+      "setting": {
+        "mode": "fan",
+        "temperature": 160
+      },
+      "uses": [
+        "bananas",
+        "plain-flour",
+        "eggs",
+        "dark-chocolate"
+      ]
+    },
+    {
+      "id": "cool-in-tin",
+      "text": "Leave the banana bread to cool in its tin on a wire rack",
+      "detail": [
+        "It is fragile while hot and firms up as it cools.",
+        "It can stay in the tin for longer if you want neater slices."
+      ],
+      "kind": "hold",
+      "minutes": 10,
+      "after": [
+        "bake"
+      ],
+      "equipment": "cooling-rack",
+      "uses": [
+        "bananas",
+        "dark-chocolate"
+      ]
+    },
+    {
+      "id": "turn-out",
+      "text": "Lift the banana bread out of the tin, peel off the paper and slice it",
+      "detail": [
+        "Use a serrated knife. Take care with the chocolate, which will still be hot and runny.",
+        "Cool any that is left completely, then keep it in an airtight tin for up to 3 days, or freeze it in slices."
+      ],
+      "kind": "action",
+      "activeMinutes": 2,
+      "after": [
+        "cool-in-tin"
+      ],
+      "uses": [
+        "bananas",
+        "dark-chocolate"
+      ]
+    }
+  ],
+  "canBeMadeFree": [
+    {
+      "allergen": "gluten",
+      "swaps": [
+        {
+          "ingredient": "plain-flour",
+          "use": "300g gluten-free plain flour"
+        },
+        {
+          "ingredient": "baking-powder",
+          "use": "3 tsp baking powder marked gluten-free"
+        }
+      ],
+      "notes": [
+        "Add 1/2 tsp xanthan gum if the flour blend has none in it.",
+        "Let the batter stand for 10 minutes before baking, and expect a softer, more crumbly slice.",
+        "Check that the chocolate packet does not list gluten."
+      ]
+    }
+  ],
+  "typeOfMeal": [
+    "Puddings"
+  ],
+  "timeOfYear": [
+    "Any time"
+  ]
+}

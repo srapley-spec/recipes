@@ -11,6 +11,7 @@
     "note": "Rewritten in our own words. The original is not stored."
   },
   "serves": 10,
+  "fixedAmounts": true,
   "time": {
     "prepare": "under 30 minutes",
     "cook": "none",

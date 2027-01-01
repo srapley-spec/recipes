@@ -209,7 +209,8 @@
       ],
       "detail": [
         "Resting keeps the meat juicy and makes it easier to carve."
-      ]
+      ],
+      "endText": "The turkey has rested. Carve it."
     },
     {
       "id": "crisp-bacon",
@@ -313,7 +314,8 @@
       "detail": [
         "Eat the rice soon after it is cooked and do not leave it sitting out.",
         "If any is left, cool it quickly, put it in the fridge within 1 hour and eat it within 24 hours. Reheat it only once, until steaming hot all through."
-      ]
+      ],
+      "endText": "The rice has stood. Fluff it with a fork."
     },
     {
       "id": "fry-paste",

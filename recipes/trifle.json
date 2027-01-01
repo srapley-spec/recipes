@@ -131,38 +131,59 @@
       "anchor": {
         "to": "day-before"
       },
-      "status": "not-recorded"
+      "status": "not-recorded",
+      "uses": [
+        "trifle-sponges",
+        "strawberry-jam"
+      ]
     },
     {
       "id": "build-2",
       "stage": "build",
       "text": "Drain the pears and keep the syrup. Mix 150ml of syrup with sherry or Calvados to make 350ml. Without either, use 350ml of syrup.",
-      "kind": "action"
+      "kind": "action",
+      "uses": [
+        "pears-in-light-syrup",
+        "sherry"
+      ]
     },
     {
       "id": "build-3",
       "stage": "build",
       "text": "Dip the sponge sandwiches in the liquid and line the dish with them, cutting to fit. Pour over what is left and press down firmly.",
-      "kind": "action"
+      "kind": "action",
+      "uses": [
+        "trifle-sponges"
+      ]
     },
     {
       "id": "build-4",
       "stage": "build",
       "text": "Crumble the almond biscuits over the pressed sponge and press gently. Chop the pears and scatter them on top.",
-      "kind": "action"
+      "kind": "action",
+      "uses": [
+        "ratafia-or-almond-biscuits",
+        "pears-in-light-syrup"
+      ]
     },
     {
       "id": "build-5",
       "stage": "build",
       "text": "Whip 300ml of the cream to soft peaks. Stir in the custard, and the vanilla if using, spread over the pears and level. Chill. This can be overnight.",
-      "kind": "action"
+      "kind": "action",
+      "uses": [
+        "double-cream",
+        "ready-made-custard",
+        "vanilla-extract"
+      ]
     },
     {
       "id": "chill",
       "stage": "build",
       "text": "Chill until serving.",
       "kind": "hold",
-      "status": "not-recorded"
+      "status": "not-recorded",
+      "endText": "The trifle has chilled. Finish the top."
     },
     {
       "id": "finish-1",
@@ -172,13 +193,20 @@
       "anchor": {
         "to": "serve",
         "offsetMinutes": 5
-      }
+      },
+      "uses": [
+        "double-cream",
+        "cherries-or-strawberries"
+      ]
     },
     {
       "id": "finish-2",
       "stage": "finish",
       "text": "Scatter over the toasted almonds. Serve chilled.",
-      "kind": "action"
+      "kind": "action",
+      "uses": [
+        "flaked-almonds"
+      ]
     }
   ],
   "gaps": [

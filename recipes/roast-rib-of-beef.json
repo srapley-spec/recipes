@@ -250,7 +250,8 @@
       "detail": [
         "It should be at its hottest after about 45 minutes. The other joint finishes roasting meanwhile."
       ],
-      "status": "planned"
+      "status": "planned",
+      "endText": "The rare joint has rested. Carve it once the other joint has rested too."
     },
     {
       "id": "rest-medium-well",
@@ -268,7 +269,8 @@
       "status": "planned",
       "detail": [
         "13 minutes lets both joints go into the oven together."
-      ]
+      ],
+      "endText": "The medium-well joint has rested. Carve it once the other joint has rested too."
     },
     {
       "id": "carve",

@@ -1,7 +1,7 @@
 {
   "v": 1,
   "checkedOn": "2026-12-31",
-  "note": "What was seen on that day, not what is left now. No count means it was not counted. dateOnLid is as printed on the lid, which does not say what the date is for. unconfirmed says what still needs checking. gaps are things seen whose labels could not be read.",
+  "note": "What was seen on that day, not what is left now. No count means it was not counted. dateOnLid is as printed on the lid, which does not say what the date is for. unconfirmed says what still needs checking. gaps are things seen whose labels could not be read. The entries from the mustard powder on were added on 1 January 2027.",
   "items": [
     {
       "name": "XO style sauce",
@@ -439,6 +439,57 @@
       "kind": "Mixes and baking",
       "brand": "Raffles",
       "note": "Makes Bombay potato and classic chicken curry. The box says a blend of savoury and aromatic spices with tomato and creamed coconut."
+    },
+    {
+      "name": "Mustard powder",
+      "kind": "Spices",
+      "brand": "Colman's",
+      "pack": "113g",
+      "count": 2
+    },
+    {
+      "name": "Oyster sauce",
+      "kind": "Sauces and pastes",
+      "brand": "Sainsbury's"
+    },
+    {
+      "name": "Bicarbonate of soda",
+      "kind": "Mixes and baking",
+      "brand": "Sainsbury's",
+      "count": 2
+    },
+    {
+      "name": "Tabasco sauce",
+      "kind": "Sauces and pastes"
+    },
+    {
+      "name": "Tangy Cumberland sauce",
+      "kind": "Sauces and pastes"
+    },
+    {
+      "name": "Sweet chilli sauce",
+      "kind": "Sauces and pastes",
+      "brand": "Sharwood's"
+    },
+    {
+      "name": "Fish sauce",
+      "kind": "Sauces and pastes",
+      "brand": "Blue Dragon"
+    },
+    {
+      "name": "Vanilla extract",
+      "kind": "Mixes and baking",
+      "brand": "Dr. Oetker",
+      "note": "Madagascar vanilla."
+    },
+    {
+      "name": "Coarse ground black pepper",
+      "alsoCalled": [
+        "Black pepper",
+        "Ground black pepper"
+      ],
+      "kind": "Spices",
+      "brand": "Kirkland Signature"
     }
   ],
   "gaps": [

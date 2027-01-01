@@ -212,7 +212,7 @@
     },
     {
       "id": "fold-together",
-      "text": "Fold the banana mixture and two thirds of the chocolate into the flour",
+      "text": "Fold the banana mixture and 100g of the chocolate into the flour",
       "detail": [
         "Use a large spoon or spatula and stop as soon as no dry flour shows. Too much mixing makes it tough.",
         "The batter has raw egg and raw flour in it, so do not taste it, and wash your hands afterwards."
@@ -238,7 +238,7 @@
     },
     {
       "id": "fill-tin",
-      "text": "Spoon the batter into the tin and scatter the rest of the chocolate on top",
+      "text": "Spoon the batter into the tin and scatter the remaining 50g chocolate on top",
       "detail": [
         "Level the top, then press the chunks in lightly."
       ],
@@ -296,7 +296,8 @@
       "uses": [
         "bananas",
         "dark-chocolate"
-      ]
+      ],
+      "endText": "The banana bread has cooled in its tin for 10 minutes. Lift it out."
     },
     {
       "id": "turn-out",

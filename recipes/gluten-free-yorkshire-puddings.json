@@ -105,7 +105,8 @@
       "text": "Cover the batter and rest it in the fridge.",
       "kind": "hold",
       "stage": "bake-ahead",
-      "status": "not-recorded"
+      "status": "not-recorded",
+      "endText": "The batter has rested. Heat the small oven."
     },
     {
       "id": "heat-oven",

@@ -1,0 +1,337 @@
+{
+  "id": "beef-and-butter-bean-koftas",
+  "name": "Beef and butter bean koftas",
+  "contains": [
+    "gluten",
+    "wheat"
+  ],
+  "diet": [
+    "dairy-free"
+  ],
+  "equipment": [
+    "main-oven",
+    "hob",
+    "frying-pan",
+    "food probe",
+    "2 baking trays",
+    "baking paper",
+    "large mixing bowl",
+    "box grater",
+    "clean tea towel",
+    "potato masher",
+    "sieve"
+  ],
+  "fixedAmounts": true,
+  "ingredients": [
+    {
+      "id": "beef-mince",
+      "item": "Beef mince, 5% fat",
+      "quantity": 500,
+      "unit": "g"
+    },
+    {
+      "id": "butter-beans",
+      "item": "Butter beans in water, no added salt",
+      "note": "Weight of the whole tin, before draining.",
+      "pack": "400g tin",
+      "quantity": 400,
+      "unit": "g"
+    },
+    {
+      "id": "carrot",
+      "item": "Large carrot",
+      "quantity": 1
+    },
+    {
+      "id": "courgette",
+      "item": "Medium courgette",
+      "quantity": 1
+    },
+    {
+      "id": "onion",
+      "item": "Small onion",
+      "quantity": 1
+    },
+    {
+      "id": "plain-flour",
+      "item": "Plain flour",
+      "note": "About 2 heaped tablespoons.",
+      "quantity": 40,
+      "unit": "g"
+    },
+    {
+      "id": "minced-garlic",
+      "item": "Minced garlic",
+      "quantity": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "ground-cumin",
+      "item": "Ground cumin",
+      "quantity": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "id": "ground-coriander",
+      "item": "Ground coriander",
+      "quantity": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": "dried-parsley",
+      "item": "Dried parsley",
+      "quantity": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": "ground-cinnamon",
+      "item": "Ground cinnamon",
+      "optional": true,
+      "quantity": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": "oil",
+      "item": "Vegetable oil, for the test kofta",
+      "quantity": 1,
+      "unit": "tsp"
+    }
+  ],
+  "keyIngredient": "beef-mince",
+  "serves": 8,
+  "source": {
+    "title": "Made up by Claude",
+    "captured": "2027-01-02"
+  },
+  "steps": [
+    {
+      "activeMinutes": 10,
+      "after": [],
+      "id": "prep-veg",
+      "kind": "action",
+      "text": "Peel the carrot and onion, then finely grate them with the courgette",
+      "uses": [
+        "carrot",
+        "courgette",
+        "onion"
+      ]
+    },
+    {
+      "activeMinutes": 5,
+      "after": [
+        "prep-veg"
+      ],
+      "detail": [
+        "Do it in two batches, until almost no liquid comes out.",
+        "The courgette holds the most water. Water left in the vegetables makes the koftas fall apart as they cook."
+      ],
+      "id": "squeeze-veg",
+      "kind": "action",
+      "text": "Squeeze the grated vegetables hard in a clean tea towel",
+      "uses": [
+        "carrot",
+        "courgette",
+        "onion"
+      ]
+    },
+    {
+      "activeMinutes": 5,
+      "after": [],
+      "detail": [
+        "Leave no whole beans."
+      ],
+      "id": "mash-beans",
+      "kind": "action",
+      "text": "Drain, rinse and dry the butter beans, then mash them until smooth",
+      "uses": [
+        "butter-beans"
+      ]
+    },
+    {
+      "activeMinutes": 4,
+      "after": [
+        "squeeze-veg",
+        "mash-beans"
+      ],
+      "id": "mix",
+      "kind": "action",
+      "text": "Mix the vegetables, beans, garlic, herbs and spices, then mix in the mince and flour",
+      "uses": [
+        "beef-mince",
+        "butter-beans",
+        "carrot",
+        "courgette",
+        "onion",
+        "plain-flour",
+        "minced-garlic",
+        "ground-cumin",
+        "ground-coriander",
+        "dried-parsley",
+        "ground-cinnamon"
+      ]
+    },
+    {
+      "activeMinutes": 6,
+      "after": [
+        "mix"
+      ],
+      "detail": [
+        "Squeeze and fold it for several minutes. It should go past a firm mix and stick to itself.",
+        "This is what holds the koftas together. Wash your hands well after handling raw mince."
+      ],
+      "id": "knead",
+      "kind": "action",
+      "text": "Knead firmly until it is a consistent, sticky paste",
+      "uses": [
+        "beef-mince",
+        "butter-beans",
+        "plain-flour"
+      ]
+    },
+    {
+      "after": [
+        "knead"
+      ],
+      "endText": "Take the kofta mixture out of the fridge.",
+      "id": "chill",
+      "kind": "fixed",
+      "minutes": 20,
+      "text": "Chill the mixture in the fridge, covered",
+      "uses": [
+        "beef-mince"
+      ]
+    },
+    {
+      "after": [
+        "knead"
+      ],
+      "endText": "The main oven should be hot. Check that it has reached 180°C fan.",
+      "equipment": "main-oven",
+      "id": "heat-oven",
+      "kind": "fixed",
+      "minutes": 15,
+      "setting": {
+        "mode": "fan",
+        "temperature": 180
+      },
+      "text": "Heat the main oven to 180°C fan"
+    },
+    {
+      "activeMinutes": 10,
+      "after": [
+        "chill"
+      ],
+      "detail": [
+        "Leave it for 3 to 4 minutes, then turn it once and cook it through. The middle has to be 70°C for 2 minutes before anybody eats it.",
+        "It should stay in one piece when picked up. If it falls apart, knead in 1 beaten egg and 2 more tablespoons of flour, and test again."
+      ],
+      "equipment": "hob",
+      "id": "test-kofta",
+      "kind": "action",
+      "setting": {
+        "note": "Rear right burner, medium heat"
+      },
+      "text": "Shape one kofta and fry it in the oil as a test",
+      "uses": [
+        "beef-mince",
+        "oil"
+      ]
+    },
+    {
+      "activeMinutes": 15,
+      "after": [
+        "test-kofta"
+      ],
+      "detail": [
+        "Make each about 30g and 2cm thick.",
+        "Leave gaps between them so that they brown and do not steam."
+      ],
+      "id": "shape",
+      "kind": "action",
+      "text": "Shape the rest into slightly flattened fingers on one large lined tray, or two smaller ones",
+      "uses": [
+        "beef-mince"
+      ]
+    },
+    {
+      "after": [
+        "shape",
+        "heat-oven"
+      ],
+      "detail": [
+        "Start checking after 8 minutes. The time is only a guide and the probe decides.",
+        "Check several of the thickest, including some from the centre of the tray. Each has to hold 70°C for 2 minutes.",
+        "They stay pale and soft, so do not go by the colour or wait for them to brown.",
+        "If using two trays, swap them halfway through."
+      ],
+      "endText": "Check that the koftas have held 70°C for 2 minutes, then take them out of the main oven.",
+      "equipment": "main-oven",
+      "id": "bake",
+      "kind": "probe",
+      "minutes": {
+        "max": 15,
+        "min": 10
+      },
+      "probes": [
+        {
+          "food": "mince",
+          "place": "Middle of the thickest kofta",
+          "target": 70
+        }
+      ],
+      "setting": {
+        "mode": "fan",
+        "temperature": 180
+      },
+      "text": "Bake the koftas until the middle of the thickest is 70°C, and stays there for 2 minutes",
+      "uses": [
+        "beef-mince"
+      ]
+    },
+    {
+      "after": [
+        "bake"
+      ],
+      "detail": [
+        "Leave them for 5 minutes before lifting them, so that they firm up.",
+        "To serve: plain full-fat yoghurt mixed with a little dried mint, soft-cooked vegetables such as carrot or broccoli, and couscous, rice or strips of soft flatbread. The yoghurt contains milk.",
+        "For a crisp outside: brush with a little oil and air fry at 200°C for 3 to 4 minutes.",
+        "For small children: serve them soft, not crisp. Cut them lengthways into strips or break them up, and check that they are not hot in the middle. Sit with the child while they eat.",
+        "To freeze: spread them out to cool quickly, freeze on a tray within 1 to 2 hours, then bag them once solid. Use within 3 months.",
+        "To reheat from frozen: there is no need to thaw them. Air fry in a single layer at 180°C for about 8 to 10 minutes, turning once.",
+        "To reheat thawed: defrost in the fridge overnight and use within 24 hours. Air fry at 180°C for about 4 to 5 minutes.",
+        "For a softer result: microwave them covered, with a teaspoon of water, turning them partway. Let them stand for a minute, because microwaves heat unevenly.",
+        "However they are reheated, the middle has to be 70°C for 2 minutes. The times are estimates, so check the thickest. Reheat once only, and throw away what is left."
+      ],
+      "id": "cool",
+      "kind": "hold",
+      "minutes": 10,
+      "text": "Cool the koftas before serving",
+      "uses": [
+        "beef-mince"
+      ]
+    }
+  ],
+  "summary": "Soft, mildly spiced finger-shaped koftas with carrot and courgette. Makes about 37, and they freeze well. Serve with minted yoghurt, soft vegetables and couscous or flatbread.",
+  "v": 1,
+  "canBeMadeFree": [
+    {
+      "allergen": "gluten",
+      "notes": [
+        "The koftas may be a little softer, so fry a test one first."
+      ],
+      "swaps": [
+        {
+          "ingredient": "plain-flour",
+          "use": "40g gluten-free plain flour"
+        }
+      ]
+    }
+  ],
+  "typeOfMeal": [
+    "Baby meals"
+  ],
+  "timeOfYear": [
+    "Any time"
+  ]
+}
